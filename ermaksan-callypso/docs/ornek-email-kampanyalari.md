@@ -15,11 +15,11 @@ Süreç: hedef → sinyal taraması → firma ve karar verici doğrulama → ki�
 
 | Adım | A · sinyal açısı | B · ürün açısı | C · tedarik açısı |
 |---|---|---|---|
-| 1. e-posta · gün 0 | Your Patagonweg expansion – gearbox capacity for 2027 | Feed-mixer gearboxes for the Biga Topliner (3 augers) | A second source for feed-mixer gearboxes |
-| 2. e-posta · gün 4 | RE: Your Patagonweg expansion | RE: Feed-mixer gearboxes for the Biga Topliner | RE: A second source for feed-mixer gearboxes |
-| 3. e-posta · gün 10 | RE: Your Patagonweg expansion | RE: Biga Topliner gearboxes | RE: Second source for 2027 |
+| 1. Mail · başlangıç | Your Patagonweg expansion – gearbox capacity for 2027 | Feed-mixer gearboxes for the Biga Topliner (3 augers) | A second source for feed-mixer gearboxes |
+| 2. Mail · +2 gün (1. Mail'den 2 gün sonra) | RE: Your Patagonweg expansion | RE: Feed-mixer gearboxes for the Biga Topliner | RE: A second source for feed-mixer gearboxes |
+| 3. Mail · +3 gün (2. Mail'den 3 gün sonra) | RE: Your Patagonweg expansion | RE: Biga Topliner gearboxes | RE: Second source for 2027 |
 
-**1. e-posta · gün 0 — Açı A — Sinyal: fabrika genişlemesi**
+**1. Mail · başlangıç — Açı A — Sinyal: fabrika genişlemesi**
 
 Subject: Your Patagonweg expansion – gearbox capacity for 2027
 ```
@@ -35,7 +35,7 @@ Kind regards,
 [Name] – on behalf of Ermaksan Makina Dişli
 ```
 
-**1. e-posta · gün 0 — Açı B — Ürün: 3 helezonlu Biga Topliner**
+**1. Mail · başlangıç — Açı B — Ürün: 3 helezonlu Biga Topliner**
 
 Subject: Feed-mixer gearboxes for the Biga Topliner (3 augers)
 ```
@@ -51,7 +51,7 @@ Kind regards,
 [Name] – on behalf of Ermaksan Makina Dişli
 ```
 
-**1. e-posta · gün 0 — Açı C — Tedarik güvenliği: ikinci kaynak**
+**1. Mail · başlangıç — Açı C — Tedarik güvenliği: ikinci kaynak**
 
 Subject: A second source for feed-mixer gearboxes
 ```
@@ -67,7 +67,7 @@ Kind regards,
 [Name] – on behalf of Ermaksan Makina Dişli
 ```
 
-**2. e-posta · gün 4 — Açı A — Somut öneri**
+**2. Mail · +2 gün (1. Mail'den 2 gün sonra) — Açı A — Somut öneri**
 
 Subject: RE: Your Patagonweg expansion
 ```
@@ -79,7 +79,7 @@ Kind regards,
 [Name]
 ```
 
-**2. e-posta · gün 4 — Açı B — Teknik veri**
+**2. Mail · +2 gün (1. Mail'den 2 gün sonra) — Açı B — Teknik veri**
 
 Subject: RE: Feed-mixer gearboxes for the Biga Topliner
 ```
@@ -91,7 +91,7 @@ Kind regards,
 [Name]
 ```
 
-**2. e-posta · gün 4 — Açı C — Referans ve tesis**
+**2. Mail · +2 gün (1. Mail'den 2 gün sonra) — Açı C — Referans ve tesis**
 
 Subject: RE: A second source for feed-mixer gearboxes
 ```
@@ -103,7 +103,7 @@ Kind regards,
 [Name]
 ```
 
-**3. e-posta · gün 10 — Açı A — Nazik kapanış**
+**3. Mail · +3 gün (2. Mail'den 3 gün sonra) — Açı A — Nazik kapanış**
 
 Subject: RE: Your Patagonweg expansion
 ```
@@ -115,7 +115,7 @@ Kind regards,
 [Name]
 ```
 
-**3. e-posta · gün 10 — Açı B — Doğru kişi**
+**3. Mail · +3 gün (2. Mail'den 3 gün sonra) — Açı B — Doğru kişi**
 
 Subject: RE: Biga Topliner gearboxes
 ```
@@ -127,7 +127,7 @@ Kind regards,
 [Name]
 ```
 
-**3. e-posta · gün 10 — Açı C — Zamanlama**
+**3. Mail · +3 gün (2. Mail'den 3 gün sonra) — Açı C — Zamanlama**
 
 Subject: RE: Second source for 2027
 ```
