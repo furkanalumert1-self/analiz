@@ -115,6 +115,19 @@ table.kv{font-size:15px}table.kv td{padding:7px 8px}
 .linkbox img{width:150px;height:150px}.linkbox a{font-size:21px}
 .foot{font-size:12px}
 .cover .pg{position:absolute;right:56px;bottom:56px;color:#7d8899;font-size:12px}
+
+.proc{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:6px 0 16px}
+.proc div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+.proc span{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;font-size:11px;margin-right:6px}
+.proc b{font-size:14px;color:var(--navy)}.proc small{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+.case{border-top:4px solid var(--amber)}
+.case dl{display:grid;grid-template-columns:104px 1fr;gap:7px 10px;font-size:13.2px;line-height:1.4;margin:10px 0 0}
+.case dt{font-weight:700;color:var(--navy)}.case dd{margin:0;color:var(--ink2)}
+table.seq{width:100%;border-collapse:collapse;font-size:12.8px;line-height:1.35}
+table.seq th,table.seq td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+table.seq thead th{background:var(--navy);color:#fff;font-size:12.5px}
+table.seq tbody th{background:var(--bg);color:var(--navy);width:88px;font-size:12.5px}
+table.seq tbody th small{font-weight:500;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -133,7 +146,7 @@ table.kv{font-size:15px}table.kv td{padding:7px 8px}
   <div class="left">
     <p class="kick">Örnek çalışma · Kasım 2026</p>
     <h1>Ermaksan Makina Dişli <em>×</em> Callypso</h1>
-    <p class="tag">Yurt Dışı Müşteri Kazanımı ve Teknik Satış Süreçlerinde Yapay Zekâ</p>
+    <p class="tag">Yurt Dışı Müşteri Kazanımı ve Teknik Satış Desteği</p>
   </div>
   <div class="bottom"><b>Ermaksan Makina Dişli için özel hazırlanmış örnek çalışma</b>CallypsoTech</div>
   <div class="pg">1 / 6</div>
@@ -192,49 +205,52 @@ table.kv{font-size:15px}table.kv td{padding:7px 8px}
 
 <!-- 4 SCENARIO -->
 <section class="slide">
-  <p class="kick">03 · Örnek müşteri kazanımı senaryosu</p>
-  <h2>Polonya pilot pazarından bir örnek: Metal-Fach</h2>
-  <div class="flow">
-    <div><span>Ermaksan ürünü</span><b>Yem karma redüktörü</b><small>502/702 tip + gübre römorku, balya parçalama</small></div>
-    <div><span>Hedef firma</span><b>Metal-Fach</b><small>T659 Bel-Mix yem karma vagonu, gübre dağıtıcı</small></div>
-    <div><span>Karar verici</span><b>Purchasing Manager</b><small>teknik onay: R&amp;D Manager</small></div>
-    <div><span>İlk temas</span><b>Kişiselleştirilmiş e-posta</b><small>Ermaksan onayıyla gönderilir</small></div>
-    <div><span>Takip</span><b>5. ve 12. gün</b><small>yanıt yoksa nazik kapanış</small></div>
+  <p class="kick">03 · Nasıl çalışıyoruz</p>
+  <h2>Sinyalle bulunan bir firma, ona özel 3 adımlı e-posta dizisi</h2>
+  <div class="proc">
+    <div><span>1</span><b>Hedef</b><small>Ürün, ülke, ideal alıcı</small></div>
+    <div><span>2</span><b>Sinyal taraması</b><small>Yatırım, yeni model, fuar</small></div>
+    <div><span>3</span><b>Doğrulama</b><small>Firma, ürün eşleşmesi, karar verici</small></div>
+    <div><span>4</span><b>Kişiye özel dizi</b><small>3 adım × A/B/C seçenek</small></div>
+    <div><span>5</span><b>Onay ve gönderim</b><small>Ermaksan adı ve imzasıyla</small></div>
+    <div><span>6</span><b>Yanıt yönetimi</b><small>Görüşme / teklif talebi size</small></div>
   </div>
-  <div class="g2" style="grid-template-columns:1.35fr 1fr">
-    <div class="mail"><span class="badge">TASLAK — gönderilmemiştir</span>
-      <p class="h" style="margin-top:8px"><b>Subject:</b> Gearboxes for Bel-Mix feed mixers and spreaders – second source from Turkey</p>
-<pre>Dear [Name],
-
-I saw that Metal-Fach is extending its Agro Truck line this autumn. As your range grows, I wanted to introduce Ermaksan Makina Dişli – a gear and gearbox manufacturer in Ankara that produces feed-mixer gearboxes (302/502/702/1002 angular and planetary types), manure-spreader and bale-processor gearboxes.
-
-We grind our own gears on CNC profile grinding machines, so we can also work to your drawings for gear sets and special ratios.
-
-Would it be useful if we sent the technical data sheet for our 702-type feed-mixer gearbox, so your engineering team can compare it with your current unit?
-
-Kind regards,
-[Name], Export Sales – Ermaksan Makina Dişli</pre></div>
+  <div class="g2" style="grid-template-columns:1fr 1.32fr;gap:20px">
+    <div class="card case">
+      <p class="kick" style="color:var(--amber)">Örnek müşteri</p>
+      <h3 style="font-size:20px;margin-bottom:4px">Peecon (Peeters Group)</h3>
+      <p class="small muted" style="font-size:13px">Etten-Leur, Hollanda · yem karma vagonu, gübre tankı</p>
+      <dl>
+        <dt>Nasıl bulduk?</dt><dd>Yem karma vagonu üreticilerinde Felemenkçe/Almanca "fabrika genişlemesi" taraması</dd>
+        <dt>Sinyal</dt><dd><b>16.10.2026</b> — fabrika genişlemesi; yeni üretim holü 2027 baharında tamamlanacak <a href="https://peecon.com/uitbreiding-fabriek-aan-de-patagonweg-in-etten-leur-in-volle-gang-2/">kaynak ↗</a></dd>
+        <dt>Neden şimdi?</dt><dd>Kapasite artarken 2027 tedarikçi planlaması; 3 helezonlu Biga Topliner'da makine başına daha çok redüktör</dd>
+        <dt>Eşleşen ürün</dt><dd>Yem karma redüktörü (302–1002 tip), planet redüktör</dd>
+        <dt>Kime</dt><dd>Inkoop Manager; teknik onay: Engineering Manager</dd>
+      </dl>
+    </div>
     <div>
-      <h3>Mesajı kişisel yapan</h3>
-      <ul class="t">
-        <li>Firmanın kendi ürün hattına ve güncel haberine (farmer.pl, 28.09.2026) atıf</li>
-        <li>Üç ayrı Ermaksan tarım redüktörüyle örtüşen ürün yelpazesi</li>
-        <li>Somut ve küçük bir sonraki adım: teknik veri sayfası karşılaştırması</li>
-      </ul>
-      <h3 style="margin-top:14px">Takip</h3>
-      <ul class="t">
-        <li><b>5. gün:</b> mevcut redüktörün etiketi veya çizimi ile karşılaştırma tablosu önerisi</li>
-        <li><b>12. gün:</b> 2027 planlaması için numune / teknik görüşme kapısı açık bırakılır</li>
-      </ul>
-      <p class="muted" style="margin-top:10px;font-size:13.5px">Kişi adı ve e-posta adresi yalnızca doğrulandıktan sonra kullanılır; hiçbir mesaj Ermaksan onayı olmadan gönderilmez.</p>
+      <table class="seq">
+        <thead><tr><th></th><th>A · sinyal açısı</th><th>B · ürün açısı</th><th>C · tedarik açısı</th></tr></thead>
+        <tbody>
+          <tr><th>1. e-posta<br><small>gün 0</small></th><td>Your Patagonweg expansion – gearbox capacity for 2027</td><td>Feed-mixer gearboxes for the Biga Topliner (3 augers)</td><td>A second source for feed-mixer gearboxes</td></tr>
+          <tr><th>2. e-posta<br><small>gün 4</small></th><td>Mevcut redüktör etiketiyle 1 sayfalık karşılaştırma önerisi</td><td>702 / 1002 tip teknik veri sayfası</td><td>Tesis ve referans özeti, 15 dk görüşme</td></tr>
+          <tr><th>3. e-posta<br><small>gün 10</small></th><td>Nazik kapanış — "hal devreye girerken yazın"</td><td>Doğru kişiyi sorma</td><td>2027 planlaması için doğru zamanı sorma</td></tr>
+        </tbody>
+      </table>
+      <div class="mail" style="margin-top:12px;padding:12px 16px"><span class="badge">TASLAK — 1. e-posta, seçenek A</span>
+<pre style="font-size:12.6px;line-height:1.45">Dear [Name],
+I read that the new production hall at Patagonweg should be ready in spring 2027 – congratulations.
+I work with Ermaksan Makina Dişli, a gear and gearbox manufacturer in Ankara that builds feed-mixer gearboxes (302 to 1002 series) and grinds its gears in-house.
+When output grows, gearbox lead times often become the bottleneck. Would it be useful to compare one of your current gearboxes with an Ermaksan equivalent before your 2027 supplier planning?</pre></div>
     </div>
   </div>
+  <p class="note" style="margin-top:10px">A/B/C aynı firmaya birlikte gönderilmez: Ermaksan her firma için bir açıyı seçer, benzer firmalarda diğer açılar denenir ve raporda karşılaştırılır. Hiçbir mesaj onaysız gönderilmez.</p>
   <div class="foot"><span>Ermaksan × Callypso · Örnek çalışma</span><span>4 / 6</span></div>
 </section>
 
 <!-- 5 RFQ -->
 <section class="slide">
-  <p class="kick">04 · Örnek teknik teklif otomasyonu</p>
+  <p class="kick">04 · Teknik teklif taleplerinde destek</p>
   <h2>Gelen bir RFQ'dan teklif hazırlığına <span class="badge" style="vertical-align:middle;margin-left:8px">SİMÜLASYON · örnek talep</span></h2>
   <div class="g2" style="grid-template-columns:1fr 1.05fr;margin-top:10px">
 <div class="rfqmail">Subject: RFQ – Custom Helical Gear Manufacturing
@@ -255,7 +271,7 @@ Initial requirements:
 Could you please confirm your manufacturing capability, estimated lead time and quotation requirements?
 Best regards.</div>
     <div>
-      <h3>Callypso'nun çıkardığı bilgiler</h3>
+      <h3>Talepten çıkarılan bilgiler</h3>
       <table class="kv">
         <tr><td>Ürün</td><td><b>Helis dişli</b><span class="st ok">Net</span></td></tr>
         <tr><td>Miktar</td><td><b>100 adet</b><span class="st ok">Net</span></td></tr>
@@ -270,7 +286,7 @@ Best regards.</div>
     </div>
   </div>
   <div class="steps"><div class="h">Eksik bilgi listesi</div><div>Müşteri cevap taslağı</div><div>Teknik ekip incelemesi</div><div>Teklif hazırlama</div><div>Takip hatırlatması</div></div>
-  <p class="guard"><b>Yapay zekâ karar vermez:</b> üretilebilirlik, teknik uygunluk, malzeme alternatifi, fiyat ve teslim tarihi yalnızca Ermaksan mühendisleri ve satış ekibi tarafından belirlenir. Teknik çizimler izin olmadan harici servislere gönderilmez.</p>
+  <p class="guard"><b>Teknik kararlar Ermaksan'da kalır:</b> üretilebilirlik, teknik uygunluk, malzeme alternatifi, fiyat ve teslim tarihi yalnızca Ermaksan mühendisleri ve satış ekibi tarafından belirlenir. Teknik çizimler izin olmadan harici servislere gönderilmez.</p>
   <div class="foot"><span>Ermaksan × Callypso · Örnek çalışma</span><span>5 / 6</span></div>
 </section>
 
@@ -281,13 +297,13 @@ Best regards.</div>
   <p class="sub" style="margin-bottom:12px">Önerilen başlangıç: <b>Polonya × yem karma ve tarım makinesi redüktörleri</b> — ürün grubu ve ülke birlikte kesinleştirilir.</p>
   <div class="g4">
     <div class="card wk"><span>HAFTA 1</span><h3>Araştırma</h3><p>Öncelikli ürün grubu ve hedef ülke, ideal müşteri profili, mevcut müşteri çakışma kontrolü, RFQ sürecinin anlaşılması</p></div>
-    <div class="card wk"><span>HAFTA 2</span><h3>Yapılandırma</h3><p>Kaynaklı firma listesi, karar verici doğrulama, onaya sunulan mesajlar, örnek RFQ işleme</p></div>
-    <div class="card wk"><span>HAFTA 3</span><h3>Kontrollü uygulama</h3><p>Onaylı kişiselleştirilmiş iletişim, yetkili RFQ'ların ön analizi, teknik ekip geri bildirimi</p></div>
-    <div class="card wk"><span>HAFTA 4</span><h3>Ölçüm</h3><p>Uygun firma, olumlu yanıt, nitelikli fırsat, işlenen RFQ, teklif ön hazırlık süresi, takip edilen teklif</p></div>
+    <div class="card wk"><span>HAFTA 2</span><h3>Liste ve mesajlar</h3><p>Sinyal ve kaynak bağlantılı firma listesi, karar verici doğrulama, firma bazında A/B/C mesajlar onayınıza</p></div>
+    <div class="card wk"><span>HAFTA 3</span><h3>Gönderim ve yanıtlar</h3><p>Onaylı 3 adımlı diziler, yanıtların cevaplanması, ilgilenen alıcıların satış ekibine aktarılması</p></div>
+    <div class="card wk"><span>HAFTA 4</span><h3>Ölçüm ve rapor</h3><p>Yanıt ve olumlu yanıt oranı, A/B/C karşılaştırması, görüşme ve teklif talepleri, takip edilen teklifler</p></div>
   </div>
   <div class="g2" style="margin-top:16px;grid-template-columns:1.1fr 1fr">
     <div>
-      <p style="font-size:16px;color:var(--ink2);line-height:1.5">Callypso, Ermaksan satış ekibinin yerini almaz; araştırma, ilk taslak ve takip hatırlatma işlerini üstlenerek ekibin zamanını teknik görüşmelere ve tekliflere ayırmasını destekler. Her mesaj ve her teknik karar Ermaksan onayından geçer.</p>
+      <p style="font-size:16px;color:var(--ink2);line-height:1.5">Callypso, Ermaksan satış ekibinin yerini almaz; alıcı araştırması, kişiye özel mesaj yazımı, gönderim ve yanıt yönetimini üstlenerek ekibin zamanını teknik görüşmelere ve tekliflere ayırmasını destekler. Her mesaj ve her teknik karar Ermaksan onayından geçer.</p>
       <div class="linkbox"><img src="qr.svg" alt="QR kod">
         <div><p class="small muted" style="margin:0">Detaylı analiz, potansiyel müşteri filtresi, RFQ demosu ve ROI hesaplayıcısı</p><a href="https://ermaksan-callypso.vercel.app/">ermaksan-callypso.vercel.app</a></div></div>
     </div>

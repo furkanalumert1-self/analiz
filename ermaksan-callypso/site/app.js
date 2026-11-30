@@ -52,6 +52,34 @@ function renderLeads(){
 ["#fUlke","#fGrup","#fTip","#fSek","#fPuan","#fAll"].forEach(function(id){$(id).addEventListener("input",renderLeads)});
 renderLeads();
 
+
+/* A/B/C sequence — Peecon example */
+var SEQ=[
+ {t:"1. e-posta · gün 0", v:{
+  A:{a:"Açı A — Sinyal: fabrika genişlemesi",s:"Your Patagonweg expansion – gearbox capacity for 2027",b:"Dear [Name],\n\nI read that the new production hall at Patagonweg should be ready in spring 2027 – congratulations.\n\nI work with Ermaksan Makina Dişli, a gear and gearbox manufacturer in Ankara. Among others, they build feed-mixer gearboxes (302 to 1002 series, angular and planetary) and grind their gears in-house.\n\nWhen output grows, gearbox lead times often become the bottleneck. Would it be useful to compare one of your current feed-mixer gearboxes with an Ermaksan equivalent before your 2027 supplier planning?\n\nKind regards,\n[Name] – on behalf of Ermaksan Makina Dişli"},
+  B:{a:"Açı B — Ürün: 3 helezonlu Biga Topliner",s:"Feed-mixer gearboxes for the Biga Topliner (3 augers)",b:"Dear [Name],\n\nWith three augers per machine, the Biga Topliner Mammoet needs three gearboxes where most mixers need one or two.\n\nErmaksan Makina Dişli manufactures angular and planetary feed-mixer gearboxes (302, 502, 702 and 1002 types) and can match existing interfaces from a drawing or a nameplate.\n\nWould your engineering team be open to receiving a short comparison sheet for the gearbox you use on the Topliner?\n\nKind regards,\n[Name] – on behalf of Ermaksan Makina Dişli"},
+  C:{a:"Açı C — Tedarik güvenliği: ikinci kaynak",s:"A second source for feed-mixer gearboxes",b:"Dear [Name],\n\nMany European feed-mixer manufacturers rely on one or two gearbox suppliers. Ermaksan Makina Dişli, a Turkish gear and gearbox maker, supplies feed-mixer, manure-spreader and bale-processor gearboxes and can work to customer drawings.\n\nWe usually start small: one gearbox type, a technical comparison, and a sample only if your engineers are satisfied.\n\nIs a second source something Peecon is looking at for 2027?\n\nKind regards,\n[Name] – on behalf of Ermaksan Makina Dişli"}}},
+ {t:"2. e-posta · gün 4", v:{
+  A:{a:"Açı A — Somut öneri",s:"RE: Your Patagonweg expansion",b:"Dear [Name],\n\nA short follow-up: if you send us the nameplate photo of one gearbox you use today, Ermaksan's engineers will prepare a one-page comparison (ratio, torque, interface, lead time). No commitment needed.\n\nKind regards,\n[Name]"},
+  B:{a:"Açı B — Teknik veri",s:"RE: Feed-mixer gearboxes for the Biga Topliner",b:"Dear [Name],\n\nI've attached the data sheet for Ermaksan's 702 and 1002 type feed-mixer gearboxes. Ermaksan's engineers would be happy to check the fit against your current unit.\n\nKind regards,\n[Name]"},
+  C:{a:"Açı C — Referans ve tesis",s:"RE: A second source for feed-mixer gearboxes",b:"Dear [Name],\n\nSome background on Ermaksan: an in-house gear plant in Ankara with CNC profile grinding, and gears, gearboxes and couplings built under one roof, including heavy-duty special gearboxes such as a ship-lifting unit with 322,500 Nm output torque. A 15-minute call with your purchasing team would be enough to see if it is worth a closer look.\n\nKind regards,\n[Name]"}}},
+ {t:"3. e-posta · gün 10", v:{
+  A:{a:"Açı A — Nazik kapanış",s:"RE: Your Patagonweg expansion",b:"Dear [Name],\n\nI won't keep writing. If gearbox capacity becomes a topic while the new hall is ramping up, just reply to this email and we will send a comparison within a week.\n\nKind regards,\n[Name]"},
+  B:{a:"Açı B — Doğru kişi",s:"RE: Biga Topliner gearboxes",b:"Dear [Name],\n\nIf gearbox sourcing sits with someone else in your engineering or purchasing team, could you point me to the right person? I'll keep it short.\n\nKind regards,\n[Name]"},
+  C:{a:"Açı C — Zamanlama",s:"RE: Second source for 2027",b:"Dear [Name],\n\nIf now isn't the right time, when would supplier planning for 2027 be a better moment to get back to you? I'll make a note and follow up then.\n\nKind regards,\n[Name]"}}}
+];
+var sq=0, sv="A";
+function renderSeq(){
+  var st=document.getElementById("seqSteps"); if(!st) return;
+  st.innerHTML=SEQ.map(function(x,i){return "<button role=\"tab\" class=\""+(i===sq?"on":"")+"\" data-i=\""+i+"\">"+esc(x.t)+"</button>"}).join("");
+  $("#seqVars").innerHTML=["A","B","C"].map(function(k){return "<button role=\"tab\" class=\""+(k===sv?"on":"")+"\" data-v=\""+k+"\">Seçenek "+k+"</button>"}).join("");
+  var m=SEQ[sq].v[sv];
+  $("#seqMail").innerHTML="<p class=\"angle\">"+esc(m.a)+"</p><p class=\"mhead\"><b>Subject:</b> "+esc(m.s)+"</p><pre>"+esc(m.b)+"</pre>";
+  $("#seqNote").textContent="Gönderim zamanı: "+SEQ[sq].t+". Yanıt gelirse dizi durur; olumsuz yanıt veya çıkış talebinde firma listeden çıkarılır.";
+}
+document.addEventListener("click",function(e){var b=e.target.closest("#seqSteps button");if(b){sq=+b.getAttribute("data-i");renderSeq()}var c=e.target.closest("#seqVars button");if(c){sv=c.getAttribute("data-v");renderSeq()}});
+renderSeq();
+
 /* RFQ demo */
 var STEPS=["Gelen talep","Çıkarılan teknik bilgiler","Eksik bilgiler","Müşteri cevap taslağı","Teknik ekip onayı","Teklif ve takip durumu"];
 var R={

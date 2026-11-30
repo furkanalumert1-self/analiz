@@ -1,8 +1,143 @@
-# Örnek İlk Temas E-postaları — Senaryo A (Yeni İhracat Müşterileri)
+# Örnek İlk Temas E-postaları — Sinyalle Bulunan Firmalar ve 3 Adımlı A/B/C Diziler
 
 > **TASLAK — gönderilmedi.** Aşağıdaki e-postalar gerçek şirket araştırmasına dayanan örneklerdir; hiçbir şirkete gönderilmemiştir. Gönderim yalnızca Ermaksan'ın onayı, doğrulanmış alıcı adresi ve uygun gönderim altyapısı ile yapılabilir. Kişi adı ve e-posta adresi üretilmemiştir; `[Name]` alanı doğrulanmış kişi bulunduğunda doldurulur.
 
 Akış: `Ürün seçimi → Hedef ülke → Firma araştırması → Ürün uyumu → Karar verici → Kişiselleştirilmiş e-posta → İnsan onayı → İlk temas → Yanıt → Takip → Satış fırsatı`
+
+## 0. Ana örnek — Peecon (Peeters Group), Hollanda · 3 adım × A/B/C
+
+**Nasıl bulduk:** Hollanda, Belçika ve Almanya'daki yem karma vagonu üreticilerinde Felemenkçe/Almanca "fabrika genişlemesi / yeni üretim holü" taraması.
+**Sinyal:** 16.10.2026 — Etten-Leur Patagonweg fabrikasının genişletilmesi sürüyor; yeni üretim holü 2027 baharında tamamlanacak (https://peecon.com/uitbreiding-fabriek-aan-de-patagonweg-in-etten-leur-in-volle-gang-2/).
+**Neden şimdi:** Kapasite artarken 2027 tedarikçi planlaması; 3 helezonlu Biga Topliner'da makine başına daha çok redüktör.
+**Kime:** Inkoop Manager; teknik onay: Engineering Manager. **Puan:** 93 (A).
+
+Süreç: hedef → sinyal taraması → firma ve karar verici doğrulama → kişiye özel 3 adımlı dizi (her adımda A/B/C) → Ermaksan onayı → gönderim → yanıt yönetimi ve görüşmenin satış ekibine aktarılması → aylık rapor. A/B/C aynı firmaya birlikte gönderilmez; Ermaksan bir açı seçer, benzer firmalarda diğerleri denenir.
+
+| Adım | A · sinyal açısı | B · ürün açısı | C · tedarik açısı |
+|---|---|---|---|
+| 1. e-posta · gün 0 | Your Patagonweg expansion – gearbox capacity for 2027 | Feed-mixer gearboxes for the Biga Topliner (3 augers) | A second source for feed-mixer gearboxes |
+| 2. e-posta · gün 4 | RE: Your Patagonweg expansion | RE: Feed-mixer gearboxes for the Biga Topliner | RE: A second source for feed-mixer gearboxes |
+| 3. e-posta · gün 10 | RE: Your Patagonweg expansion | RE: Biga Topliner gearboxes | RE: Second source for 2027 |
+
+**1. e-posta · gün 0 — Açı A — Sinyal: fabrika genişlemesi**
+
+Subject: Your Patagonweg expansion – gearbox capacity for 2027
+```
+Dear [Name],
+
+I read that the new production hall at Patagonweg should be ready in spring 2027 – congratulations.
+
+I work with Ermaksan Makina Dişli, a gear and gearbox manufacturer in Ankara. Among others, they build feed-mixer gearboxes (302 to 1002 series, angular and planetary) and grind their gears in-house.
+
+When output grows, gearbox lead times often become the bottleneck. Would it be useful to compare one of your current feed-mixer gearboxes with an Ermaksan equivalent before your 2027 supplier planning?
+
+Kind regards,
+[Name] – on behalf of Ermaksan Makina Dişli
+```
+
+**1. e-posta · gün 0 — Açı B — Ürün: 3 helezonlu Biga Topliner**
+
+Subject: Feed-mixer gearboxes for the Biga Topliner (3 augers)
+```
+Dear [Name],
+
+With three augers per machine, the Biga Topliner Mammoet needs three gearboxes where most mixers need one or two.
+
+Ermaksan Makina Dişli manufactures angular and planetary feed-mixer gearboxes (302, 502, 702 and 1002 types) and can match existing interfaces from a drawing or a nameplate.
+
+Would your engineering team be open to receiving a short comparison sheet for the gearbox you use on the Topliner?
+
+Kind regards,
+[Name] – on behalf of Ermaksan Makina Dişli
+```
+
+**1. e-posta · gün 0 — Açı C — Tedarik güvenliği: ikinci kaynak**
+
+Subject: A second source for feed-mixer gearboxes
+```
+Dear [Name],
+
+Many European feed-mixer manufacturers rely on one or two gearbox suppliers. Ermaksan Makina Dişli, a Turkish gear and gearbox maker, supplies feed-mixer, manure-spreader and bale-processor gearboxes and can work to customer drawings.
+
+We usually start small: one gearbox type, a technical comparison, and a sample only if your engineers are satisfied.
+
+Is a second source something Peecon is looking at for 2027?
+
+Kind regards,
+[Name] – on behalf of Ermaksan Makina Dişli
+```
+
+**2. e-posta · gün 4 — Açı A — Somut öneri**
+
+Subject: RE: Your Patagonweg expansion
+```
+Dear [Name],
+
+A short follow-up: if you send us the nameplate photo of one gearbox you use today, Ermaksan's engineers will prepare a one-page comparison (ratio, torque, interface, lead time). No commitment needed.
+
+Kind regards,
+[Name]
+```
+
+**2. e-posta · gün 4 — Açı B — Teknik veri**
+
+Subject: RE: Feed-mixer gearboxes for the Biga Topliner
+```
+Dear [Name],
+
+I've attached the data sheet for Ermaksan's 702 and 1002 type feed-mixer gearboxes. Ermaksan's engineers would be happy to check the fit against your current unit.
+
+Kind regards,
+[Name]
+```
+
+**2. e-posta · gün 4 — Açı C — Referans ve tesis**
+
+Subject: RE: A second source for feed-mixer gearboxes
+```
+Dear [Name],
+
+Some background on Ermaksan: an in-house gear plant in Ankara with CNC profile grinding, and gears, gearboxes and couplings built under one roof, including heavy-duty special gearboxes such as a ship-lifting unit with 322,500 Nm output torque. A 15-minute call with your purchasing team would be enough to see if it is worth a closer look.
+
+Kind regards,
+[Name]
+```
+
+**3. e-posta · gün 10 — Açı A — Nazik kapanış**
+
+Subject: RE: Your Patagonweg expansion
+```
+Dear [Name],
+
+I won't keep writing. If gearbox capacity becomes a topic while the new hall is ramping up, just reply to this email and we will send a comparison within a week.
+
+Kind regards,
+[Name]
+```
+
+**3. e-posta · gün 10 — Açı B — Doğru kişi**
+
+Subject: RE: Biga Topliner gearboxes
+```
+Dear [Name],
+
+If gearbox sourcing sits with someone else in your engineering or purchasing team, could you point me to the right person? I'll keep it short.
+
+Kind regards,
+[Name]
+```
+
+**3. e-posta · gün 10 — Açı C — Zamanlama**
+
+Subject: RE: Second source for 2027
+```
+Dear [Name],
+
+If now isn't the right time, when would supplier planning for 2027 be a better moment to get back to you? I'll make a note and follow up then.
+
+Kind regards,
+[Name]
+```
 
 ---
 
