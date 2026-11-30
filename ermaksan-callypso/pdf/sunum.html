@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Ermaksan × Callypso — Örnek Çalışma</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+@page{size:1280px 720px;margin:0}
+:root{--ink:#161c26;--ink2:#3a4352;--muted:#667085;--line:#dde2e8;--bg:#f6f7f9;--navy:#1d2430;--green:#1BA64F;--gd:#11793a;--gl:#e7f6ec;--amber:#b45309;--al:#fff4e5;--red:#b42318;--rl:#fdecea}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Inter,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.slide{width:1280px;height:720px;position:relative;overflow:hidden;background:#fff;page-break-after:always;padding:48px 56px 56px}
+.slide:last-child{page-break-after:auto}
+a{color:var(--gd);text-decoration:none}
+h1{font-size:60px;line-height:1.05;margin:0;color:var(--navy);font-weight:800;letter-spacing:-.02em}
+h2{font-size:30px;margin:0 0 6px;color:var(--navy);font-weight:800;letter-spacing:-.01em}
+h3{font-size:16px;margin:0 0 6px;color:var(--navy);font-weight:700}
+p{margin:0 0 8px}
+.kick{font:500 12px "JetBrains Mono",monospace;color:var(--gd);letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+.sub{font-size:15px;color:var(--ink2);margin-bottom:18px}
+.foot{position:absolute;left:56px;right:56px;bottom:20px;display:flex;justify-content:space-between;font-size:11px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+.badge{display:inline-block;font:600 11px "JetBrains Mono",monospace;background:var(--al);color:var(--amber);border:1px solid #f3d3a7;border-radius:5px;padding:3px 8px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.soft{background:var(--bg)}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.small{font-size:12px}.muted{color:var(--muted)}
+/* cover */
+.cover{background:var(--navy);color:#fff;padding:0}
+.cover .left{position:absolute;left:72px;top:120px;right:420px}
+.cover .kick{color:#9fe0b6}
+.cover h1{color:#fff;font-size:68px}
+.cover h1 em{font-style:normal;color:var(--green)}
+.cover .tag{font-size:24px;color:#d6dde6;margin-top:18px;line-height:1.35;max-width:640px}
+.cover .bottom{position:absolute;left:72px;bottom:56px;font-size:15px;color:#c9d2de}
+.cover .bottom b{color:#fff;display:block;font-size:17px;margin-bottom:4px}
+.gear{position:absolute;right:-120px;top:110px;width:560px;height:560px}
+.cover .strip{position:absolute;left:0;right:0;top:0;height:8px;background:var(--green)}
+/* products */
+.prod h3{border-bottom:3px solid var(--green);padding-bottom:6px;display:inline-block;font-size:17px}
+.prod p{font-size:12.5px;color:var(--ink2);line-height:1.45}
+.prod .who{font-size:12px;color:var(--ink)}
+.mkt{border-top:4px solid var(--green)}
+.mkt .num{font-size:13px;color:var(--ink2);margin:2px 0 6px}
+.mkt .num b{color:var(--navy)}
+.mkt p{font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.rank{float:right;font:800 30px Inter;color:var(--gl);line-height:1}
+/* leads */
+.lead h3{font-size:16px;margin-bottom:2px}
+.lead .meta{font-size:11.5px;color:var(--muted);margin-bottom:8px}
+.lead dl{margin:0;display:grid;grid-template-columns:96px 1fr;gap:5px 8px;font-size:12px;line-height:1.4}
+.lead dt{color:var(--muted)}.lead dd{margin:0;color:var(--ink)}
+.lead .links{margin-top:8px;font-size:11.5px;display:flex;gap:10px;flex-wrap:wrap}
+.note{font-size:11.5px;color:var(--muted);margin-top:10px}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:8px 0 16px}
+.flow div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;position:relative}
+.flow span{display:block;font:600 10px "JetBrains Mono",monospace;color:var(--gd);text-transform:uppercase}
+.flow b{display:block;font-size:14px;color:var(--navy);margin:2px 0}
+.flow small{font-size:11px;color:var(--muted);line-height:1.35;display:block}
+.flow div:not(:last-child):after{content:"→";position:absolute;right:-11px;top:38%;color:var(--green);font-weight:800}
+.mail{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:12px;line-height:1.5;background:#fff}
+.mail pre{white-space:pre-wrap;font:12px/1.5 Inter,sans-serif;margin:6px 0 0}
+.mail .h{border-bottom:1px solid var(--line);padding-bottom:6px;font-size:12px}
+ul.t{list-style:none;padding:0;margin:0}
+ul.t li{padding-left:16px;position:relative;font-size:12.5px;margin-bottom:6px;line-height:1.45;color:var(--ink2)}
+ul.t li:before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:2px;background:var(--green)}
+/* rfq */
+.rfqmail{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;font:11.2px/1.45 "JetBrains Mono",monospace;white-space:pre-wrap;color:var(--ink)}
+table.kv{width:100%;border-collapse:collapse;font-size:12.5px}
+table.kv td{padding:6px 8px;border-bottom:1px solid var(--line)}
+table.kv td:first-child{color:var(--muted);width:40%}
+.st{font-size:10px;font-weight:700;border-radius:4px;padding:1px 5px;margin-left:6px}
+.ok{background:var(--gl);color:var(--gd)}.warn{background:var(--al);color:var(--amber)}.miss{background:var(--rl);color:var(--red)}
+.misslist{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:11.5px;margin-top:6px}
+.misslist div:before{content:"• ";color:var(--red);font-weight:800}
+.steps{display:flex;gap:6px;margin-top:10px}
+.steps div{flex:1;font-size:11px;text-align:center;background:var(--navy);color:#fff;border-radius:6px;padding:6px 4px}
+.steps div.h{background:var(--gd)}
+.guard{margin-top:10px;border-left:4px solid var(--red);background:var(--rl);padding:8px 12px;border-radius:0 8px 8px 0;font-size:11.5px;line-height:1.4}
+/* pilot */
+.wk{border-top:4px solid var(--green)}
+.wk span{font:600 11px "JetBrains Mono",monospace;color:var(--gd)}
+.wk p{font-size:12px;color:var(--ink2);line-height:1.45;margin:0}
+.closing{background:var(--navy);color:#fff;border-radius:14px;padding:20px 22px;font-size:17px;line-height:1.45}
+.closing .s{color:#9fe0b6;font-weight:700;font-size:13px;margin-top:10px}
+.linkbox{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.linkbox img{width:112px;height:112px}
+.linkbox a{font-size:17px;font-weight:700}
+
+/* v2 scale-up */
+h2{font-size:36px;margin-bottom:8px}
+.kick{font-size:13px}
+.sub{font-size:17px;margin-bottom:22px}
+.card{padding:18px 20px}
+.prod h3{font-size:20px}.prod p{font-size:15px}.prod .who{font-size:14.5px}
+.mkt h3{font-size:20px}.mkt .num{font-size:15px}.mkt p{font-size:15px}.rank{font-size:40px}
+.lead h3{font-size:20px}.lead .meta{font-size:13.5px;margin-bottom:12px}
+.lead dl{grid-template-columns:104px 1fr;gap:9px 10px;font-size:14.5px}
+.lead .links{font-size:13.5px;margin-top:14px}
+.note{font-size:13.5px;margin-top:16px}
+.flow b{font-size:17px}.flow small{font-size:13px}.flow span{font-size:11px}.flow div{padding:13px 14px}
+.mail{font-size:14px;padding:16px 18px}.mail pre{font-size:14px;line-height:1.55}.mail .h{font-size:14px}
+ul.t li{font-size:15px;margin-bottom:9px}
+h3{font-size:18px}
+.rfqmail{font-size:13.2px;line-height:1.5;padding:16px}
+table.kv{font-size:15px}table.kv td{padding:7px 8px}
+.st{font-size:11px}
+.misslist{font-size:14px;gap:6px 16px}
+.steps div{font-size:14px;padding:9px 4px}.steps{margin-top:16px}
+.guard{font-size:14px;padding:11px 14px;margin-top:14px}
+.wk h3{font-size:19px}.wk p{font-size:14.5px}
+.closing{font-size:21px;padding:24px 26px}.closing .s{font-size:15px}
+.linkbox img{width:150px;height:150px}.linkbox a{font-size:21px}
+.foot{font-size:12px}
+.cover .pg{position:absolute;right:56px;bottom:56px;color:#7d8899;font-size:12px}
+</style>
+</head>
+<body>
+
+<!-- 1 COVER -->
+<section class="slide cover">
+  <div class="strip"></div>
+  <svg class="gear" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="none" stroke="#2c3646" stroke-width="10"><circle cx="100" cy="100" r="62"/></g>
+    <g fill="#2c3646">
+      <script></script>
+    </g>
+    <g id="teeth" fill="#263040"></g>
+    <circle cx="100" cy="100" r="30" fill="none" stroke="#1BA64F" stroke-width="6"/>
+  </svg>
+  <div class="left">
+    <p class="kick">Örnek çalışma · Kasım 2026</p>
+    <h1>Ermaksan Makina Dişli <em>×</em> Callypso</h1>
+    <p class="tag">Yurt Dışı Müşteri Kazanımı ve Teknik Satış Süreçlerinde Yapay Zekâ</p>
+  </div>
+  <div class="bottom"><b>Ermaksan Makina Dişli için özel hazırlanmış örnek çalışma</b>CallypsoTech</div>
+  <div class="pg">1 / 6</div>
+</section>
+
+<!-- 2 OPPORTUNITIES -->
+<section class="slide">
+  <p class="kick">01 · Ticari fırsatlar</p>
+  <h2>Ermaksan ürünleri için yurt dışı fırsatlar</h2>
+  <p class="sub">Ürün grupları ermaksandisli.com.tr'den doğrulandı; hedef segmentler araştırmada bulunan gerçek firma tiplerine dayanıyor.</p>
+  <div class="g4">
+    <div class="card prod"><h3>Dişliler</h3><p>Spiral konik, helis, düz, konik, çavuş, zincir, sonsuz, çember, kremayer, beveloid</p><p class="who"><b>Segment:</b> redüktör bakım şirketleri, tarım ve vinç üreticileri</p></div>
+    <div class="card prod"><h3>Redüktörler</h3><p>Planet, yem karma, twinshaft, panmikser, transmikser, konveyör, helezon, kule dönüş, ağır hizmet</p><p class="who"><b>Segment:</b> yem karma vagonu, beton mikseri ve konveyör üreticileri</p></div>
+    <div class="card prod"><h3>Kaplinler</h3><p>Dişli, elastik ve turbo hidrolik kaplin</p><p class="who"><b>Segment:</b> güç aktarım distribütörleri, konveyör ve madencilik üreticileri</p></div>
+    <div class="card prod"><h3>Özel üretim &amp; bakım</h3><p>Çizime/numuneye göre dişli, özel grup redüktörler, redüktör yenileme</p><p class="who"><b>Segment:</b> markadan bağımsız redüktör servis şirketleri</p></div>
+  </div>
+  <h3 style="margin-top:20px">Öncelikli üç pazar <span class="small muted" style="font-weight:500">— HS 8483 ithalatı, UN Comtrade 2024</span></h3>
+  <div class="g3">
+    <div class="card mkt"><span class="rank">1</span><h3>Polonya</h3><p class="num">İthalat <b>2,26 mlr USD</b> · Türkiye'den <b>97,8 mn USD</b> (%4,3)</p><p>Yem karma vagonu, gübre dağıtıcı ve konveyör üreticileri. Önerilen ilk pilot pazarı.</p></div>
+    <div class="card mkt"><span class="rank">2</span><h3>Almanya</h3><p class="num">İthalat <b>6,30 mlr USD</b> · Türkiye'den <b>204,8 mn USD</b> (%3,2)</p><p>Beton mikseri, yem karma, konveyör üreticileri ve redüktör servis şirketleri.</p></div>
+    <div class="card mkt"><span class="rank">3</span><h3>İtalya</h3><p class="num">İthalat <b>2,10 mlr USD</b> · dişli kutuları (8483.40) <b>710 mn USD</b></p><p>Unifeed yem karma ve beton mikseri üreticilerinin merkezi.</p></div>
+  </div>
+  <div class="foot"><span>Ermaksan × Callypso · Örnek çalışma</span><span>2 / 6</span></div>
+</section>
+
+<!-- 3 LEADS -->
+<section class="slide">
+  <p class="kick">02 · Gerçek potansiyel müşteriler</p>
+  <h2>Ermaksan İçin Kimlere Ulaşabiliriz?</h2>
+  <p class="sub" style="margin-bottom:12px">149 yurt dışı firma incelendi; 96'sının faaliyeti ürünlerinizle örtüşüyor. Aşağıda dört örnek — tamamı web sitesi ve kaynağıyla doğrulandı.</p>
+  <div class="g4">
+    <div class="card lead"><h3>Metal-Fach</h3><p class="meta">Polonya · Sokółka · tarım makineleri</p>
+      <dl><dt>İlgili ürün</dt><dd>Yem karma, gübre römorku, balya parçalama redüktörleri</dd>
+      <dt>Neden</dt><dd>Yem karma vagonu, gübre dağıtıcı ve balya ekipmanı üretiyor; Eylül 2026'da ürün hattını genişletti</dd>
+      <dt>Karar verici</dt><dd>Purchasing Manager; teknik: R&amp;D Manager</dd></dl>
+      <div class="links"><a href="https://metalfach.com.pl/">metalfach.com.pl</a><a href="https://www.farmer.pl/agrosfera/farmertv/metal-fach-rozwija-linie-agro-truck-i-wprowadza-nowe-ladowacze,184299.html">Kaynak ↗</a></div></div>
+    <div class="card lead"><h3>SILOKING</h3><p class="meta">Almanya · Tittmoning · tarım makineleri</p>
+      <dl><dt>İlgili ürün</dt><dd>Yem karma redüktörü, planet redüktör</dd>
+      <dt>Neden</dt><dd>Yem karma vagonu üreticisi; ana fabrikasını genişletiyor (kurumsal paylaşım)</dd>
+      <dt>Karar verici</dt><dd>Head of Purchasing; teknik: Leitung Konstruktion</dd></dl>
+      <div class="links"><a href="https://www.siloking.com/">siloking.com</a><a href="https://www.instagram.com/p/DCtei5vvBCk/">Kaynak ↗</a></div></div>
+    <div class="card lead"><h3>Storti</h3><p class="meta">İtalya · Belfiore (VR) · tarım makineleri</p>
+      <dl><dt>İlgili ürün</dt><dd>Yem karma redüktörü, planet redüktör</dd>
+      <dt>Neden</dt><dd>Yem karma vagonu üreticisi; yeni üretim binası Kasım 2025'ten beri faaliyette; Polonya'da iştiraki var</dd>
+      <dt>Karar verici</dt><dd>Purchasing Manager; teknik: Technical Director</dd></dl>
+      <div class="links"><a href="https://www.storti.com/">storti.com</a><a href="https://www.assind.cr.it/allegati/Storti-Spa.pdf">Kaynak ↗</a></div></div>
+    <div class="card lead"><h3>Wiggert &amp; Co.</h3><p class="meta">Almanya · Karlsruhe · beton teknolojisi</p>
+      <dl><dt>İlgili ürün</dt><dd>Planet / panmikser redüktörü</dd>
+      <dt>Neden</dt><dd>Planet karşı akımlı beton mikseri ve karıştırma tesisi üreticisi</dd>
+      <dt>Karar verici</dt><dd>Geschäftsführer (künyede yayımlı); teknik: Konstruktion</dd></dl>
+      <div class="links"><a href="https://www.wiggert.com/">wiggert.com</a><a href="https://www.wiggert.com/impressum/">Künye ↗</a></div></div>
+  </div>
+  <p class="note">Bu firmalar yalnızca <b>potansiyel alıcı örneğidir</b>; satın alma niyetleri veya mevcut tedarikçi durumları doğrulanmamıştır. Kişi e-postası üretilmemiştir. Tam liste ve filtreler: <a href="https://ermaksan-callypso.vercel.app/#musteriler">ermaksan-callypso.vercel.app</a></p>
+  <div class="foot"><span>Ermaksan × Callypso · Örnek çalışma</span><span>3 / 6</span></div>
+</section>
+
+<!-- 4 SCENARIO -->
+<section class="slide">
+  <p class="kick">03 · Örnek müşteri kazanımı senaryosu</p>
+  <h2>Polonya pilot pazarından bir örnek: Metal-Fach</h2>
+  <div class="flow">
+    <div><span>Ermaksan ürünü</span><b>Yem karma redüktörü</b><small>502/702 tip + gübre römorku, balya parçalama</small></div>
+    <div><span>Hedef firma</span><b>Metal-Fach</b><small>T659 Bel-Mix yem karma vagonu, gübre dağıtıcı</small></div>
+    <div><span>Karar verici</span><b>Purchasing Manager</b><small>teknik onay: R&amp;D Manager</small></div>
+    <div><span>İlk temas</span><b>Kişiselleştirilmiş e-posta</b><small>Ermaksan onayıyla gönderilir</small></div>
+    <div><span>Takip</span><b>5. ve 12. gün</b><small>yanıt yoksa nazik kapanış</small></div>
+  </div>
+  <div class="g2" style="grid-template-columns:1.35fr 1fr">
+    <div class="mail"><span class="badge">TASLAK — gönderilmemiştir</span>
+      <p class="h" style="margin-top:8px"><b>Subject:</b> Gearboxes for Bel-Mix feed mixers and spreaders – second source from Turkey</p>
+<pre>Dear [Name],
+
+I saw that Metal-Fach is extending its Agro Truck line this autumn. As your range grows, I wanted to introduce Ermaksan Makina Dişli – a gear and gearbox manufacturer in Ankara that produces feed-mixer gearboxes (302/502/702/1002 angular and planetary types), manure-spreader and bale-processor gearboxes.
+
+We grind our own gears on CNC profile grinding machines, so we can also work to your drawings for gear sets and special ratios.
+
+Would it be useful if we sent the technical data sheet for our 702-type feed-mixer gearbox, so your engineering team can compare it with your current unit?
+
+Kind regards,
+[Name], Export Sales – Ermaksan Makina Dişli</pre></div>
+    <div>
+      <h3>Mesajı kişisel yapan</h3>
+      <ul class="t">
+        <li>Firmanın kendi ürün hattına ve güncel haberine (farmer.pl, 28.09.2026) atıf</li>
+        <li>Üç ayrı Ermaksan tarım redüktörüyle örtüşen ürün yelpazesi</li>
+        <li>Somut ve küçük bir sonraki adım: teknik veri sayfası karşılaştırması</li>
+      </ul>
+      <h3 style="margin-top:14px">Takip</h3>
+      <ul class="t">
+        <li><b>5. gün:</b> mevcut redüktörün etiketi veya çizimi ile karşılaştırma tablosu önerisi</li>
+        <li><b>12. gün:</b> 2027 planlaması için numune / teknik görüşme kapısı açık bırakılır</li>
+      </ul>
+      <p class="muted" style="margin-top:10px;font-size:13.5px">Kişi adı ve e-posta adresi yalnızca doğrulandıktan sonra kullanılır; hiçbir mesaj Ermaksan onayı olmadan gönderilmez.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Ermaksan × Callypso · Örnek çalışma</span><span>4 / 6</span></div>
+</section>
+
+<!-- 5 RFQ -->
+<section class="slide">
+  <p class="kick">04 · Örnek teknik teklif otomasyonu</p>
+  <h2>Gelen bir RFQ'dan teklif hazırlığına <span class="badge" style="vertical-align:middle;margin-left:8px">SİMÜLASYON · örnek talep</span></h2>
+  <div class="g2" style="grid-template-columns:1fr 1.05fr;margin-top:10px">
+<div class="rfqmail">Subject: RFQ – Custom Helical Gear Manufacturing
+
+Hello,
+We are looking for a supplier for custom helical gears used in our industrial machinery.
+
+Initial requirements:
+- Gear type: Helical gear
+- Module: 5 mm
+- Number of teeth: 42
+- Material: 18CrNiMo7-6
+- Quantity: 100 units
+- Application: Industrial transmission system
+- Requested delivery: 8 weeks
+- Technical drawing: To be provided
+
+Could you please confirm your manufacturing capability, estimated lead time and quotation requirements?
+Best regards.</div>
+    <div>
+      <h3>Callypso'nun çıkardığı bilgiler</h3>
+      <table class="kv">
+        <tr><td>Ürün</td><td><b>Helis dişli</b><span class="st ok">Net</span></td></tr>
+        <tr><td>Miktar</td><td><b>100 adet</b><span class="st ok">Net</span></td></tr>
+        <tr><td>Modül</td><td><b>5 mm</b><span class="st warn">Normal / alın?</span></td></tr>
+        <tr><td>Diş sayısı</td><td><b>42</b><span class="st ok">Net</span></td></tr>
+        <tr><td>Malzeme</td><td><b>18CrNiMo7-6</b><span class="st ok">Net</span></td></tr>
+        <tr><td>İstenen teslim</td><td><b>8 hafta</b><span class="st warn">Doğrulanmalı</span></td></tr>
+        <tr><td>Teknik çizim</td><td><b>Eksik</b><span class="st miss">Eksik</span></td></tr>
+      </table>
+      <h3 style="margin-top:10px">Teklif öncesi eksik bilgiler</h3>
+      <div class="misslist"><div>Teknik çizim ve revizyon</div><div>Helis açısı ve yönü</div><div>Basınç açısı</div><div>Diş genişliği</div><div>Tolerans / kalite sınıfı</div><div>Isıl işlem ve sertlik</div><div>Yüzey kalitesi</div><div>Test ve sertifika</div></div>
+    </div>
+  </div>
+  <div class="steps"><div class="h">Eksik bilgi listesi</div><div>Müşteri cevap taslağı</div><div>Teknik ekip incelemesi</div><div>Teklif hazırlama</div><div>Takip hatırlatması</div></div>
+  <p class="guard"><b>Yapay zekâ karar vermez:</b> üretilebilirlik, teknik uygunluk, malzeme alternatifi, fiyat ve teslim tarihi yalnızca Ermaksan mühendisleri ve satış ekibi tarafından belirlenir. Teknik çizimler izin olmadan harici servislere gönderilmez.</p>
+  <div class="foot"><span>Ermaksan × Callypso · Örnek çalışma</span><span>5 / 6</span></div>
+</section>
+
+<!-- 6 PILOT -->
+<section class="slide">
+  <p class="kick">05 · Pilot çalışma ve sonraki adım</p>
+  <h2>30 günlük pilot önerisi</h2>
+  <p class="sub" style="margin-bottom:12px">Önerilen başlangıç: <b>Polonya × yem karma ve tarım makinesi redüktörleri</b> — ürün grubu ve ülke birlikte kesinleştirilir.</p>
+  <div class="g4">
+    <div class="card wk"><span>HAFTA 1</span><h3>Araştırma</h3><p>Öncelikli ürün grubu ve hedef ülke, ideal müşteri profili, mevcut müşteri çakışma kontrolü, RFQ sürecinin anlaşılması</p></div>
+    <div class="card wk"><span>HAFTA 2</span><h3>Yapılandırma</h3><p>Kaynaklı firma listesi, karar verici doğrulama, onaya sunulan mesajlar, örnek RFQ işleme</p></div>
+    <div class="card wk"><span>HAFTA 3</span><h3>Kontrollü uygulama</h3><p>Onaylı kişiselleştirilmiş iletişim, yetkili RFQ'ların ön analizi, teknik ekip geri bildirimi</p></div>
+    <div class="card wk"><span>HAFTA 4</span><h3>Ölçüm</h3><p>Uygun firma, olumlu yanıt, nitelikli fırsat, işlenen RFQ, teklif ön hazırlık süresi, takip edilen teklif</p></div>
+  </div>
+  <div class="g2" style="margin-top:16px;grid-template-columns:1.1fr 1fr">
+    <div>
+      <p style="font-size:16px;color:var(--ink2);line-height:1.5">Callypso, Ermaksan satış ekibinin yerini almaz; araştırma, ilk taslak ve takip hatırlatma işlerini üstlenerek ekibin zamanını teknik görüşmelere ve tekliflere ayırmasını destekler. Her mesaj ve her teknik karar Ermaksan onayından geçer.</p>
+      <div class="linkbox"><img src="qr.svg" alt="QR kod">
+        <div><p class="small muted" style="margin:0">Detaylı analiz, potansiyel müşteri filtresi, RFQ demosu ve ROI hesaplayıcısı</p><a href="https://ermaksan-callypso.vercel.app/">ermaksan-callypso.vercel.app</a></div></div>
+    </div>
+    <div class="closing">“Ermaksan Makina Dişli için belirleyeceğimiz ürün grubu ve hedef pazardan başlayarak yeni yurt dışı müşteri fırsatlarını araştırabilir, teknik teklif ve takip süreçlerini daha sistematik hale getirebiliriz.”<div class="s">CallypsoTech</div></div>
+  </div>
+  <div class="foot"><span>Pilot satış veya toplantı garantisi içermez · Kaynaklar: ermaksandisli.com.tr, UN Comtrade, firma web siteleri (30.11.2026)</span><span>6 / 6</span></div>
+</section>
+
+<script>
+(function(){var g=document.getElementById('teeth');if(!g)return;var n=18,s='';for(var i=0;i<n;i++){var a=i*360/n;s+='<rect x="92" y="18" width="16" height="22" rx="3" transform="rotate('+a+' 100 100)"/>'}g.innerHTML=s})();
+</script>
+</body>
+</html>
