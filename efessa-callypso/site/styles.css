@@ -138,6 +138,9 @@ p{margin:0 0 .8em}
 .roi-out .o.wide b{font-size:15px}
 
 /* Packages */
+.price{margin:2px 0 4px;display:flex;align-items:baseline;gap:6px}
+.price b{font-size:30px;color:var(--accent);letter-spacing:-.02em}
+.price span{font-size:13px;color:var(--muted)}
 .pkg-sub{color:var(--muted);font-size:13.5px}
 .ticks{list-style:none;padding:0;margin:0}
 .ticks li{position:relative;padding:6px 0 6px 22px;font-size:14px;border-bottom:1px dashed var(--line)}
@@ -183,3 +186,4 @@ p{margin:0 0 .8em}
   .topbar,.filters,.tabs,.steps{display:none}
   .sec{padding:24px 0;break-inside:avoid}
 }
+#isbirligi .grid-3 + .small{margin-top:14px}
