@@ -1,0 +1,1046 @@
+{
+ "meta": {
+  "tarih": "2026-11-30",
+  "agirliklar": {
+   "onem": 15,
+   "rekabet": 15,
+   "odeme": 10,
+   "lead": 10,
+   "mvp": 10,
+   "abonelik": 10,
+   "uyum": 10,
+   "satis": 5,
+   "operasyon": 5,
+   "olcek": 5,
+   "regulasyon": 5
+  },
+  "kriterler": {
+   "onem": "Problemin önemi ve aciliyeti",
+   "rekabet": "Türkiye'deki rekabet avantajı",
+   "odeme": "Müşterinin ödeme isteği",
+   "lead": "Lead bulma kolaylığı",
+   "mvp": "MVP geliştirme kolaylığı",
+   "abonelik": "Düzenli abonelik potansiyeli",
+   "uyum": "Mevcut teknik deneyimle uyum",
+   "satis": "Satış sürecinin kolaylığı",
+   "operasyon": "Operasyonel maliyetin düşüklüğü",
+   "olcek": "Global ölçeklenebilirlik",
+   "regulasyon": "Regülasyon ve entegrasyon kolaylığı"
+  }
+ },
+ "firsatlar": [
+  {
+   "id": "kayit-guvence",
+   "ad": "KayıtGüvence — Çok Üreticili Kayıt Bütünlüğü Denetçisi",
+   "ozet": "Santral/CDR kayıtlarını çağrı kayıt sistemiyle her gün otomatik eşleştirip eksik, sessiz, tek yönlü veya bozuk kayıtları raporlayan bağımsız denetim yazılımı.",
+   "problem": "Kayıt sistemi yalnızca aldığı çağrıyı raporlar; kaydedilmeyen, ses paketi olmayan veya tek kanallı kayıtlar ancak bir şikâyet/denetim sırasında fark edilir. Bugün kontrol manuel SQL sorguları ve örneklemeyle yapılır.",
+   "kategori": "C",
+   "global_ornekler": [
+    "Verint Capture Verification",
+    "Kerv CDR Assure",
+    "NICE Compliance Assurance",
+    "Uniphore U-Capture Quality of Recording"
+   ],
+   "global_web": [
+    "https://verint.com/financial-compliance/automated-verification",
+    "https://kerv.com/?p=51964",
+    "https://niceactimize.com/compliance/compliance-assurance.html",
+    "https://www.uniphore.com/wp-content/uploads/2023/05/U-Capture_Quality_of_Recording.pdf"
+   ],
+   "tr_rakipler": "Bağımsız ürün tespit edilemedi. Kayıt üreticilerinin kendi raporları (Verint/NICE eklentileri) ve bulut santrallerin temel kayıt modülleri (ör. Verimor görüşme kaydı) var.",
+   "tr_bosluk": "Üreticiden bağımsız, çok sistemli (Avaya/Genesys/Cisco + Verint/NICE/yerli kayıt) günlük mutabakat ve KVKK saklama/imha raporu sunan ürün görülmedi.",
+   "rekabet_sinifi": 1,
+   "hedef": "Bankalar, sigorta, aracı kurumlar, BPO'lar, 100+ koltuklu iç çağrı merkezleri",
+   "karar_verici": [
+    "Çağrı Merkezi Teknoloji Müdürü",
+    "Ses/Telekom Altyapı Müdürü",
+    "Uyum (Compliance) Müdürü",
+    "Bilgi Güvenliği Müdürü"
+   ],
+   "fiyat": "Kurulum 1.500–3.000 $ + koltuk başı 2–4 $/ay (min. 400 $/ay)",
+   "mvp_sure": "6–8 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Orta-Yüksek (güvenlik incelemesi)",
+   "entegrasyon": "Santral CDR (Avaya CMS/CDR, Genesys Cloud API, Cisco CDR), kayıt veritabanı (salt-okunur SQL), opsiyonel ses dosyası erişimi",
+   "riskler": [
+    "Banka güvenlik süreçleri uzun",
+    "Ses dosyasına erişim KVKK açısından ek yük",
+    "Üretici API/şema farklılıkları"
+   ],
+   "puan": {
+    "onem": 9,
+    "rekabet": 9,
+    "odeme": 8,
+    "lead": 7,
+    "mvp": 7,
+    "abonelik": 9,
+    "uyum": 10,
+    "satis": 5,
+    "operasyon": 8,
+    "olcek": 7,
+    "regulasyon": 6
+   },
+   "kanit": "orta",
+   "skor": 81.0,
+   "sira": 1
+  },
+  {
+   "id": "hat-nabzi",
+   "ad": "HatNabzı — 0850/444 Numara ve IVR Sentetik İzleme",
+   "ozet": "Müşteri hizmetleri numaralarını gün boyu otomatik arayıp bağlantı, IVR menüsü, bekleme süresi ve ses kalitesini ölçen, arıza olunca dakikalar içinde uyaran SaaS.",
+   "problem": "Numara/IVR arızaları (yanlış yönlendirme, ölü hava, tek yönlü ses, kapalı menü) genellikle müşteri şikâyetiyle fark edilir. IVR değişikliklerinden sonra test elle aranarak yapılır.",
+   "kategori": "B",
+   "global_ornekler": [
+    "Cyara Pulse/Velocity",
+    "Spearline Voice Assure",
+    "Klearcom"
+   ],
+   "global_web": [
+    "https://cyara.com/solutions/ivr-testing",
+    "https://www.capterra.com/p/188440/SpearLine/",
+    "https://klearcom.com/pricing/"
+   ],
+   "tr_rakipler": "Yerli ürün tespit edilemedi. Global ürünler (Cyara/Spearline/Klearcom) kurumsal fiyatlı (Klearcom AWS'de 12 ay 90.000 $).",
+   "tr_bosluk": "Türkçe IVR, yerel operatör hatları ve TL bütçesine uygun, entegrasyonsuz kurulabilen izleme yok.",
+   "rekabet_sinifi": 3,
+   "hedef": "444/0850 hattı işleten e-ticaret, havayolu, enerji, telekom, banka, sigorta, kamu hizmetleri",
+   "karar_verici": [
+    "Müşteri Deneyimi Direktörü",
+    "Çağrı Merkezi Operasyon Müdürü",
+    "IVR/Self-servis Ürün Sahibi",
+    "NOC Müdürü"
+   ],
+   "fiyat": "Numara başı 49–99 $/ay; IVR senaryo paketi 299–799 $/ay",
+   "mvp_sure": "3–4 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Düşük-Orta",
+   "entegrasyon": "Yok (dışarıdan arama). Operatörden SIP trunk/DID, Asterisk/SIPp/baresip, STT ile menü doğrulama",
+   "riskler": [
+    "Test çağrısı dakika maliyeti",
+    "IVR değişince senaryo bakımı",
+    "Çağrı başlatmanın operatör/BTK açısından hukuki teyidi"
+   ],
+   "puan": {
+    "onem": 8,
+    "rekabet": 9,
+    "odeme": 7,
+    "lead": 8,
+    "mvp": 7,
+    "abonelik": 9,
+    "uyum": 9,
+    "satis": 6,
+    "operasyon": 6,
+    "olcek": 5,
+    "regulasyon": 6
+   },
+   "kanit": "orta",
+   "skor": 77.0,
+   "sira": 2
+  },
+  {
+   "id": "cx-gozlem",
+   "ad": "CXGözlem — Bulut Contact Center Gözlemlenebilirlik (Genesys Cloud odaklı)",
+   "ozet": "Genesys Cloud / Amazon Connect ve ajan uç noktalarından veri toplayıp çağrı düşmesi, kalite ve ajan ortamı sorunlarını tek ekranda gösteren, olayları ITSM'e açan izleme katmanı.",
+   "problem": "CCaaS platformu kendi raporlarını sunar ama sorunun ağ mı, ajan bilgisayarı mı, operatör mü, platform mu olduğunu ayırmak zor; G2 yorumlarında çağrı düşmeleri ve raporlamanın Power BI/API'ye bağımlılığı tekrar ediyor.",
+   "kategori": "B",
+   "global_ornekler": [
+    "Operata",
+    "IR Collaborate",
+    "Nectar DXP"
+   ],
+   "global_web": [
+    "https://operata.com",
+    "https://www.ir.com/guides/genesys-cloud-monitoring",
+    "https://aithority.com/it-and-devops/cloud/nectar-expands-genesys-cloud-observability-with-new-operational-intelligence-capabilities/"
+   ],
+   "tr_rakipler": "Doğrudan rakip tespit edilemedi; entegratörler ve iç ekipler Splunk/Grafana ile DIY yapıyor (varsayım).",
+   "tr_bosluk": "Türkiye'de Genesys Cloud'a geçen kurumlar için yerel destekli, TL fiyatlı gözlemlenebilirlik yok.",
+   "rekabet_sinifi": 1,
+   "hedef": "Genesys Cloud / Amazon Connect kullanan 50+ ajanlı kurumlar ve BPO'lar",
+   "karar_verici": [
+    "CC Teknoloji Müdürü",
+    "Genesys Platform Sahibi",
+    "NOC/Operasyon Müdürü"
+   ],
+   "fiyat": "Ajan başı 3–6 $/ay (min. 500 $/ay)",
+   "mvp_sure": "6 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "Genesys Cloud Platform API + Notifications (WebSocket), opsiyonel ajan masaüstü ajanı, ServiceNow/Jira",
+   "riskler": [
+    "Genesys'in kendi araçlarını geliştirmesi",
+    "Platform API limitleri",
+    "Türkiye'de Genesys Cloud müşteri sayısı doğrulanmadı"
+   ],
+   "puan": {
+    "onem": 8,
+    "rekabet": 9,
+    "odeme": 7,
+    "lead": 7,
+    "mvp": 6,
+    "abonelik": 9,
+    "uyum": 9,
+    "satis": 5,
+    "operasyon": 7,
+    "olcek": 7,
+    "regulasyon": 8
+   },
+   "kanit": "orta",
+   "skor": 77.0,
+   "sira": 3
+  },
+  {
+   "id": "sip-kopilot",
+   "ad": "SIPKopilot — PCAP/HEP için Yapay Zekâ Destekli SIP Arıza Analizi",
+   "ozet": "SIP/RTP yakalamalarını (pcap veya HEP akışı) yükleyince çağrı akışını çizen, hatayı (ör. NAT kaynaklı tek yönlü ses, 488 codec uyuşmazlığı) açıklayan ve çözüm öneren SaaS.",
+   "problem": "SIP hata ayıklama sngrep/Wireshark ile manuel ve uzmanlık isteyen bir iş; voice AI şirketleri bile PCAP okuyabilen telefon mühendisi arıyor. Reddit'te tek yönlü ses ve trunk sorunları sürekli tekrar ediyor.",
+   "kategori": "A",
+   "global_ornekler": [
+    "HOMER/SIPCAPTURE",
+    "sngrep",
+    "VoIPmonitor",
+    "SIP3"
+   ],
+   "global_web": [
+    "https://sipcapture.org",
+    "https://github.com/irontec/sngrep",
+    "https://www.voipmonitor.org/",
+    "https://sip3.io"
+   ],
+   "tr_rakipler": "Yerli ürün tespit edilemedi; operatör/entegratör ekipleri açık kaynak araçları elle kullanıyor.",
+   "tr_bosluk": "Açık kaynak araçlar veriyi gösteriyor ama yorumlamıyor; AI destekli kök neden analizi sunan SaaS ne Türkiye'de ne globalde yaygın.",
+   "rekabet_sinifi": 1,
+   "hedef": "VoIP operatörleri, bulut santral sağlayıcıları, PBX entegratörleri/MSP'ler, voice AI şirketleri (global)",
+   "karar_verici": [
+    "VoIP/NOC Mühendislik Müdürü",
+    "Teknik Destek Müdürü",
+    "CTO (küçük sağlayıcılarda)"
+   ],
+   "fiyat": "Ücretsiz katman + 49 $/ay (bireysel) / 299 $/ay (ekip) / 999 $/ay (HEP akışı + API)",
+   "mvp_sure": "3 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Düşük (self-servis)",
+   "entegrasyon": "Pcap yükleme, HEP alıcı, Homer API; LLM (Anthropic/OpenAI) yalnızca metadata ile",
+   "riskler": [
+    "Düşük ACV; çok müşteri gerekir",
+    "Pcap'lerde kişisel veri (numara) — maskeleme gerekli",
+    "Açık kaynak alışkanlığı ödeme isteğini düşürebilir"
+   ],
+   "puan": {
+    "onem": 7,
+    "rekabet": 8,
+    "odeme": 6,
+    "lead": 7,
+    "mvp": 8,
+    "abonelik": 7,
+    "uyum": 10,
+    "satis": 7,
+    "operasyon": 8,
+    "olcek": 9,
+    "regulasyon": 9
+   },
+   "kanit": "orta",
+   "skor": 77.0,
+   "sira": 4
+  },
+  {
+   "id": "ses-ajan-test",
+   "ad": "AjanSınav — Türkçe Voice AI Ajanları için Telefon Üzerinden Test ve İzleme",
+   "ozet": "Voice AI ajanlarını gerçek telefon hattı üzerinden Türkçe aksan, gürültü ve kesinti senaryolarıyla arayıp puanlayan; üretimdeki çağrıları izleyip regresyonu yakalayan platform.",
+   "problem": "Voice agent geliştiricileri her prompt değişikliğinde ajanı elle arıyor (Reddit: 'haftada 40 kez kendi ajanımı arıyorum'); üretimde gecikme ve 'kendinden emin yanlış cevap' riskleri var. Global araçlar Türkçe ve yerel telefon koşullarına odaklı değil.",
+   "kategori": "F",
+   "global_ornekler": [
+    "Hamming",
+    "Cekura",
+    "Coval",
+    "Roark"
+   ],
+   "global_web": [
+    "https://hamming.ai",
+    "https://www.cekura.ai/pricing",
+    "https://www.coval.ai",
+    "https://www.ycombinator.com/companies/roark"
+   ],
+   "tr_rakipler": "Doğrudan rakip tespit edilemedi. Global araçlar kullanılabilir ama Türkçe senaryo/aksan ve yerel PSTN odaklı değil.",
+   "tr_bosluk": "Türkiye'de Sestek, Mplus/Buzzeasy, Sesvia gibi sesli AI sağlayıcıları ve bunları kullanan bankalar/e-ticaret için yerel test/QA katmanı yok.",
+   "rekabet_sinifi": 1,
+   "hedef": "Türk voice AI girişimleri ve sağlayıcıları, voice bot dağıtan büyük çağrı merkezleri; sonra global KOBİ voice AI ajansları",
+   "karar_verici": [
+    "CTO / Head of AI",
+    "Konuşma Tasarımı Lideri",
+    "CC Dijital Dönüşüm Müdürü"
+   ],
+   "fiyat": "199 $/ay (startup) – 799 $/ay (growth) + dakika başı 0,15–0,25 $ test",
+   "mvp_sure": "4–5 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Düşük-Orta",
+   "entegrasyon": "SIP trunk/telefon numarası, voice platform API'leri (Vapi/Retell/LiveKit), STT/TTS, LLM değerlendirme",
+   "riskler": [
+    "Global rakipler iyi fonlanmış (Coval 28 M$)",
+    "Türkiye pazarı henüz küçük",
+    "LLM/telekom değişken maliyeti"
+   ],
+   "puan": {
+    "onem": 8,
+    "rekabet": 9,
+    "odeme": 6,
+    "lead": 8,
+    "mvp": 7,
+    "abonelik": 8,
+    "uyum": 7,
+    "satis": 7,
+    "operasyon": 6,
+    "olcek": 6,
+    "regulasyon": 8
+   },
+   "kanit": "orta",
+   "skor": 75.0,
+   "sira": 5
+  },
+  {
+   "id": "genesys-arac",
+   "ad": "GenesysKit — Genesys Cloud Raporlama ve Toplu Yönetim Araç Seti",
+   "ozet": "Genesys Cloud'da UI'da olmayan toplu düzenleme, konfigürasyon yedeği/denetimi ve hazır saatlik raporları sunan AppFoundry uygulaması.",
+   "problem": "G2 yorumlarında toplu düzenlemenin API gerektirmesi, raporların Power BI/Snowflake'e bağımlılığı ve ayarların dağınıklığı tekrar ediyor.",
+   "kategori": "I",
+   "global_ornekler": [
+    "Genesys AppFoundry ekosistemi",
+    "Splunk Genesys add-on"
+   ],
+   "global_web": [
+    "https://lantern.splunk.com/Industry_Use_Cases/Contact_Center/Integrating_Genesys_Cloud_with_the_Splunk_platform",
+    "https://www.g2.com/products/genesys-cloud-cx/reviews"
+   ],
+   "tr_rakipler": "Genesys iş ortakları özel geliştirme yapıyor (varsayım); ürünleşmiş yerli araç tespit edilemedi.",
+   "tr_bosluk": "Ürünleşmiş, abonelikli araç yok; Türkçe destek yok.",
+   "rekabet_sinifi": 2,
+   "hedef": "Genesys Cloud müşterileri (global AppFoundry üzerinden)",
+   "karar_verici": [
+    "Genesys Admin/Platform Sahibi",
+    "WFM/Raporlama Müdürü"
+   ],
+   "fiyat": "Kullanıcı başı 1–2 $/ay veya organizasyon başı 199–999 $/ay",
+   "mvp_sure": "4 hafta",
+   "teknik_zorluk": "Düşük-Orta",
+   "satis_zorlugu": "Düşük (marketplace)",
+   "entegrasyon": "Genesys Cloud Platform API, OAuth",
+   "riskler": [
+    "Genesys'in özelliği yerleşik yapması",
+    "AppFoundry onay süreci ve gelir payı"
+   ],
+   "puan": {
+    "onem": 7,
+    "rekabet": 7,
+    "odeme": 6,
+    "lead": 6,
+    "mvp": 8,
+    "abonelik": 8,
+    "uyum": 9,
+    "satis": 7,
+    "operasyon": 9,
+    "olcek": 9,
+    "regulasyon": 9
+   },
+   "kanit": "orta",
+   "skor": 75.0,
+   "sira": 6
+  },
+  {
+   "id": "kacak-arama",
+   "ad": "KaçakKalkan — PBX Toll Fraud ve Anormal Çağrı Tespiti",
+   "ozet": "3CX/Asterisk/FreePBX/Avaya CDR'larını izleyip gece yapılan uluslararası/premium aramaları, ani hacim artışlarını tespit eden ve otomatik engel kuralı öneren servis.",
+   "problem": "Ele geçirilen santraller üzerinden premium numaralara yapılan aramalar faturayla fark edilir; işletme ücretlerden sorumlu tutulabilir.",
+   "kategori": "D",
+   "global_ornekler": [
+    "Oculeus",
+    "Tollring iCall Suite",
+    "TransNexus"
+   ],
+   "global_web": [
+    "https://www.techtarget.com/enterprise-software/news/252454094/Oculeus-unveils-cloud-service-for-toll-fraud-prevention",
+    "https://www.icallsuite.com/fraud-protection/",
+    "https://transnexus.com/whitepapers/sip-analytics/"
+   ],
+   "tr_rakipler": "KOBİ/orta segment için tespit edilemedi; büyük operatörlerin kendi fraud sistemleri var.",
+   "tr_bosluk": "Santral bayileri/MSP'ler için white-label fraud izleme yok.",
+   "rekabet_sinifi": 1,
+   "hedef": "Santral bayileri, MSP'ler, 50+ dahili santrali olan şirketler, oteller",
+   "karar_verici": [
+    "BT Müdürü",
+    "Santral bayisi sahibi"
+   ],
+   "fiyat": "Santral başı 19–49 $/ay; bayi paketi",
+   "mvp_sure": "3 hafta",
+   "teknik_zorluk": "Düşük-Orta",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "CDR (syslog/SMDR/API), opsiyonel AMI/ARI ile engelleme",
+   "riskler": [
+    "Türkiye'de güncel vaka/kayıp verisi bulunamadı (talep doğrulanmadı)",
+    "Satın alma 'olay sonrası' tetikleniyor"
+   ],
+   "puan": {
+    "onem": 8,
+    "rekabet": 8,
+    "odeme": 6,
+    "lead": 7,
+    "mvp": 7,
+    "abonelik": 8,
+    "uyum": 8,
+    "satis": 6,
+    "operasyon": 8,
+    "olcek": 7,
+    "regulasyon": 7
+   },
+   "kanit": "düşük",
+   "skor": 74.0,
+   "sira": 7
+  },
+  {
+   "id": "ai-maliyet",
+   "ad": "SesMaliyet — Voice AI Çağrı Başı Maliyet ve Kullanım Mutabakatı",
+   "ozet": "Voice AI çağrılarında telekom dakikası + STT + LLM + TTS maliyetini çağrı/müşteri bazında birleştiren ve sağlayıcı faturalarıyla mutabakat yapan analitik.",
+   "problem": "Voice agent maliyetinin en büyük kalemi konuşma geçmişini her turda yeniden gönderen LLM; ajanslar müşterilerine kârlı fiyat veremiyor.",
+   "kategori": "F",
+   "global_ornekler": [
+    "Telnyx Cost Estimator",
+    "Vapi cost breakdown",
+    "voicegateway (açık kaynak)"
+   ],
+   "global_web": [
+    "https://telnyx.com/release-notes/voice-ai-call-cost-breakdowns",
+    "https://docs.vapi.ai/billing/estimating-costs",
+    "https://pypi.org/project/voicegateway/"
+   ],
+   "tr_rakipler": "Tespit edilemedi.",
+   "tr_bosluk": "Platformdan bağımsız maliyet mutabakatı yok.",
+   "rekabet_sinifi": 1,
+   "hedef": "Voice AI ajansları ve platformları",
+   "karar_verici": [
+    "Kurucu/CTO",
+    "Finans"
+   ],
+   "fiyat": "49–299 $/ay",
+   "mvp_sure": "2–3 hafta",
+   "teknik_zorluk": "Düşük",
+   "satis_zorlugu": "Düşük",
+   "entegrasyon": "Sağlayıcı API'leri (Twilio/Telnyx/Vapi/OpenAI/Anthropic/Deepgram)",
+   "riskler": [
+    "Platformların yerleşik çözümleri",
+    "Küçük pazar"
+   ],
+   "puan": {
+    "onem": 6,
+    "rekabet": 9,
+    "odeme": 5,
+    "lead": 7,
+    "mvp": 8,
+    "abonelik": 7,
+    "uyum": 6,
+    "satis": 7,
+    "operasyon": 9,
+    "olcek": 7,
+    "regulasyon": 9
+   },
+   "kanit": "düşük",
+   "skor": 71.5,
+   "sira": 8
+  },
+  {
+   "id": "toptan-rota",
+   "ad": "RotaKalite — Toptan Ses Rota Kalitesi (ASR/ACD/PDD) Bağımsız Analitiği",
+   "ozet": "Toptan VoIP şirketlerinin CDR'larından tedarikçi/rota bazında ASR, ACD, PDD ve sahte cevap (FAS) analizi yapan, ortak metrik tanımı sunan SaaS.",
+   "problem": "Taşıyıcılar arası kalite anlaşmazlıklarının yarısı ASR'nin farklı hesaplanmasından kaynaklanıyor (IDT); araçlar tek operatöre bağlı.",
+   "kategori": "H",
+   "global_ornekler": [
+    "Deutsche Telekom Voice KPI",
+    "TelecomsXChange",
+    "CSG voice quality"
+   ],
+   "global_web": [
+    "https://www.idtexpress.com/blog/asr-acd-pdd-route-quality/",
+    "https://wholesale.telekom.com/newsroom/news/detail/new-voice-kpi-monitoring-tool-from-deutsche-telekom-global-carrier"
+   ],
+   "tr_rakipler": "Tespit edilemedi.",
+   "tr_bosluk": "Bağımsız, çok tedarikçili analitik yok.",
+   "rekabet_sinifi": 6,
+   "hedef": "Toptan ses taşıyıcıları, VoIP operatörleri",
+   "karar_verici": [
+    "Toptan Satış/Routing Müdürü"
+   ],
+   "fiyat": "299–1.500 $/ay",
+   "mvp_sure": "4 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "CDR (CSV/SFTP/API), switch (VOS3000, Sippy vb.)",
+   "riskler": [
+    "Pazar opak, lead zor",
+    "Switch yazılımlarının yerleşik raporları"
+   ],
+   "puan": {
+    "onem": 7,
+    "rekabet": 8,
+    "odeme": 6,
+    "lead": 6,
+    "mvp": 6,
+    "abonelik": 8,
+    "uyum": 8,
+    "satis": 5,
+    "operasyon": 7,
+    "olcek": 9,
+    "regulasyon": 8
+   },
+   "kanit": "düşük",
+   "skor": 71.0,
+   "sira": 9
+  },
+  {
+   "id": "teams-sbc",
+   "ad": "SBCRadar — Teams Direct Routing ve SBC Sağlık İzleme (MSP için)",
+   "ozet": "Direct Routing SBC'lerinin SIP OPTIONS, INVITE ret kodları ve trunk kullanımını çok kiracılı izleyen MSP paneli.",
+   "problem": "Microsoft Call Analytics, SBC eşleşmesi veya INVITE reddi durumlarında yardımcı olmuyor; SBC loglarına inmek gerekiyor.",
+   "kategori": "A",
+   "global_ornekler": [
+    "Martello Vantage DX",
+    "AudioCodes OVOC",
+    "Nectar"
+   ],
+   "global_web": [
+    "https://learn.microsoft.com/en-us/training/modules/monitor-troubleshoot-teams-phone-system/6-diagnose-troubleshoot-direct-routing-issues",
+    "https://martellotech.com/?p=38803",
+    "https://blog.audiocodes.com/qoe-monitoring-for-microsoft-teams-and-sip-trunk-calls-made-simple"
+   ],
+   "tr_rakipler": "Üretici araçları (AudioCodes OVOC) entegratörlerle mevcut.",
+   "tr_bosluk": "Çok üreticili, MSP odaklı hafif panel yok.",
+   "rekabet_sinifi": 3,
+   "hedef": "Teams Phone kuran MSP'ler ve kurumlar",
+   "karar_verici": [
+    "MSP Teknik Müdürü",
+    "UC Mühendisi"
+   ],
+   "fiyat": "SBC başı 39–99 $/ay",
+   "mvp_sure": "4 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "Graph API, SBC syslog/SNMP/REST",
+   "riskler": [
+    "Türkiye'de Teams Phone/Direct Routing benimsemesi doğrulanmadı"
+   ],
+   "puan": {
+    "onem": 7,
+    "rekabet": 7,
+    "odeme": 6,
+    "lead": 6,
+    "mvp": 7,
+    "abonelik": 8,
+    "uyum": 8,
+    "satis": 5,
+    "operasyon": 8,
+    "olcek": 6,
+    "regulasyon": 9
+   },
+   "kanit": "düşük",
+   "skor": 70.0,
+   "sira": 10
+  },
+  {
+   "id": "beyaz-etiket-analitik",
+   "ad": "SantralAnaliz — Operatör ve Bayiler için White-label Çağrı Analitiği",
+   "ozet": "Bulut santral sağlayıcılarının müşterilerine kendi markasıyla sunabileceği çağrı analitiği, cevapsız çağrı ve kuyruk panosu.",
+   "problem": "KOBİ'ler cevapsız ve geri dönülmemiş çağrıları göremiyor; gelişmiş raporlar üst planlarda (Yeastar Enterprise, 3CX AI lisansı).",
+   "kategori": "H",
+   "global_ornekler": [
+    "Tollring iCall Suite",
+    "Yeastar Missed Call Report",
+    "3CX AI analytics"
+   ],
+   "global_web": [
+    "https://www.icallsuite.com",
+    "https://help.yeastar.com/en/p-series-appliance-edition/administrator-guide/unreturned-missed-call-report.html",
+    "https://www.3cx.com/pbx/ai-analytics/"
+   ],
+   "tr_rakipler": "Yerli bulut santraller (Verimor, Bulutfon, Netgsm, Karel) temel rapor sunuyor.",
+   "tr_bosluk": "White-label, AI özetli analitik katmanı yok (varsayım).",
+   "rekabet_sinifi": 4,
+   "hedef": "Bulut santral sağlayıcıları ve santral bayileri",
+   "karar_verici": [
+    "Ürün Müdürü",
+    "Kurucu"
+   ],
+   "fiyat": "Kiracı başı 2–5 $/ay (toptan)",
+   "mvp_sure": "5 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Yüksek (az sayıda büyük alıcı)",
+   "entegrasyon": "Sağlayıcı CDR/webhook API'leri",
+   "riskler": [
+    "Az sayıda alıcı, pazarlık gücü onlarda",
+    "Sağlayıcıların kendisinin geliştirmesi"
+   ],
+   "puan": {
+    "onem": 6,
+    "rekabet": 8,
+    "odeme": 6,
+    "lead": 7,
+    "mvp": 6,
+    "abonelik": 9,
+    "uyum": 8,
+    "satis": 4,
+    "operasyon": 7,
+    "olcek": 6,
+    "regulasyon": 8
+   },
+   "kanit": "düşük",
+   "skor": 69.5,
+   "sira": 11
+  },
+  {
+   "id": "avaya-gecis",
+   "ad": "GeçişHaritası — Avaya'dan Bulut CC'ye Konfigürasyon Çıkarma ve Eşleme",
+   "ozet": "Avaya CM/AACC/Experience Portal konfigürasyonunu (hunt group, vector, skill, VDN, IVR) okuyup Genesys Cloud/Amazon Connect nesnelerine eşleyen, eksik/çakışma raporu üreten araç.",
+   "problem": "Avaya'dan Genesys Cloud'a geçişi otomatikleştiren hazır araç yok; Genesys topluluğu 'otomatik araç yok' diyor, işler danışmanlık ve elle yapılıyor.",
+   "kategori": "I",
+   "global_ornekler": [
+    "Persistent Starfish",
+    "Betsol migration services",
+    "Genesys migration programs"
+   ],
+   "global_web": [
+    "https://persistent.com/?p=131927",
+    "https://www.betsol.com/avaya-to-genesys-migration-services/",
+    "https://forum.sggu.com/t/implementing-configuration-export-and-transform-pipelines-from-avaya-cm-to-genesys-cloud/17180"
+   ],
+   "tr_rakipler": "Entegratörler (ör. KoçSistem Avaya platinum ortağı) proje bazlı yapıyor.",
+   "tr_bosluk": "Ürünleşmiş araç yok.",
+   "rekabet_sinifi": 2,
+   "hedef": "Avaya'dan çıkan kurumlar ve onların entegratörleri",
+   "karar_verici": [
+    "CC Teknoloji Müdürü",
+    "Entegratör Proje Müdürü"
+   ],
+   "fiyat": "Proje başı 3.000–15.000 $ lisans",
+   "mvp_sure": "8 hafta",
+   "teknik_zorluk": "Yüksek",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "Avaya CM SAT/OSSI, AACC DB, Genesys Cloud API (Terraform CX as Code)",
+   "riskler": [
+    "Tek seferlik gelir (abonelik zayıf)",
+    "Avaya sürüm çeşitliliği"
+   ],
+   "puan": {
+    "onem": 8,
+    "rekabet": 8,
+    "odeme": 7,
+    "lead": 7,
+    "mvp": 5,
+    "abonelik": 3,
+    "uyum": 10,
+    "satis": 5,
+    "operasyon": 6,
+    "olcek": 7,
+    "regulasyon": 8
+   },
+   "kanit": "orta",
+   "skor": 69.0,
+   "sira": 12
+  },
+  {
+   "id": "numara-itibar",
+   "ad": "NumaraSicil — Giden Arama Numaralarının Spam Etiketi İzleme",
+   "ozet": "Satış/tahsilat ekiplerinin numaralarının arayan kimliği uygulamalarında ve operatör tarafında 'spam' olarak etiketlenip etiketlenmediğini izleyen ve numara rotasyonu öneren servis.",
+   "problem": "Spam etiketi cevaplanma oranını düşürüyor; ABD'de Hiya/First Orion/Numeracle bu sorunu çözüyor.",
+   "kategori": "D",
+   "global_ornekler": [
+    "Hiya",
+    "Numeracle",
+    "Caller ID Reputation",
+    "First Orion"
+   ],
+   "global_web": [
+    "https://www.hiya.com",
+    "https://www.numeracle.com",
+    "https://telnyx.com/resources/phone-number-reputation"
+   ],
+   "tr_rakipler": "Tespit edilemedi.",
+   "tr_bosluk": "Türkiye'de etiket ekosistemi farklı (uygulama tabanlı); izleme ürünü görülmedi.",
+   "rekabet_sinifi": 6,
+   "hedef": "Tahsilat şirketleri, telesatış, sigorta acenteleri",
+   "karar_verici": [
+    "Operasyon Müdürü",
+    "Satış Direktörü"
+   ],
+   "fiyat": "Numara başı 2–5 $/ay",
+   "mvp_sure": "5 hafta",
+   "teknik_zorluk": "Yüksek (veri erişimi)",
+   "satis_zorlugu": "Düşük",
+   "entegrasyon": "Etiket verisine erişim belirsiz",
+   "riskler": [
+    "Etiket verisine yasal/teknik erişim belirsiz",
+    "İYS ve ticari ileti mevzuatı"
+   ],
+   "puan": {
+    "onem": 7,
+    "rekabet": 8,
+    "odeme": 7,
+    "lead": 8,
+    "mvp": 6,
+    "abonelik": 8,
+    "uyum": 5,
+    "satis": 7,
+    "operasyon": 6,
+    "olcek": 6,
+    "regulasyon": 6
+   },
+   "kanit": "düşük",
+   "skor": 69.0,
+   "sira": 13
+  },
+  {
+   "id": "kobi-cevapsiz",
+   "ad": "GeriAra — KOBİ Cevapsız Çağrı ve Geri Dönüş Takibi",
+   "ozet": "Bulut santrale bağlanıp cevapsız çağrıları, geri dönülmeyenleri ve kaybedilen potansiyel müşteriyi raporlayan, WhatsApp/SMS ile hatırlatan basit SaaS.",
+   "problem": "KOBİ'ler kaçan çağrının maliyetini ölçemiyor (Reddit: 'kaç müşteriyi cevapsız çağrıya kaybettiniz?').",
+   "kategori": "I",
+   "global_ornekler": [
+    "Yeastar Unreturned Missed Call Report",
+    "3CX SLA alerting",
+    "Tollring"
+   ],
+   "global_web": [
+    "https://help.yeastar.com/en/p-series-appliance-edition/administrator-guide/unreturned-missed-call-report.html",
+    "https://www.3cx.com/phone-system/call-reporting/"
+   ],
+   "tr_rakipler": "Bulut santraller temel cevapsız çağrı raporu sunuyor.",
+   "tr_bosluk": "Santralden bağımsız, satış odaklı geri dönüş takibi sınırlı (varsayım).",
+   "rekabet_sinifi": 4,
+   "hedef": "Klinikler, emlak, oto servis, eğitim kurumları",
+   "karar_verici": [
+    "İşletme sahibi",
+    "Satış müdürü"
+   ],
+   "fiyat": "19–49 $/ay",
+   "mvp_sure": "2–3 hafta",
+   "teknik_zorluk": "Düşük",
+   "satis_zorlugu": "Düşük",
+   "entegrasyon": "Verimor/Netgsm/Bulutfon API & webhook",
+   "riskler": [
+    "Düşük fiyat, yüksek churn",
+    "Santral sağlayıcılarının özelliği eklemesi"
+   ],
+   "puan": {
+    "onem": 7,
+    "rekabet": 5,
+    "odeme": 5,
+    "lead": 9,
+    "mvp": 8,
+    "abonelik": 8,
+    "uyum": 6,
+    "satis": 8,
+    "operasyon": 8,
+    "olcek": 5,
+    "regulasyon": 8
+   },
+   "kanit": "orta",
+   "skor": 68.5,
+   "sira": 14
+  },
+  {
+   "id": "webrtc-izleme",
+   "ad": "RTCİzle — WebRTC Softphone ve Uygulama Kalite İzleme",
+   "ozet": "Tarayıcı tabanlı softphone ve görüntülü görüşme uygulamalarına SDK ile eklenen, getStats verisinden kalite ve hata analizi yapan SaaS.",
+   "problem": "WebRTC sorunları istemci tarafında oluşuyor; sunucu izleme yetmiyor.",
+   "kategori": "G",
+   "global_ornekler": [
+    "watchRTC (Cyara)",
+    "rtcStats",
+    "Peermetrics",
+    "callstats.io"
+   ],
+   "global_web": [
+    "https://bloggeek.me/webrtc-tools/testing-monitoring/",
+    "https://testrtc.com/?p=3324"
+   ],
+   "tr_rakipler": "Tespit edilemedi.",
+   "tr_bosluk": "Yerli CPaaS/softphone şirketleri için yerel araç yok.",
+   "rekabet_sinifi": 3,
+   "hedef": "WebRTC softphone, telesağlık, görüntülü bankacılık",
+   "karar_verici": [
+    "CTO",
+    "Mobil/Web Ekip Lideri"
+   ],
+   "fiyat": "99–499 $/ay",
+   "mvp_sure": "4 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "JS SDK",
+   "riskler": [
+    "Açık kaynak alternatifler ücretsiz",
+    "Türkiye'de hedef kitle küçük"
+   ],
+   "puan": {
+    "onem": 6,
+    "rekabet": 8,
+    "odeme": 5,
+    "lead": 5,
+    "mvp": 7,
+    "abonelik": 8,
+    "uyum": 7,
+    "satis": 6,
+    "operasyon": 8,
+    "olcek": 8,
+    "regulasyon": 9
+   },
+   "kanit": "düşük",
+   "skor": 68.5,
+   "sira": 15
+  },
+  {
+   "id": "tem-lite",
+   "ad": "FaturaRadar — Orta Ölçek için Telekom Fatura ve Hat Envanteri Denetimi",
+   "ozet": "Operatör faturalarını (PDF/e-fatura) okuyup kullanılmayan hat, mükerrer paket ve sözleşme dışı ücretleri bulan, kazanç payı modelli servis.",
+   "problem": "Telekom faturalarının önemli kısmında hata olduğu iddia ediliyor (Expensify: %12'ye kadar); kurumsal TEM ürünleri büyük şirketlere odaklı.",
+   "kategori": "E",
+   "global_ornekler": [
+    "Tangoe",
+    "Calero",
+    "Lightyear",
+    "Cimpl"
+   ],
+   "global_web": [
+    "https://lightyear.ai/tips/tangoe-alternatives",
+    "https://use.expensify.com/resource-center/guides/telecom-expense-management-solutions"
+   ],
+   "tr_rakipler": "Yerli TEM ürünü tespit edilemedi; operatör kurumsal portalları var.",
+   "tr_bosluk": "Operatörden bağımsız analiz yok.",
+   "rekabet_sinifi": 1,
+   "hedef": "200+ hatlı şirketler, çok şubeli perakende, lojistik",
+   "karar_verici": [
+    "Satın Alma Müdürü",
+    "BT Müdürü",
+    "CFO"
+   ],
+   "fiyat": "Kazanç payı %20–30 veya hat başı 0,5–1 $/ay",
+   "mvp_sure": "5 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "Fatura PDF/e-fatura, operatör portal exportları",
+   "riskler": [
+    "Fatura formatları değişken (manuel iş)",
+    "Abonelik yerine tek seferlik tasarruf algısı"
+   ],
+   "puan": {
+    "onem": 7,
+    "rekabet": 8,
+    "odeme": 7,
+    "lead": 8,
+    "mvp": 7,
+    "abonelik": 6,
+    "uyum": 5,
+    "satis": 6,
+    "operasyon": 6,
+    "olcek": 4,
+    "regulasyon": 8
+   },
+   "kanit": "düşük",
+   "skor": 67.5,
+   "sira": 16
+  },
+  {
+   "id": "uc-provizyon",
+   "ad": "DahiliYönet — Çok Üreticili UC Kullanıcı Provizyonu (MACD) Otomasyonu",
+   "ozet": "İK sisteminden gelen işe giriş/çıkış olaylarıyla Avaya/Cisco/Teams dahili, lisans ve kayıt profilini otomatik açıp kapatan araç.",
+   "problem": "Dahili/lisans açma-kapama manuel; Kurmi %80 süre tasarrufu iddia ediyor.",
+   "kategori": "B",
+   "global_ornekler": [
+    "Kurmi",
+    "VOSS Automate",
+    "Unimax"
+   ],
+   "global_web": [
+    "https://kurmi-software.com/en/enterprises/kurmi-unified-provisioning",
+    "https://publications.voss-solutions.com/view/1052406843/"
+   ],
+   "tr_rakipler": "Tespit edilemedi.",
+   "tr_bosluk": "Yerli ürün yok; entegratör scriptleri.",
+   "rekabet_sinifi": 1,
+   "hedef": "Avaya/Cisco kullanan 1.000+ dahilili kurumlar",
+   "karar_verici": [
+    "Ses Altyapı Müdürü"
+   ],
+   "fiyat": "Kullanıcı başı 0,3–0,8 $/ay",
+   "mvp_sure": "8 hafta",
+   "teknik_zorluk": "Yüksek",
+   "satis_zorlugu": "Yüksek",
+   "entegrasyon": "Avaya SMGR/CM, Cisco AXL, Graph API, İK sistemi",
+   "riskler": [
+    "Uzun satış",
+    "Her üreticiye ayrı derin entegrasyon"
+   ],
+   "puan": {
+    "onem": 6,
+    "rekabet": 8,
+    "odeme": 6,
+    "lead": 5,
+    "mvp": 5,
+    "abonelik": 7,
+    "uyum": 9,
+    "satis": 4,
+    "operasyon": 7,
+    "olcek": 6,
+    "regulasyon": 9
+   },
+   "kanit": "düşük",
+   "skor": 66.0,
+   "sira": 17
+  },
+  {
+   "id": "pii-maske",
+   "ad": "SesMaske — Türkçe Çağrı Kaydı ve Transkript Kişisel Veri Maskeleme",
+   "ozet": "Türkçe çağrı kayıtlarında T.C. kimlik no, IBAN, kart numarası, adres gibi verileri hem transkriptte hem seste maskeleyen API.",
+   "problem": "Kayıtların analitik/AI için kullanılması KVKK riski taşıyor; KVKK kararlarında çağrı kaydına erişim ve maskeleme konu edilmiş.",
+   "kategori": "C",
+   "global_ornekler": [
+    "AssemblyAI PII redaction",
+    "Gladia",
+    "Deepgram",
+    "Google CCAI audio redaction"
+   ],
+   "global_web": [
+    "https://www.assemblyai.com/features/pii-redaction",
+    "https://www.gladia.io/product/audio-intelligence/pii-redaction",
+    "https://www.kvkk.gov.tr/Icerik/6932/2020-504"
+   ],
+   "tr_rakipler": "Sestek gibi yerli ses analitiği sağlayıcıları maskeleme sunabilir (doğrulanmadı).",
+   "tr_bosluk": "Türkçe kalıplar için bağımsız, ölçülmüş doğrulukta API görülmedi.",
+   "rekabet_sinifi": 4,
+   "hedef": "Ses analitiği yapan CC'ler, voice AI şirketleri",
+   "karar_verici": [
+    "Veri Koruma Sorumlusu",
+    "AI Lideri"
+   ],
+   "fiyat": "Dakika başı 0,005–0,01 $",
+   "mvp_sure": "5 hafta",
+   "teknik_zorluk": "Orta-Yüksek",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "STT (Türkçe), ffmpeg",
+   "riskler": [
+    "Büyük STT sağlayıcılarının Türkçe PII eklemesi",
+    "Doğruluk sorumluluğu"
+   ],
+   "puan": {
+    "onem": 8,
+    "rekabet": 7,
+    "odeme": 6,
+    "lead": 7,
+    "mvp": 6,
+    "abonelik": 8,
+    "uyum": 6,
+    "satis": 5,
+    "operasyon": 6,
+    "olcek": 4,
+    "regulasyon": 5
+   },
+   "kanit": "düşük",
+   "skor": 65.5,
+   "sira": 18
+  },
+  {
+   "id": "otomatik-qa",
+   "ad": "Türkçe Auto-QA — Çağrıların %100'ünü Otomatik Kalite Değerlendirme",
+   "ozet": "Türkçe çağrıları LLM ile değerlendirme formuna göre puanlayan QA ürünü.",
+   "problem": "QA ekipleri çağrıların küçük bir örneğini dinleyebiliyor.",
+   "kategori": "B",
+   "global_ornekler": [
+    "Observe.AI",
+    "Level AI",
+    "MaestroQA",
+    "evaluagent"
+   ],
+   "global_web": [
+    "https://aws.amazon.com/marketplace/pp/prodview-q2xrm5ud6rkro",
+    "https://www.eesel.ai/blog/level-ai-pricing"
+   ],
+   "tr_rakipler": "Sestek Knovvu Analytics, CC platformlarının yerleşik analitikleri.",
+   "tr_bosluk": "Dar; yerli güçlü oyuncu var.",
+   "rekabet_sinifi": 5,
+   "hedef": "Orta ölçekli CC'ler",
+   "karar_verici": [
+    "Kalite Müdürü"
+   ],
+   "fiyat": "Ajan başı 15–30 $/ay",
+   "mvp_sure": "4 hafta",
+   "teknik_zorluk": "Orta",
+   "satis_zorlugu": "Orta",
+   "entegrasyon": "Kayıt erişimi, STT",
+   "riskler": [
+    "Yerli rakip (Sestek) güçlü",
+    "'Ürüne ChatGPT eklemek' tuzağı"
+   ],
+   "puan": {
+    "onem": 7,
+    "rekabet": 3,
+    "odeme": 7,
+    "lead": 8,
+    "mvp": 5,
+    "abonelik": 9,
+    "uyum": 6,
+    "satis": 5,
+    "operasyon": 5,
+    "olcek": 4,
+    "regulasyon": 5
+   },
+   "kanit": "orta",
+   "skor": 59.5,
+   "sira": 19
+  },
+  {
+   "id": "deepfake",
+   "ad": "SesKalkan — Contact Center Ses Deepfake Tespiti",
+   "ozet": "Canlı çağrıda sentetik ses tespiti yapan güvenlik katmanı.",
+   "problem": "Ses klonlama dolandırıcılığı artıyor; Pindrop/Reality Defender/Modulate bu alanda.",
+   "kategori": "D",
+   "global_ornekler": [
+    "Pindrop",
+    "Reality Defender",
+    "Modulate"
+   ],
+   "global_web": [
+    "https://pindrop.com/deepfake",
+    "https://realitydefender.com/contact-centers",
+    "https://www.modulate.ai/modulate-vs-pindrop"
+   ],
+   "tr_rakipler": "Sestek Knovvu Biometrics (ses biyometrisi, kara liste).",
+   "tr_bosluk": "Deepfake'e özel tespit yerli olarak doğrulanmadı.",
+   "rekabet_sinifi": 4,
+   "hedef": "Bankalar",
+   "karar_verici": [
+    "Dolandırıcılık Önleme Müdürü",
+    "CISO"
+   ],
+   "fiyat": "Kurumsal",
+   "mvp_sure": "6+ ay",
+   "teknik_zorluk": "Çok yüksek (ML araştırması)",
+   "satis_zorlugu": "Yüksek",
+   "entegrasyon": "Gerçek zamanlı ses akışı",
+   "riskler": [
+    "Büyük ML yatırımı",
+    "Fonlanmış global rakipler",
+    "Yanlış pozitif sorumluluğu"
+   ],
+   "puan": {
+    "onem": 8,
+    "rekabet": 6,
+    "odeme": 7,
+    "lead": 6,
+    "mvp": 2,
+    "abonelik": 8,
+    "uyum": 4,
+    "satis": 3,
+    "operasyon": 4,
+    "olcek": 6,
+    "regulasyon": 5
+   },
+   "kanit": "orta",
+   "skor": 57.0,
+   "sira": 20
+  }
+ ]
+}

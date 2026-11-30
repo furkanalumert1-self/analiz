@@ -1,0 +1,342 @@
+{
+ "oyuncular": [
+  {
+   "ad": "SESTEK",
+   "web": "https://www.sestek.com",
+   "tur": "Yerli yazılım",
+   "alanlar": [
+    "Ses analitiği (Knovvu Analytics)",
+    "Ses biyometrisi",
+    "Konuşmalı AI / sesli asistan"
+   ],
+   "not_": "550+ kurumsal müşteri, 20+ ülke iddiası; Arçelik ile agentic voice AI projesi.",
+   "kaynak": [
+    "https://www.paradergi.com.tr/teknoloji/2026/03/06/ses-analizinde-dunya-devi-bir-turk",
+    "https://www.paradergi.com.tr/teknoloji/2026/01/16/sestek-ve-arcelikten-cagri-merkezi-yonetiminde-yapay-zeka-cozumu"
+   ]
+  },
+  {
+   "ad": "AloTech",
+   "web": "https://www.alo-tech.com",
+   "tur": "Yerli bulut contact center",
+   "alanlar": [
+    "Bulut çağrı merkezi",
+    "Gelen çağrı yönetimi",
+    "CTI entegrasyonları"
+   ],
+   "not_": "Yemeksepeti, Getir müşterileri olarak anılıyor.",
+   "kaynak": [
+    "https://www.ekonomigazetesi.com/kose-yazisi/emtialasan-cagri-merkezi-yaziliminda-fark-yaratmak-83049",
+    "https://marketplace.zoho.com/app/crm/alotech-softphone-cti-for-zoho-crm"
+   ]
+  },
+  {
+   "ad": "Verimor",
+   "web": "https://www.verimor.com.tr",
+   "tur": "Yerli VoIP operatörü / bulut santral",
+   "alanlar": [
+    "Bulut santral",
+    "Görüşme kaydı (varsayılan 3 ay saklama)",
+    "API"
+   ],
+   "not_": "Kayıt modülü var; bağımsız kayıt denetimi yok.",
+   "kaynak": [
+    "https://www.verimor.com.tr/?p=3860"
+   ]
+  },
+  {
+   "ad": "Bulutfon",
+   "web": "https://www.bulutfon.com",
+   "tur": "Yerli VoIP operatörü / bulut santral",
+   "alanlar": [
+    "Bulut santral",
+    "CRM/e-ticaret entegrasyonu"
+   ],
+   "not_": "2013'te kuruldu.",
+   "kaynak": [
+    "https://www.bulutfon.com/?p=23501"
+   ]
+  },
+  {
+   "ad": "Karel",
+   "web": "https://www.karel.com.tr",
+   "tur": "Yerli santral üreticisi",
+   "alanlar": [
+    "Bulut santral (sunucular Türkiye'de)",
+    "IP santral donanımı"
+   ],
+   "not_": "Broşürde kayıt/kalite izleme özelliği görülmedi.",
+   "kaynak": [
+    "https://www.karel.com.tr/sites/default/files/data/karel_bulut_santral_brosur.pdf"
+   ]
+  },
+  {
+   "ad": "Netgsm",
+   "web": "https://www.netgsm.com.tr",
+   "tur": "Yerli operatör / CPaaS",
+   "alanlar": [
+    "Bulut santral",
+    "SMS/ses API",
+    "SIP diyalog analitiği AR-GE"
+   ],
+   "not_": "Hacettepe ile SIP diyalog analitiği ve ses kaydı ayrıştırma üzerine akademik çalışma.",
+   "kaynak": [
+    "https://dergipark.org.tr/en/download/article-file/873766"
+   ]
+  },
+  {
+   "ad": "Mplus Türkiye (eski CMC) — Buzzeasy",
+   "web": "https://www.mplus.com.tr",
+   "tur": "BPO + konuşmalı AI",
+   "alanlar": [
+    "Dış kaynak çağrı merkezi",
+    "Türkçe konuşmalı AI platformu"
+   ],
+   "not_": "8.000+ kişilik ekip; 17 eşzamanlı AI projesi iddiası.",
+   "kaynak": [
+    "https://www.paradergi.com.tr/teknoloji/2025/05/16/mplus-turkiyeden-turkce-destekli-yapay-zeka-hamlesi-buzzeasy"
+   ]
+  },
+  {
+   "ad": "Sesvia",
+   "web": "https://webrazzi.com/2026/04/17/isletmeler-icin-yapay-zeka-destekli-cagri-merkezi-otomasyonu-sunan-platform-sesvia/",
+   "tur": "Yerli voice AI girişimi",
+   "alanlar": [
+    "KOBİ için AI telefon asistanı"
+   ],
+   "not_": "Nisan 2026 itibarıyla yatırım almamış.",
+   "kaynak": [
+    "https://webrazzi.com/2026/04/17/isletmeler-icin-yapay-zeka-destekli-cagri-merkezi-otomasyonu-sunan-platform-sesvia/"
+   ]
+  },
+  {
+   "ad": "Speechouse",
+   "web": "https://itnetwork.com.tr/speechouse-ile-turkcellde-yapay-zeka-donemi-basladi",
+   "tur": "Yerli konuşma teknolojisi",
+   "alanlar": [
+    "Doğal dil IVR (call steering)"
+   ],
+   "not_": "Turkcell Global Bilgi projesi (tarih belirsiz).",
+   "kaynak": [
+    "https://itnetwork.com.tr/speechouse-ile-turkcellde-yapay-zeka-donemi-basladi"
+   ]
+  },
+  {
+   "ad": "KoçSistem",
+   "web": "https://www.kocsistem.com.tr",
+   "tur": "Sistem entegratörü",
+   "alanlar": [
+    "Avaya Platinum çözüm ortağı",
+    "Contact center kurulumu"
+   ],
+   "not_": "Avaya Service Delivery iş ortağı.",
+   "kaynak": [
+    "https://www.kocsistem.com.tr/en/corporate/discover/press-releases/detail/koc-sistem-avaya-nin-en-yuksek-dereceli-cozum-ortaklarindan-biri-oldu"
+   ]
+  },
+  {
+   "ad": "Genesys Türkiye iş ortakları",
+   "web": "https://www.genesys.com/events/genesys-turkiye-partner-day",
+   "tur": "Distribütör/entegratör ekosistemi",
+   "alanlar": [
+    "Genesys Cloud satış ve kurulum"
+   ],
+   "not_": "İstanbul'da Partner Day (2025).",
+   "kaynak": [
+    "https://www.genesys.com/events/genesys-turkiye-partner-day"
+   ]
+  },
+  {
+   "ad": "Oracle (Türkiye)",
+   "web": "https://www.oracle.com/tr/communications/signaling-security/operations-monitor/",
+   "tur": "Yabancı ürün",
+   "alanlar": [
+    "VoIP izleme (Operations Monitor)"
+   ],
+   "not_": "Türkçe ürün sayfası; operatör ölçeği.",
+   "kaynak": [
+    "https://www.oracle.com/tr/communications/signaling-security/operations-monitor/"
+   ]
+  },
+  {
+   "ad": "Paessler / ManageEngine distribütörleri",
+   "web": "https://www.paessler.com",
+   "tur": "Yabancı ürün",
+   "alanlar": [
+    "Genel altyapı izleme, MOS sensörleri"
+   ],
+   "not_": "Türkiye'de yaygın genel izleme; SIP sinyal korelasyonu sınırlı.",
+   "kaynak": [
+    "https://paessler.com/voip_latency",
+    "https://www.manageengine.com/ca/network-monitoring/voip-monitor.html"
+   ]
+  },
+  {
+   "ad": "CloudTalk (Türkçe pazarlama)",
+   "web": "https://www.cloudtalk.io/tr/",
+   "tur": "Yabancı bulut CC",
+   "alanlar": [
+    "Bulut çağrı merkezi, AI"
+   ],
+   "not_": "Türkçe içerikle aktif pazarlama.",
+   "kaynak": [
+    "https://www.cloudtalk.io/tr/blog/cagri-merkezi-yazilimi/"
+   ]
+  }
+ ],
+ "harita": [
+  {
+   "kategori": "A",
+   "ad": "VoIP/SIP izleme ve sorun giderme",
+   "sinif": 3,
+   "yerli": [],
+   "yabanci": [
+    "Oracle OCOM",
+    "VoIPmonitor",
+    "PRTG",
+    "ManageEngine"
+   ],
+   "yorum": "Yerli SIP izleme ürünü tespit edilemedi. Yabancı genel izleme araçları yaygın; SIP/RTP korelasyonlu ve AI yorumlu SaaS yok. Netgsm'in akademik AR-GE çalışması var."
+  },
+  {
+   "kategori": "B",
+   "ad": "Contact center test, izleme ve gözlemlenebilirlik",
+   "sinif": 1,
+   "yerli": [],
+   "yabanci": [
+    "Cyara",
+    "Spearline",
+    "Klearcom",
+    "Operata"
+   ],
+   "yorum": "IVR test/izleme ve CX gözlemlenebilirlik için yerli ürün tespit edilemedi. Global ürünler kurumsal fiyatlı."
+  },
+  {
+   "kategori": "B2",
+   "ad": "Contact center platformları ve QA/analitik",
+   "sinif": 5,
+   "yerli": [
+    "AloTech",
+    "SESTEK Knovvu Analytics",
+    "Verimor",
+    "Bulutfon"
+   ],
+   "yabanci": [
+    "Genesys",
+    "NICE",
+    "Avaya",
+    "CloudTalk"
+   ],
+   "yorum": "Platform ve QA/analitik katmanında rekabet yüksek; giriş önerilmez."
+  },
+  {
+   "kategori": "C",
+   "ad": "Kayıt bütünlüğü ve uyum denetimi",
+   "sinif": 1,
+   "yerli": [
+    "Verimor (kayıt modülü)"
+   ],
+   "yabanci": [
+    "Verint",
+    "NICE",
+    "Kerv"
+   ],
+   "yorum": "Üreticiden bağımsız kayıt mutabakatı/denetimi yapan ürün tespit edilemedi. Kayıt modülleri saklama sunuyor, eksik kayıt denetimi sunmuyor."
+  },
+  {
+   "kategori": "C2",
+   "ad": "Türkçe ses/transkript PII maskeleme",
+   "sinif": 4,
+   "yerli": [
+    "SESTEK (doğrulanmadı)"
+   ],
+   "yabanci": [
+    "AssemblyAI",
+    "Gladia",
+    "Deepgram"
+   ],
+   "yorum": "Global API'lerin Türkçe PII kalıplarında doğruluğu doğrulanmadı; yerli ses analitiği sağlayıcıları kendi içinde maskeleme yapıyor olabilir."
+  },
+  {
+   "kategori": "D",
+   "ad": "Telekom güvenliği / fraud / deepfake",
+   "sinif": 4,
+   "yerli": [
+    "SESTEK Knovvu Biometrics"
+   ],
+   "yabanci": [
+    "Pindrop",
+    "Reality Defender",
+    "Oculeus"
+   ],
+   "yorum": "Ses biyometrisinde güçlü yerli oyuncu var; KOBİ santral toll-fraud izleme için ürün tespit edilemedi."
+  },
+  {
+   "kategori": "E",
+   "ad": "Telekom gider yönetimi",
+   "sinif": 1,
+   "yerli": [],
+   "yabanci": [
+    "Tangoe",
+    "Calero"
+   ],
+   "yorum": "Yerli TEM ürünü tespit edilemedi; operatör kurumsal portalları kısmi analiz sunuyor."
+  },
+  {
+   "kategori": "F",
+   "ad": "Voice AI ajanları",
+   "sinif": 5,
+   "yerli": [
+    "SESTEK",
+    "Mplus Buzzeasy",
+    "Sesvia",
+    "Speechouse",
+    "AloTech"
+   ],
+   "yabanci": [
+    "Retell",
+    "Vapi",
+    "ElevenLabs"
+   ],
+   "yorum": "Ajan geliştirmede rekabet artıyor; ajanları test/izleme eden tamamlayıcı katmanda yerli ürün tespit edilemedi (sınıf 1)."
+  },
+  {
+   "kategori": "G",
+   "ad": "Telekom geliştirici araçları / CPaaS",
+   "sinif": 4,
+   "yerli": [
+    "Netgsm API",
+    "Verimor API"
+   ],
+   "yabanci": [
+    "Twilio",
+    "Telnyx",
+    "Plivo"
+   ],
+   "yorum": "Yerli CPaaS API'leri var; debugging/observability araçları yok."
+  },
+  {
+   "kategori": "H",
+   "ad": "Operatör/MSP/bayi platformları",
+   "sinif": 6,
+   "yerli": [],
+   "yabanci": [
+    "Viirtue",
+    "Rev.io",
+    "Thirdlane"
+   ],
+   "yorum": "Bayi faturalama/white-label analitik pazarı ve talep doğrulanamadı."
+  }
+ ],
+ "kategoriler": {
+  "A": "VoIP ve SIP yönetimi",
+  "B": "Çağrı merkezi teknolojileri",
+  "C": "Çağrı kayıt ve uyumluluk",
+  "D": "Telekomünikasyon güvenliği",
+  "E": "Maliyet optimizasyonu",
+  "F": "AI ses teknolojileri",
+  "G": "Geliştirici araçları",
+  "H": "Operatör / MSP çözümleri",
+  "I": "Niş / yükselen"
+ }
+}

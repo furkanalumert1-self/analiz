@@ -1,0 +1,11 @@
+telekom-firsat/research/private/
+telekom-firsat/dashboard/node_modules/
+telekom-firsat/dashboard/.next/
+.env
+.env.local
+telekom-firsat/research/potential-customers.csv
+telekom-firsat/dashboard/data/private/
+telekom-firsat/dashboard/out/
+telekom-firsat/dashboard/next-env.d.ts
+telekom-firsat/dashboard/tsconfig.tsbuildinfo
+__pycache__/
