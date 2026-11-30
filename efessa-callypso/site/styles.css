@@ -187,3 +187,15 @@ p{margin:0 0 .8em}
   .sec{padding:24px 0;break-inside:avoid}
 }
 #isbirligi .grid-3 + .small{margin-top:14px}
+
+.compare .cmp .mail-body{font-size:13px;min-height:220px}
+.cmp-bad{border-color:#e8c9c9;background:#fffafa}
+.cmp-bad .tag{color:#a33a3a}
+.cmp-good{border-color:#bcd2ea}
+.cmp-list{list-style:none;padding:0;margin:12px 0 0;font-size:13px}
+.cmp-list li{padding:5px 0 5px 18px;position:relative;border-bottom:1px dashed var(--line)}
+.cmp-list li:last-child{border-bottom:0}
+.cmp-bad .cmp-list li::before{content:"✕";position:absolute;left:0;color:#a33a3a;font-size:11px;top:6px}
+.cmp-good .cmp-list li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-size:12px;top:5px}
+@media (max-width:760px){.compare .cmp .mail-body{min-height:0}}
+.compare .grid-3 + .small{margin-top:14px}
