@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ersan Asansör × Callypso</title>
+<meta name="description" content="Ersan Asansör için Azerbaycan pazarında hastane ve yük asansörleri odaklı örnek yurt dışı müşteri kazanımı çalışması.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#13212e; --ink-2:#3b4a58; --muted:#6b7886; --line:#dde3e9; --bg:#f5f7f9; --card:#ffffff;
+  --navy:#0f2233; --navy-2:#1b3448; --brass:#b07d2b; --brass-soft:#f4ead8; --green:#1f7a4d; --green-soft:#e3f2ea;
+  --amber:#a86a00; --amber-soft:#fbf0d9; --red:#a33a2f; --red-soft:#f8e4e1; --blue-soft:#e6eef6;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ink:#e8edf2; --ink-2:#c3ccd5; --muted:#93a1ae; --line:#2a3a49; --bg:#0c1620; --card:#122130;
+    --navy:#081420; --navy-2:#13283a; --brass:#d6a552; --brass-soft:#2e2615; --green:#5cc28f; --green-soft:#12301f;
+    --amber:#e0a63c; --amber-soft:#33270f; --red:#e0786c; --red-soft:#3a1c19; --blue-soft:#152a3c;
+  }
+}
+:root[data-theme="dark"]{
+  --ink:#e8edf2; --ink-2:#c3ccd5; --muted:#93a1ae; --line:#2a3a49; --bg:#0c1620; --card:#122130;
+  --navy:#081420; --navy-2:#13283a; --brass:#d6a552; --brass-soft:#2e2615; --green:#5cc28f; --green-soft:#12301f;
+  --amber:#e0a63c; --amber-soft:#33270f; --red:#e0786c; --red-soft:#3a1c19; --blue-soft:#152a3c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--brass)} a:hover{text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+header.top .wrap{display:flex;align-items:center;gap:20px;height:56px}
+.brand{font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.brand span{color:var(--brass)}
+nav.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav.links::-webkit-scrollbar{display:none}
+nav.links a{color:#c9d4de;text-decoration:none;font-size:13.5px;padding:6px 10px;border-radius:6px;white-space:nowrap}
+nav.links a:hover,nav.links a.on{background:rgba(255,255,255,.08);color:#fff}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 120px);pointer-events:none}
+.hero::after{content:"";position:absolute;right:8%;top:0;bottom:0;width:180px;border-left:1px solid rgba(214,165,82,.35);border-right:1px solid rgba(214,165,82,.35);background:linear-gradient(180deg,transparent,rgba(214,165,82,.06));pointer-events:none}
+.hero .wrap{position:relative;padding:72px 24px 64px}
+.kicker{font:600 12px/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:14px 0 16px;font-weight:800;letter-spacing:-.02em;max-width:760px}
+.hero p.lead{font-size:18px;color:#c9d4de;max-width:700px;margin:0}
+.hero-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px;max-width:820px}
+.hero-grid div{border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:14px 16px;background:rgba(255,255,255,.03)}
+.hero-grid b{display:block;font-size:12px;color:#9fb0bf;font-weight:500;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+.hero-grid span{font-weight:600;font-size:15.5px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;font-size:13px;color:#c9d4de}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;gap:18px;align-items:flex-start;margin-bottom:28px}
+.floor{flex:none;width:52px;height:52px;border-radius:8px;background:var(--navy);color:var(--brass);display:grid;place-items:center;font:700 20px "JetBrains Mono",monospace;box-shadow:inset 0 0 0 1px rgba(214,165,82,.35)}
+.sec-head h2{margin:0;font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.01em}
+.sec-head p{margin:6px 0 0;color:var(--muted);max-width:760px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{margin:0 0 8px;font-size:17px}
+.card p{margin:0;color:var(--ink-2)}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--ink-2)}
+.card li{margin:4px 0}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:999px;line-height:1.4;white-space:nowrap}
+.t-real{background:var(--green-soft);color:var(--green)}
+.t-sim{background:var(--amber-soft);color:var(--amber)}
+.t-check{background:var(--red-soft);color:var(--red)}
+.t-info{background:var(--blue-soft);color:var(--ink-2)}
+.t-brass{background:var(--brass-soft);color:var(--brass)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;background:var(--bg)}
+.tbl{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tbl-scroll{overflow-x:auto}
+tr.hl td{background:var(--brass-soft)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px;align-items:center}
+.filters label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600;display:flex;flex-direction:column;gap:4px}
+select,input[type=search]{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-width:160px}
+.count{margin-left:auto;font-size:14px;color:var(--muted)}
+.co-list{display:grid;gap:12px}
+.co{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}
+.co h3{margin:0;font-size:17px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.co .meta{font-size:13px;color:var(--muted);margin:4px 0 8px}
+.co p{margin:0 0 6px;font-size:14.5px;color:var(--ink-2)}
+.co dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px}
+.co dt{color:var(--muted)} .co dd{margin:0}
+.fit-Yüksek{background:var(--green-soft);color:var(--green)}
+.fit-Orta{background:var(--amber-soft);color:var(--amber)}
+.fit-Düşük{background:var(--blue-soft);color:var(--muted)}
+.email{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.email .bar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 18px;background:var(--amber-soft);color:var(--amber);font-size:13px;font-weight:600}
+.email .hdr{padding:14px 20px;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+.email .body{padding:18px 20px;white-space:pre-wrap;font-size:15px;line-height:1.65}
+.steps{counter-reset:s;display:grid;gap:12px}
+.steps .card{position:relative;padding-left:62px}
+.steps .card::before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;left:20px;top:20px;font:700 16px "JetBrains Mono",monospace;color:var(--brass)}
+.src-list{columns:2;column-gap:28px;padding-left:18px;font-size:14px}
+.src-list li{break-inside:avoid;margin-bottom:6px}
+footer{padding:36px 0 56px;color:var(--muted);font-size:13.5px}
+@media (max-width:860px){
+  .grid2,.grid3,.co{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .src-list{columns:1}
+  .hero::after{display:none}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px} .hero .wrap{padding:48px 16px 44px}
+  header.top .wrap{gap:10px} .brand{font-size:14px}
+  section{padding:44px 0}
+  .sec-head{gap:12px} .floor{width:42px;height:42px;font-size:16px}
+  select,input[type=search]{min-width:0;width:100%} .filters label{flex:1 1 140px}
+  .count{margin-left:0;width:100%}
+  th,td{padding:8px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">Ersan Asansör <span>×</span> Callypso</div>
+  <nav class="links" aria-label="Bölümler">
+    <a href="#ersan">Ersan</a><a href="#pazar">Pazar</a><a href="#mevzuat">Mevzuat</a><a href="#firmalar">Firmalar</a><a href="#ornek">Örnek temas</a><a href="#pilot">Pilot</a><a href="#kaynaklar">Kaynaklar</a>
+  </nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="kicker">Yurt dışı müşteri kazanımı · örnek çalışma · Aralık 2026</div>
+  <h1>Azerbaycan'da hastane ve yük asansörleri için ilk adım</h1>
+  <p class="lead">Ersan Asansör'ün web sitesinde yayımlanan ürün ve kabiliyetleri, kamuya açık ticaret verileri ve Azerbaycan'daki gerçek firmalarla eşleştirdik. Bu sayfa bir satış vaadi değil; tek ülke ve tek ürün grubuyla nasıl başlanabileceğini gösteren bir örnek.</p>
+  <div class="hero-grid">
+    <div><b>Önerilen ülke</b><span>Azerbaycan</span></div>
+    <div><b>Ürün grubu</b><span>Hastane (hasta) ve yük asansörleri</span></div>
+    <div><b>İş modeli</b><span>Proje bazlı tam sistem, yerel montaj ortağıyla</span></div>
+  </div>
+  <div class="legend">
+    <span class="tag t-real">Gerçek veri — kaynaklı</span>
+    <span class="tag t-sim">Örnek / taslak — gönderilmedi</span>
+    <span class="tag t-check">Ersan'dan teyit gerekli</span>
+  </div>
+</div></div>
+
+<main>
+<section id="ersan"><div class="wrap">
+  <div class="sec-head"><div class="floor">01</div><div><h2>Ersan'ı nasıl anladık?</h2><p>Yalnızca ersanasansor.com üzerinde yayımlanan bilgileri kullandık. Sayfa başlığında geçen ama ayrı içerikle desteklenmeyen başlıkları "kısmen" olarak işaretledik.</p></div></div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Sitede doğrulanan şirket bilgisi <span class="tag t-real">Gerçek veri</span></h3>
+      <ul>
+        <li>İstanbul Ümraniye'de; operasyon merkezi, imalat ve depo alanı dahil 6.500 m² kapalı alan (<a href="https://ersanasansor.com/hakkimizda/" target="_blank" rel="noopener">Hakkımızda</a>).</li>
+        <li>Her kapasitede elektrikli ve hidrolik asansörlerin tasarımı, imalatı, montajı, servisi ve bakımı; 25 yılı aşkın deneyim.</li>
+        <li>Sitede Türkiye dışında Azerbaycan, Türkmenistan, Ermenistan, Kongo ve Meksika'da hastane, otel ve iş merkezi asansörleri kurulduğu belirtiliyor.</li>
+        <li>Sitede ISO 9001:2000, 95/16/EC Asansör Yönetmeliği ve Modül H yeterliliği beyan ediliyor <span class="tag t-check">güncelliği teyit edilmeli</span>.</li>
+        <li>Kalite belgeleri sayfasında TSE Hizmet Yeterlilik, sanayi sicil ve tescil belgeleri yayımlanmış.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Ürün ve hizmet başlıkları</h3>
+      <div class="tbl-scroll"><table>
+        <thead><tr><th>Başlık</th><th>Sitedeki durum</th></tr></thead>
+        <tbody>
+          <tr><td>Hastane (hasta) asansörleri</td><td><span class="tag t-real">Doğrulandı</span> Sınıf III teknik tablo, 1600–2500 kg</td></tr>
+          <tr><td>Yük asansörleri</td><td><span class="tag t-real">Doğrulandı</span> Sınıf IV tablo, 630–2000 kg</td></tr>
+          <tr><td>Servis / düşük yük asansörleri</td><td><span class="tag t-real">Doğrulandı</span> Sınıf V tablo, 40–250 kg</td></tr>
+          <tr><td>İnsan asansörleri</td><td><span class="tag t-real">Doğrulandı</span> boyut sayfası</td></tr>
+          <tr><td>Kabin modelleri</td><td><span class="tag t-real">Doğrulandı</span> 14 model (Arya, Zeos, Kanon…)</td></tr>
+          <tr><td>Aksesuar ve kaplamalar</td><td><span class="tag t-real">Doğrulandı</span> düğme, granit, tavan, yan duvar</td></tr>
+          <tr><td>Montaj, bakım, servis</td><td><span class="tag t-real">Doğrulandı</span> Hakkımızda + TSE belgesi</td></tr>
+          <tr><td>Modernizasyon</td><td><span class="tag t-real">Doğrulandı</span> ana sayfa bölümü</td></tr>
+          <tr><td>Otel / iş merkezi asansörleri</td><td><span class="tag t-real">Doğrulandı</span> yurt dışı referans metni</td></tr>
+          <tr><td>Engelli asansörü, yürüyen merdiven</td><td><span class="tag t-info">Kısmen</span> metinde geçiyor, ürün sayfası yok</td></tr>
+          <tr><td>Konut, yangın, araç, ağır yük asansörleri</td><td><span class="tag t-check">Doğrulanmadı</span> yalnızca sayfa başlığında</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h3>Hangi iş modelini destekliyor?</h3>
+    <div class="grid3" style="margin-top:10px">
+      <div><span class="tag t-real">Önerilen</span><p style="margin-top:6px"><b>Proje bazlı tam sistem tedarik.</b> Site, tasarım–imalat–montajı birlikte yaptığını ve yurt dışında hastane/otel/iş merkezi projeleri kurduğunu söylüyor.</p></div>
+      <div><span class="tag t-info">İkinci aşama</span><p style="margin-top:6px"><b>Distribütörlük.</b> Sitede bayilik/distribütör yapısına dair bilgi yok; ilk pilotun sonuçlarına göre değerlendirilmeli.</p></div>
+      <div><span class="tag t-check">Kanıt yok</span><p style="margin-top:6px"><b>Ayrı kabin satışı.</b> Kabin modelleri Ersan asansörlerinin seçenekleri olarak sunuluyor; ayrı kabin satışı yapıldığı belirtilmiyor.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="pazar"><div class="wrap">
+  <div class="sec-head"><div class="floor">02</div><div><h2>Neden Azerbaycan, neden hastane ve yük asansörü?</h2><p>Beş aday pazarı UN Comtrade ithalat verisiyle (HS 842810: insan ve yük asansörleri) ve Ersan'ın kendi referanslarıyla karşılaştırdık.</p></div></div>
+  <div class="tbl"><div class="tbl-scroll"><table>
+    <thead><tr><th>Ülke</th><th>İthalat 2023</th><th>İthalat 2024</th><th>Türkiye payı</th><th>Lider tedarikçi</th><th>Ersan referansı</th><th>Not</th></tr></thead>
+    <tbody id="mkt"></tbody>
+  </table></div></div>
+  <p class="note">Değerler milyon USD, ithalatçı ülkenin UN Comtrade beyanıdır (erişim: 1 Aralık 2026). Satır bağlantıları ham veriye gider. <span class="tag t-real">Gerçek veri</span></p>
+
+  <div class="grid3" style="margin-top:24px">
+    <div class="card"><h3>Pazar</h3><p>Azerbaycan'ın asansör ithalatı 2024'te 28,1 M$'a çıktı (2023: 23,2 M$). Türkiye'nin payı yaklaşık %7, Çin'in %79. Türkiye'nin 2024 toplam ihracatı 176,5 M$ iken Azerbaycan'a giden kısım 1,37 M$ (Türkiye beyanı).</p></div>
+    <div class="card"><h3>Talep sinyali</h3><p>Sağlık Bakanlığı açıklamasına göre Cəbrayıl'da 150 yataklı hastane kompleksi %55 tamamlandı; 2027 sonunda bitmesi ve 2028'de hizmete girmesi planlanıyor. Ağdam'da 210 yataklı bölge hastanesinin temeli atıldı.</p></div>
+    <div class="card"><h3>Ersan uyumu</h3><p>Sitede 1600–2500 kg hasta asansörü ve 630–2000 kg yük asansörü tabloları var; Azerbaycan yurt dışı referans ülkesi olarak geçiyor. Türkçeye yakın dil ve kısa lojistik mesafe avantaj.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card"><h3>Riskler</h3><ul>
+      <li>Büyük markaların resmi distribütörleri (KONE, OTIS, Mitsubishi) pazarda yerleşik.</li>
+      <li>Türk rakipler de var: bir Türk üreticinin resmi temsilcisi ve Bakü ofisli bir Türk firma tespit edildi.</li>
+      <li>Kamu hastane projeleri ihale ile ilerler; tedarikçi listesine girme süreci zaman alır.</li>
+    </ul></div>
+    <div class="card"><h3>Bu yüzden hedef kanal</h3><p>Tek markaya bağlı olmayan, satış + montaj + servis yapan yerel firmalar. Montaj ve satış sonrası servisi yerinde onlar yürütür; Ersan proje bazında tam sistem tedarik eder. Yükleniciler ikinci halkadır.</p></div>
+  </div>
+</div></section>
+
+<section id="mevzuat"><div class="wrap">
+  <div class="sec-head"><div class="floor">03</div><div><h2>Mevzuat ve belgeler: incelenmesi gerekenler</h2><p>Azerbaycan'da asansöre özel güncel teknik düzenlemeyi birincil kaynaktan doğrulayamadık. Aşağıdakiler uygunluk iddiası değildir; incelenecek başlıklardır.</p></div></div>
+  <div class="grid2">
+    <div class="card"><h3>Pazar tarafında incelenecekler <span class="tag t-info">Araştırma</span></h3><ul>
+      <li>Teknik Düzenleme Kanunu (26 Kasım 2019): yüksek riskli ürünlerde uygunluk sertifikası, diğerlerinde uygunluk beyanı (<a href="https://caspianlegalcenter.az/news/more/Regulation-of-technical-safety-of-goods-is-adopted" target="_blank" rel="noopener">kaynak</a>).</li>
+      <li>Ulusal AZC işareti ve ithalatta gümrüğe uygunluk belgesi sunulması (<a href="https://www.tuvsud.com/en/services/global-market-access/azerbaijan" target="_blank" rel="noopener">TÜV SÜD</a>).</li>
+      <li>İşletmedeki asansörlerin denetimi: haberlerde FHN'ye bağlı Sanayi Güvenliği ve Maden Denetimi Ajansı geçiyor; yetkili kurum ve tescil süreci teyit edilmeli (<a href="https://azertag.az/xeber/4354205" target="_blank" rel="noopener">AZERTAG</a>).</li>
+      <li>EN 81-20/50'nin referans alınıp alınmadığı: bulunamadı. Bir OTIS distribütörü sitesinde EN 81 eğitimini öne çıkarıyor; bu yalnızca pazar sinyali.</li>
+    </ul></div>
+    <div class="card"><h3>Ersan'dan istenecek belgeler <span class="tag t-check">Teyit gerekli</span></h3><ul>
+      <li>Güncel ISO 9001 sertifikası (sitede ISO 9001:2000 yazıyor; standart 2015 sürümüyle güncellendi).</li>
+      <li>2014/33/AB Asansör Yönetmeliği kapsamında geçerli Modül H / onaylanmış kuruluş sertifikası (sitede 95/16/EC yazıyor).</li>
+      <li>Hasta asansörlerinin EN 81-20/50 uygunluğu ve yatak/sedye ölçüleri.</li>
+      <li>Sitede yayımlanan TSE Hizmet Yeterlilik Belgesi'nin son geçerlilik tarihi 12.11.2020; güncel belge.</li>
+      <li>Azerbaycan'daki geçmiş projelerin adı, yılı ve referans olarak kullanılma izni.</li>
+      <li>İngilizce / Rusça katalog ve teknik föyler; garanti, yedek parça ve montaj süpervizyonu modeli.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="firmalar"><div class="wrap">
+  <div class="sec-head"><div class="floor">04</div><div><h2>Potansiyel müşteri listesi</h2><p>Her kayıt firmanın kendi sitesi veya bir iş dizininden derlendi. "Uyum" Callypso'nun eşleşme değerlendirmesidir; hiçbir firmanın satın alma niyeti doğrulanmamıştır. Kişi adı veya e-posta derlenmedi.</p></div></div>
+  <div class="filters">
+    <label>Ülke<select id="fCountry"></select></label>
+    <label>Firma tipi<select id="fType"></select></label>
+    <label>Ürün uyumu<select id="fFit"></select></label>
+    <label>Kaynak<select id="fRel"><option value="">Tümü</option><option value="A">A — firmanın kendi sitesi</option><option value="B">B — yalnız dizin</option></select></label>
+    <label>Ara<input type="search" id="fQ" placeholder="Firma, ürün…"></label>
+    <div class="count" id="count" aria-live="polite"></div>
+  </div>
+  <div class="co-list" id="list"></div>
+</div></section>
+
+<section id="ornek"><div class="wrap">
+  <div class="sec-head"><div class="floor">05</div><div><h2>Örnek eşleşme: TS GROUP MMC</h2><p>Listeden bir firmayı seçip Ersan adına nasıl temas kurulabileceğini gösteriyoruz. Firma gerçek, e-posta bir taslak; hiçbir mesaj gönderilmedi.</p></div></div>
+  <div class="grid2">
+    <div class="card"><h3>Neden bu firma? <span class="tag t-real">Gerçek veri</span></h3><ul>
+      <li>Sitesinde Almanya, Kore, Türkiye ve Çin üretimi lift, yürüyen merdiven ve travelatör sattığını ve kurduğunu yazıyor; tek markaya bağlı görünmüyor.</li>
+      <li>Projelendirme, montaj, yedek parça ve eski asansörlerin yenilenmesi hizmetleri var.</li>
+      <li>Referanslarında Dəniz Mall, Grand Hayat ve Bakıxanov Mall gibi ticari projeler var.</li>
+      <li>Kaynak: <a href="https://tsservice.az/" target="_blank" rel="noopener">tsservice.az</a>, <a href="https://tsservice.az/haqqimizda/" target="_blank" rel="noopener">Haqqımızda</a></li>
+    </ul></div>
+    <div class="card"><h3>Ersan tarafındaki eşleşme</h3><ul>
+      <li>Hasta asansörü: 1600 / 2000 / 2500 kg tablosu (Sınıf III).</li>
+      <li>Yük asansörü: 630–2000 kg tablosu (Sınıf IV).</li>
+      <li>14 kabin modeli ve kaplama seçenekleri; modernizasyon.</li>
+      <li>Hedef pozisyon: direktör / genel müdür, ardından tedarik sorumlusu.</li>
+      <li><span class="tag t-check">Teyit</span> Sertifika ve teslim süresi e-postada iddia edilmedi.</li>
+    </ul></div>
+  </div>
+  <div class="email" style="margin-top:20px">
+    <div class="bar"><span>TASLAK · İlk temas e-postası (İngilizce) · gönderilmedi</span><span>Ersan onayı olmadan kullanılmaz</span></div>
+    <div class="hdr"><b>To:</b> TS GROUP MMC — Director<br><b>Subject:</b> Hospital and freight lifts from Ersan Asansör (Istanbul) for your projects</div>
+    <div class="body" id="mail1"></div>
+  </div>
+  <div class="email" style="margin-top:14px">
+    <div class="bar"><span>TASLAK · Tek takip e-postası · gönderilmedi</span><span>İlk mesajdan ~7 iş günü sonra</span></div>
+    <div class="body" id="mail2"></div>
+  </div>
+</div></section>
+
+<section id="pilot"><div class="wrap">
+  <div class="sec-head"><div class="floor">06</div><div><h2>Önerilen pilot</h2><p>Küçük, ölçülebilir ve geri alınabilir bir başlangıç. Sonuç garanti edilmez; amaç pazarın Ersan'a nasıl yanıt verdiğini veriyle görmek.</p></div></div>
+  <div class="grid2">
+    <div class="steps">
+      <div class="card"><h3>Hazırlık (1. hafta)</h3><p>Ersan'dan belge ve referans teyidi; İngilizce/Rusça kısa teknik föy; mesajların Ersan onayına sunulması.</p></div>
+      <div class="card"><h3>Liste derinleştirme (1–2. hafta)</h3><p>Bu sayfadaki adaylar genişletilir; çok markalı montaj firmaları ve sağlık yapısı yüklenicileri önceliklendirilir.</p></div>
+      <div class="card"><h3>Kişiselleştirilmiş temas (2–6. hafta)</h3><p>Ersan onaylı ilk mesaj + tek takip; yanıtlar Ersan satış ekibine aktarılır.</p></div>
+      <div class="card"><h3>Değerlendirme (6. hafta sonu)</h3><p>Sonuçlar ve öğrenilenler; devam, ülke/ürün değişikliği veya durdurma kararı.</p></div>
+    </div>
+    <div class="card"><h3>Ölçülebilecek göstergeler</h3>
+      <div class="tbl-scroll"><table>
+        <thead><tr><th>Gösterge</th><th>Nasıl ölçülür</th></tr></thead>
+        <tbody>
+          <tr><td>Nitelikli firma sayısı</td><td>Kaynakla doğrulanan, uyumu "Yüksek/Orta" olan kayıtlar</td></tr>
+          <tr><td>Onaylanan mesaj sayısı</td><td>Ersan'ın onayladığı kişiselleştirilmiş taslaklar</td></tr>
+          <tr><td>Yanıt oranı</td><td>Yanıt veren firma / temas edilen firma</td></tr>
+          <tr><td>Nitelikli görüşme</td><td>Proje veya tedarik ihtiyacı konuşulan görüşmeler</td></tr>
+          <tr><td>Teknik doküman / teklif talebi</td><td>Katalog, föy veya fiyat talebi sayısı</td></tr>
+          <tr><td>Öğrenilen engeller</td><td>Belge, fiyat, teslim süresi, servis kaynaklı itirazlar</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Hedef sayı verilmemiştir; pilot sonunda gerçekleşen değerler raporlanır.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="kaynaklar"><div class="wrap">
+  <div class="sec-head"><div class="floor">07</div><div><h2>Kaynaklar ve sınırlamalar</h2><p>Erişim tarihi: 1 Aralık 2026.</p></div></div>
+  <ol class="src-list" id="srcs"></ol>
+  <div class="card" style="margin-top:20px"><h3>Araştırma sınırlamaları</h3><ul>
+    <li>Firma bilgileri kamuya açık web sitelerinden ve iş dizinlerinden alındı; firmalarla görüşülmedi, kişi adı veya e-posta derlenmedi.</li>
+    <li>"Potansiyel müşteri" bir eşleşme değerlendirmesidir; gerçek satın alma niyeti veya talebi doğrulanmamıştır.</li>
+    <li>UN Comtrade verisi ülke beyanlarına dayanır; ithalat ve ihracat beyanları farklılık gösterebilir (ör. Irak). HS 842810 asansörlerin yanında bazı kaldırma ekipmanlarını da içerir.</li>
+    <li>Azerbaycan'da asansöre özel güncel teknik düzenleme ve yetkili kurum birincil kaynaktan doğrulanamadı.</li>
+    <li>Ersan'ın sertifika, kapasite ve referans bilgileri web sitesindeki beyanlardır; güncellikleri teyit edilmelidir.</li>
+    <li>Bazı haber siteleri otomatik erişime kapalı olduğu için başlık ve arama özetleriyle doğrulandı.</li>
+  </ul></div>
+</div></section>
+</main>
+<footer><div class="wrap">Hazırlayan: CallypsoTech · Ersan Asansör için örnek çalışma · Bu sayfa arama motorlarına kapalıdır (noindex), ancak bağlantıya sahip herkes görüntüleyebilir.</div></footer>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  const D = window.ERSAN_DATA;
+  const TYPES = {inst:"Çok markalı satış–montaj–servis", dist:"Tek marka distribütörü / temsilci", gc:"Genel yüklenici / geliştirici", pm:"Proje yönetimi"};
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const fmt = v => v == null ? "—" : v.toFixed(2).replace(".", ",");
+  document.getElementById("mkt").innerHTML = D.market.map(m =>
+    `<tr class="${m.country==="Azerbaycan"?"hl":""}"><td><b><a href="${m.src}" target="_blank" rel="noopener">${esc(m.country)}</a></b></td><td class="num">${fmt(m.y2023)}</td><td class="num">${fmt(m.y2024)}</td><td>${esc(m.trShare2024)}</td><td>${esc(m.leader)}</td><td>${esc(m.ersanRef)}</td><td>${esc(m.note)}</td></tr>`).join("");
+
+  const fC = document.getElementById("fCountry"), fT = document.getElementById("fType"), fF = document.getElementById("fFit"), fR = document.getElementById("fRel"), fQ = document.getElementById("fQ");
+  const opts = (el, arr, lab) => { el.innerHTML = `<option value="">Tümü</option>` + arr.map(v => `<option value="${esc(v)}">${esc(lab ? lab[v] : v)}</option>`).join(""); };
+  opts(fC, [...new Set(D.companies.map(c => c.country))]);
+  opts(fT, Object.keys(TYPES), TYPES);
+  opts(fF, ["Yüksek","Orta","Düşük"]);
+  const order = {"Yüksek":0,"Orta":1,"Düşük":2};
+  function render(){
+    const q = fQ.value.trim().toLocaleLowerCase("tr");
+    const rows = D.companies.filter(c =>
+      (!fC.value || c.country === fC.value) && (!fT.value || c.type === fT.value) &&
+      (!fF.value || c.fit === fF.value) && (!fR.value || c.rel === fR.value) &&
+      (!q || (c.name + " " + c.activity + " " + c.match + " " + c.city).toLocaleLowerCase("tr").includes(q))
+    ).sort((a,b) => order[a.fit] - order[b.fit]);
+    document.getElementById("count").textContent = `${rows.length} / ${D.companies.length} firma`;
+    document.getElementById("list").innerHTML = rows.length ? rows.map(c => `
+      <article class="co">
+        <div>
+          <h3>${esc(c.name)} <span class="tag fit-${c.fit}">Uyum: ${c.fit}</span> <span class="tag t-real">Gerçek firma</span></h3>
+          <div class="meta">${esc(c.city)}, ${esc(c.country)} · ${esc(TYPES[c.type])}${c.web ? ` · <a href="${c.web}" target="_blank" rel="noopener">${esc(c.web.replace(/^https?:\/\//,"").replace(/\/$/,""))}</a>` : ""}</div>
+          <p>${esc(c.activity)}</p>
+          <p><b>Neden araştırmaya değer:</b> ${esc(c.why)}</p>
+        </div>
+        <dl>
+          <dt>Ersan eşleşmesi</dt><dd>${esc(c.match)}</dd>
+          <dt>Karar verici</dt><dd>${esc(c.dm)}</dd>
+          <dt>Kaynak</dt><dd><a href="${c.src}" target="_blank" rel="noopener">${esc(c.src.replace(/^https?:\/\//,"").slice(0,48))}</a></dd>
+          <dt>Güvenilirlik</dt><dd>${c.rel === "A" ? "A — firmanın kendi sitesi incelendi" : "B — yalnızca dizin kaydı"}</dd>
+          <dt>Sınırlama</dt><dd>${esc(c.limit)}</dd>
+        </dl>
+      </article>`).join("") : `<div class="card"><p>Bu filtrelere uyan firma yok.</p></div>`;
+  }
+  [fC,fT,fF,fR].forEach(el => el.addEventListener("change", render)); fQ.addEventListener("input", render); render();
+
+  document.getElementById("srcs").innerHTML = D.sources.map(s => `<li><a href="${s.u}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("");
+
+  document.getElementById("mail1").textContent =
+`Dear Director,
+
+I came across TS Group's website and saw that you sell, install and service lifts, escalators and travelators in Baku, working with equipment from several countries, including Türkiye. Projects such as Dəniz Mall and Bakıxanov Mall are listed among your references.
+
+I am writing on behalf of Ersan Asansör, an Istanbul-based company that designs, manufactures and installs electric and hydraulic lifts. Its published range includes hospital lifts (Class III) in 1,600–2,000–2,500 kg capacities, freight lifts from 630 to 2,000 kg, and 14 cabin designs. According to its company profile, Ersan has already delivered hospital, hotel and business-centre lifts in Azerbaijan.
+
+If you have an upcoming hospital, hotel or commercial project where a hospital or freight lift package is needed, would it be useful to receive Ersan's technical sheets for comparison? If someone else at TS Group handles supplier evaluation, I would be grateful if you could point me to them.
+
+Kind regards,
+[Name Surname]
+[Title] — on behalf of Ersan Asansör
+[Phone] · [E-mail]`;
+  document.getElementById("mail2").textContent =
+`Dear Director,
+
+A short follow-up to my earlier note about Ersan Asansör. I have attached a one-page summary of the hospital and freight lift specifications in case it is useful for a current or upcoming project.
+
+If this is not relevant for TS Group at the moment, a quick reply is completely fine and I will not follow up further.
+
+Kind regards,
+[Name Surname] — on behalf of Ersan Asansör`;
+
+  // aktif bölüm vurgusu
+  const links = [...document.querySelectorAll("nav.links a")];
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin:"-40% 0px -55% 0px"});
+  document.querySelectorAll("main section").forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

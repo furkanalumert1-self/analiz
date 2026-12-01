@@ -1,0 +1,178 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Ersan Asansör × Callypso — Örnek Çalışma</title><style>
+@page{size:338.67mm 190.5mm;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,sans-serif;color:#13212e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:#8a5f17;text-decoration:none;border-bottom:1px solid rgba(138,95,23,.35)}
+.pg{width:338.67mm;height:190.5mm;position:relative;overflow:hidden;page-break-after:always;padding:16mm 18mm 16mm 26mm;background:#fff}
+.pg:last-child{page-break-after:auto}
+.rail{position:absolute;left:0;top:0;bottom:0;width:9mm;background:#0f2233}
+.rail::after{content:"";position:absolute;left:3.3mm;top:0;bottom:0;width:2.4mm;border-left:1px solid #b07d2b;border-right:1px solid #b07d2b;opacity:.6}
+header{display:flex;gap:5mm;align-items:center;margin-bottom:7mm}
+.fl{width:14mm;height:14mm;border-radius:2mm;background:#0f2233;color:#d6a552;display:grid;place-items:center;font:700 15pt 'JetBrains Mono',monospace}
+.k{font:600 8.8pt 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#b07d2b}
+h2{margin:1mm 0 0;font-size:24pt;letter-spacing:-.01em;line-height:1.15}
+h3{margin:0 0 3mm;font-size:13pt}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:7mm}
+.g2.w{grid-template-columns:1.1fr 1fr}.g2.m{grid-template-columns:1fr 1.15fr}
+.g3{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:6mm}
+.g2>div,.g3>div{min-width:0}
+.box{border:1px solid #dde3e9;border-radius:3mm;padding:4.5mm 5mm;background:#fff;margin-bottom:5mm}
+.chkbox{background:#fdf6f4;border-color:#efd5d0}
+ul,ol{margin:0;padding-left:5mm;font-size:11pt;line-height:1.5;color:#2e3d4b}
+li{margin:1.4mm 0}
+.t{width:100%;border-collapse:collapse;font-size:10.4pt}
+.t td,.t th{padding:2.3mm 2.6mm;border-bottom:1px solid #e6ebf0;text-align:left;vertical-align:top}
+.t th{font-size:7.6pt;text-transform:uppercase;letter-spacing:.06em;color:#6b7886;background:#f5f7f9}
+.data td{font-size:10.8pt}.n{font-variant-numeric:tabular-nums}
+tr.hl td{background:#f6eedd;font-weight:600}
+.tag{display:inline-block;font-size:8.2pt;font-weight:600;padding:.5mm 2mm;border-radius:3mm;margin-right:1mm;white-space:nowrap}
+.ok{background:#e3f2ea;color:#1f7a4d}.inf{background:#e6eef6;color:#3b4a58}.chk{background:#f8e4e1;color:#a33a2f}
+.fit{background:#e3f2ea;color:#1f7a4d}
+.src{font-size:9pt;color:#6b7886;margin:2.5mm 0 0;line-height:1.45}
+.cos{display:grid;grid-template-columns:repeat(5,1fr);gap:4mm}
+.co{border:1px solid #dde3e9;border-top:3px solid #b07d2b;border-radius:2.5mm;padding:4mm;font-size:9.7pt;display:flex;flex-direction:column}
+.coh{display:flex;flex-direction:column;gap:1.5mm;align-items:flex-start}
+.coh b{font-size:12pt;line-height:1.2}
+.meta{color:#6b7886;font-size:8.6pt;margin:2mm 0;line-height:1.4}
+.co p{margin:0 0 2mm;line-height:1.45;color:#2e3d4b}
+.co dl{margin:auto 0 0;font-size:9pt;line-height:1.4}.co dt{color:#6b7886;font-weight:600;margin-top:1.6mm}.co dd{margin:0}
+.mail{border:1px solid #dde3e9;border-radius:3mm;overflow:hidden}
+.mbar{background:#fbf0d9;color:#8a5a00;font-size:9.2pt;font-weight:700;padding:2.5mm 4mm}
+.mh{font-size:10pt;padding:2.5mm 4mm;border-bottom:1px solid #e6ebf0}
+.mb{white-space:pre-wrap;font-size:10pt;line-height:1.5;padding:3.5mm 4mm;color:#1d2b38}
+.next{display:flex;justify-content:space-between;align-items:center;background:#0f2233;color:#fff;border-radius:3mm;padding:5.5mm 7mm;font-size:12pt}
+.next a{color:#d6a552;border-color:rgba(214,165,82,.5);font-weight:600}
+.foot{position:absolute;left:26mm;right:18mm;bottom:7mm;display:flex;justify-content:space-between;font-size:8.4pt;color:#8a96a2;border-top:1px solid #e6ebf0;padding-top:2mm}
+.foot a{color:#8a5f17}
+.cover{background:#0f2233;color:#fff;padding:0}
+.cover .shaft{position:absolute;right:22%;top:0;bottom:0;width:52mm;border-left:1px solid rgba(214,165,82,.45);border-right:1px solid rgba(214,165,82,.45);background:linear-gradient(180deg,rgba(214,165,82,.02),rgba(214,165,82,.10))}
+.cover::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 32mm)}
+.cv{position:absolute;left:24mm;top:30mm;width:205mm}
+.cover h1{font-size:40pt;margin:5mm 0 3mm;letter-spacing:-.02em;line-height:1.05}
+.cover h1 span{color:#d6a552}
+.sub{font-size:17pt;color:#c9d4de;margin:0 0 12mm}
+.pill-row{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:4mm}
+.pill-row div{border:1px solid rgba(255,255,255,.18);border-radius:2.5mm;padding:3.5mm 4mm;background:rgba(255,255,255,.04)}
+.pill-row small{display:block;font-size:7.5pt;text-transform:uppercase;letter-spacing:.08em;color:#9fb0bf;margin-bottom:1mm}
+.pill-row b{font-size:11pt}
+.prep{margin-top:12mm;color:#c9d4de;font-size:10.5pt}
+.qrbox{position:absolute;right:18mm;bottom:20mm;display:flex;gap:4mm;align-items:center;background:#fff;color:#13212e;border-radius:3mm;padding:4mm}
+.qrbox img{width:24mm;height:24mm}
+.qrbox small{display:block;font-size:7.6pt;color:#6b7886;margin-bottom:1mm;width:42mm}
+.qrbox a{font-size:8.6pt;font-weight:600}
+.foot.light{color:#9fb0bf;border-color:rgba(255,255,255,.15);left:24mm}
+</style></head><body><section class="pg cover"><div class="shaft"></div>
+<div class="cv">
+  <div class="k">CallypsoTech · Aralık 2026</div>
+  <h1>Ersan Asansör <span>×</span> Callypso</h1>
+  <p class="sub">Yurt Dışı Müşteri Kazanımı İçin Örnek Çalışma</p>
+  <div class="pill-row"><div><small>Önerilen başlangıç ülkesi</small><b>Azerbaycan</b></div><div><small>Ürün grubu</small><b>Hastane ve yük asansörleri</b></div><div><small>İş modeli</small><b>Proje bazlı tam sistem, yerel montaj ortağıyla</b></div></div>
+  <p class="prep">Hazırlayan: <b>CallypsoTech</b> · Kadir Yiğitcan Durdağ'ın bilgisine</p>
+</div>
+<div class="qrbox"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4KPHN2ZyB3aWR0aD0iMjltbSIgaGVpZ2h0PSIyOW1tIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAyOSAyOSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMCwwSDFWMUgwek0xLDBIMlYxSDF6TTIsMEgzVjFIMnpNMywwSDRWMUgzek00LDBINVYxSDR6TTUsMEg2VjFINXpNNiwwSDdWMUg2ek05LDBIMTBWMUg5ek0xMSwwSDEyVjFIMTF6TTEyLDBIMTNWMUgxMnpNMTQsMEgxNVYxSDE0ek0xNywwSDE4VjFIMTd6TTE4LDBIMTlWMUgxOHpNMjIsMEgyM1YxSDIyek0yMywwSDI0VjFIMjN6TTI0LDBIMjVWMUgyNHpNMjUsMEgyNlYxSDI1ek0yNiwwSDI3VjFIMjZ6TTI3LDBIMjhWMUgyN3pNMjgsMEgyOVYxSDI4ek0wLDFIMVYySDB6TTYsMUg3VjJINnpNOCwxSDlWMkg4ek0xMCwxSDExVjJIMTB6TTEyLDFIMTNWMkgxMnpNMTQsMUgxNVYySDE0ek0xNiwxSDE3VjJIMTZ6TTE3LDFIMThWMkgxN3pNMTgsMUgxOVYySDE4ek0yMCwxSDIxVjJIMjB6TTIyLDFIMjNWMkgyMnpNMjgsMUgyOVYySDI4ek0wLDJIMVYzSDB6TTIsMkgzVjNIMnpNMywySDRWM0gzek00LDJINVYzSDR6TTYsMkg3VjNINnpNOCwySDlWM0g4ek05LDJIMTBWM0g5ek0xMCwySDExVjNIMTB6TTEyLDJIMTNWM0gxMnpNMTUsMkgxNlYzSDE1ek0xNiwySDE3VjNIMTZ6TTIwLDJIMjFWM0gyMHpNMjIsMkgyM1YzSDIyek0yNCwySDI1VjNIMjR6TTI1LDJIMjZWM0gyNXpNMjYsMkgyN1YzSDI2ek0yOCwySDI5VjNIMjh6TTAsM0gxVjRIMHpNMiwzSDNWNEgyek0zLDNINFY0SDN6TTQsM0g1VjRINHpNNiwzSDdWNEg2ek04LDNIOVY0SDh6TTEyLDNIMTNWNEgxMnpNMTMsM0gxNFY0SDEzek0xNCwzSDE1VjRIMTR6TTE2LDNIMTdWNEgxNnpNMTcsM0gxOFY0SDE3ek0xOSwzSDIwVjRIMTl6TTIwLDNIMjFWNEgyMHpNMjIsM0gyM1Y0SDIyek0yNCwzSDI1VjRIMjR6TTI1LDNIMjZWNEgyNXpNMjYsM0gyN1Y0SDI2ek0yOCwzSDI5VjRIMjh6TTAsNEgxVjVIMHpNMiw0SDNWNUgyek0zLDRINFY1SDN6TTQsNEg1VjVINHpNNiw0SDdWNUg2ek05LDRIMTBWNUg5ek0xMCw0SDExVjVIMTB6TTEzLDRIMTRWNUgxM3pNMTYsNEgxN1Y1SDE2ek0xOCw0SDE5VjVIMTh6TTE5LDRIMjBWNUgxOXpNMjIsNEgyM1Y1SDIyek0yNCw0SDI1VjVIMjR6TTI1LDRIMjZWNUgyNXpNMjYsNEgyN1Y1SDI2ek0yOCw0SDI5VjVIMjh6TTAsNUgxVjZIMHpNNiw1SDdWNkg2ek05LDVIMTBWNkg5ek0xMCw1SDExVjZIMTB6TTEzLDVIMTRWNkgxM3pNMTQsNUgxNVY2SDE0ek0xNiw1SDE3VjZIMTZ6TTE4LDVIMTlWNkgxOHpNMjIsNUgyM1Y2SDIyek0yOCw1SDI5VjZIMjh6TTAsNkgxVjdIMHpNMSw2SDJWN0gxek0yLDZIM1Y3SDJ6TTMsNkg0VjdIM3pNNCw2SDVWN0g0ek01LDZINlY3SDV6TTYsNkg3VjdINnpNOCw2SDlWN0g4ek0xMCw2SDExVjdIMTB6TTEyLDZIMTNWN0gxMnpNMTQsNkgxNVY3SDE0ek0xNiw2SDE3VjdIMTZ6TTE4LDZIMTlWN0gxOHpNMjAsNkgyMVY3SDIwek0yMiw2SDIzVjdIMjJ6TTIzLDZIMjRWN0gyM3pNMjQsNkgyNVY3SDI0ek0yNSw2SDI2VjdIMjV6TTI2LDZIMjdWN0gyNnpNMjcsNkgyOFY3SDI3ek0yOCw2SDI5VjdIMjh6TTgsN0g5VjhIOHpNOSw3SDEwVjhIOXpNMTEsN0gxMlY4SDExek0xNSw3SDE2VjhIMTV6TTE5LDdIMjBWOEgxOXpNMCw4SDFWOUgwek02LDhIN1Y5SDZ6TTgsOEg5VjlIOHpNOSw4SDEwVjlIOXpNMTEsOEgxMlY5SDExek0xMyw4SDE0VjlIMTN6TTE0LDhIMTVWOUgxNHpNMTUsOEgxNlY5SDE1ek0xNyw4SDE4VjlIMTd6TTIwLDhIMjFWOUgyMHpNMjEsOEgyMlY5SDIxek0yMiw4SDIzVjlIMjJ6TTI1LDhIMjZWOUgyNXpNMjYsOEgyN1Y5SDI2ek0yNyw4SDI4VjlIMjd6TTAsOUgxVjEwSDB6TTEsOUgyVjEwSDF6TTIsOUgzVjEwSDJ6TTcsOUg4VjEwSDd6TTgsOUg5VjEwSDh6TTksOUgxMFYxMEg5ek0xNCw5SDE1VjEwSDE0ek0xNSw5SDE2VjEwSDE1ek0xNyw5SDE4VjEwSDE3ek0xOCw5SDE5VjEwSDE4ek0xOSw5SDIwVjEwSDE5ek0yMyw5SDI0VjEwSDIzek0yNCw5SDI1VjEwSDI0ek0yNiw5SDI3VjEwSDI2ek0yNyw5SDI4VjEwSDI3ek0zLDEwSDRWMTFIM3pNNCwxMEg1VjExSDR6TTUsMTBINlYxMUg1ek02LDEwSDdWMTFINnpNNywxMEg4VjExSDd6TTksMTBIMTBWMTFIOXpNMTAsMTBIMTFWMTFIMTB6TTE1LDEwSDE2VjExSDE1ek0yMCwxMEgyMVYxMUgyMHpNMjIsMTBIMjNWMTFIMjJ6TTIzLDEwSDI0VjExSDIzek0yNCwxMEgyNVYxMUgyNHpNMCwxMUgxVjEySDB6TTIsMTFIM1YxMkgyek01LDExSDZWMTJINXpNOSwxMUgxMFYxMkg5ek0xMiwxMUgxM1YxMkgxMnpNMTQsMTFIMTVWMTJIMTR6TTE1LDExSDE2VjEySDE1ek0xOCwxMUgxOVYxMkgxOHpNMTksMTFIMjBWMTJIMTl6TTIwLDExSDIxVjEySDIwek0yMiwxMUgyM1YxMkgyMnpNMjQsMTFIMjVWMTJIMjR6TTI1LDExSDI2VjEySDI1ek00LDEySDVWMTNINHpNNSwxMkg2VjEzSDV6TTYsMTJIN1YxM0g2ek03LDEySDhWMTNIN3pNMTIsMTJIMTNWMTNIMTJ6TTE1LDEySDE2VjEzSDE1ek0yMCwxMkgyMVYxM0gyMHpNMjEsMTJIMjJWMTNIMjF6TTIyLDEySDIzVjEzSDIyek0yMywxMkgyNFYxM0gyM3pNMjgsMTJIMjlWMTNIMjh6TTAsMTNIMVYxNEgwek03LDEzSDhWMTRIN3pNOCwxM0g5VjE0SDh6TTEwLDEzSDExVjE0SDEwek0xNCwxM0gxNVYxNEgxNHpNMTUsMTNIMTZWMTRIMTV6TTE2LDEzSDE3VjE0SDE2ek0xNywxM0gxOFYxNEgxN3pNMTgsMTNIMTlWMTRIMTh6TTE5LDEzSDIwVjE0SDE5ek0yMCwxM0gyMVYxNEgyMHpNMjIsMTNIMjNWMTRIMjJ6TTIzLDEzSDI0VjE0SDIzek0yNCwxM0gyNVYxNEgyNHpNMjcsMTNIMjhWMTRIMjd6TTI4LDEzSDI5VjE0SDI4ek0wLDE0SDFWMTVIMHpNMiwxNEgzVjE1SDJ6TTMsMTRINFYxNUgzek00LDE0SDVWMTVINHpNNSwxNEg2VjE1SDV6TTYsMTRIN1YxNUg2ek03LDE0SDhWMTVIN3pNOSwxNEgxMFYxNUg5ek0xMCwxNEgxMVYxNUgxMHpNMTEsMTRIMTJWMTVIMTF6TTE1LDE0SDE2VjE1SDE1ek0xNiwxNEgxN1YxNUgxNnpNMjAsMTRIMjFWMTVIMjB6TTIyLDE0SDIzVjE1SDIyek0yMywxNEgyNFYxNUgyM3pNMjUsMTRIMjZWMTVIMjV6TTI2LDE0SDI3VjE1SDI2ek0wLDE1SDFWMTZIMHpNMiwxNUgzVjE2SDJ6TTQsMTVINVYxNkg0ek04LDE1SDlWMTZIOHpNMTEsMTVIMTJWMTZIMTF6TTE0LDE1SDE1VjE2SDE0ek0xOCwxNUgxOVYxNkgxOHpNMTksMTVIMjBWMTZIMTl6TTIwLDE1SDIxVjE2SDIwek0yMSwxNUgyMlYxNkgyMXpNMjIsMTVIMjNWMTZIMjJ6TTI0LDE1SDI1VjE2SDI0ek0yNiwxNUgyN1YxNkgyNnpNMjgsMTVIMjlWMTZIMjh6TTEsMTZIMlYxN0gxek0yLDE2SDNWMTdIMnpNMywxNkg0VjE3SDN6TTYsMTZIN1YxN0g2ek05LDE2SDEwVjE3SDl6TTEwLDE2SDExVjE3SDEwek0xMiwxNkgxM1YxN0gxMnpNMTMsMTZIMTRWMTdIMTN6TTE0LDE2SDE1VjE3SDE0ek0xNSwxNkgxNlYxN0gxNXpNMTcsMTZIMThWMTdIMTd6TTIwLDE2SDIxVjE3SDIwek0yMywxNkgyNFYxN0gyM3pNMjUsMTZIMjZWMTdIMjV6TTI2LDE2SDI3VjE3SDI2ek0wLDE3SDFWMThIMHpNNCwxN0g1VjE4SDR6TTUsMTdINlYxOEg1ek03LDE3SDhWMThIN3pNOCwxN0g5VjE4SDh6TTEwLDE3SDExVjE4SDEwek0xMSwxN0gxMlYxOEgxMXpNMTIsMTdIMTNWMThIMTJ6TTE0LDE3SDE1VjE4SDE0ek0xNSwxN0gxNlYxOEgxNXpNMTYsMTdIMTdWMThIMTZ6TTE3LDE3SDE4VjE4SDE3ek0xOSwxN0gyMFYxOEgxOXpNMjAsMTdIMjFWMThIMjB6TTIyLDE3SDIzVjE4SDIyek0yMywxN0gyNFYxOEgyM3pNMjQsMTdIMjVWMThIMjR6TTI2LDE3SDI3VjE4SDI2ek0yNywxN0gyOFYxOEgyN3pNMjgsMTdIMjlWMThIMjh6TTAsMThIMVYxOUgwek0xLDE4SDJWMTlIMXpNMiwxOEgzVjE5SDJ6TTQsMThINVYxOUg0ek01LDE4SDZWMTlINXpNNiwxOEg3VjE5SDZ6TTksMThIMTBWMTlIOXpNMTEsMThIMTJWMTlIMTF6TTEzLDE4SDE0VjE5SDEzek0xNCwxOEgxNVYxOUgxNHpNMTUsMThIMTZWMTlIMTV6TTE2LDE4SDE3VjE5SDE2ek0xNywxOEgxOFYxOUgxN3pNMTgsMThIMTlWMTlIMTh6TTE5LDE4SDIwVjE5SDE5ek0yMCwxOEgyMVYxOUgyMHpNMjEsMThIMjJWMTlIMjF6TTIyLDE4SDIzVjE5SDIyek0yMywxOEgyNFYxOUgyM3pNMjUsMThIMjZWMTlIMjV6TTI4LDE4SDI5VjE5SDI4ek0wLDE5SDFWMjBIMHpNMiwxOUgzVjIwSDJ6TTUsMTlINlYyMEg1ek04LDE5SDlWMjBIOHpNMTIsMTlIMTNWMjBIMTJ6TTE1LDE5SDE2VjIwSDE1ek0xNiwxOUgxN1YyMEgxNnpNMTksMTlIMjBWMjBIMTl6TTIwLDE5SDIxVjIwSDIwek0yMSwxOUgyMlYyMEgyMXpNMjQsMTlIMjVWMjBIMjR6TTAsMjBIMVYyMUgwek0zLDIwSDRWMjFIM3pNNCwyMEg1VjIxSDR6TTYsMjBIN1YyMUg2ek04LDIwSDlWMjFIOHpNMTIsMjBIMTNWMjFIMTJ6TTEzLDIwSDE0VjIxSDEzek0xNSwyMEgxNlYyMUgxNXpNMTYsMjBIMTdWMjFIMTZ6TTE3LDIwSDE4VjIxSDE3ek0xOSwyMEgyMFYyMUgxOXpNMjAsMjBIMjFWMjFIMjB6TTIxLDIwSDIyVjIxSDIxek0yMiwyMEgyM1YyMUgyMnpNMjMsMjBIMjRWMjFIMjN6TTI0LDIwSDI1VjIxSDI0ek0yNiwyMEgyN1YyMUgyNnpNMjcsMjBIMjhWMjFIMjd6TTI4LDIwSDI5VjIxSDI4ek04LDIxSDlWMjJIOHpNOSwyMUgxMFYyMkg5ek0xMCwyMUgxMVYyMkgxMHpNMTEsMjFIMTJWMjJIMTF6TTEzLDIxSDE0VjIySDEzek0xNCwyMUgxNVYyMkgxNHpNMTUsMjFIMTZWMjJIMTV6TTIwLDIxSDIxVjIySDIwek0yNCwyMUgyNVYyMkgyNHpNMjUsMjFIMjZWMjJIMjV6TTAsMjJIMVYyM0gwek0xLDIySDJWMjNIMXpNMiwyMkgzVjIzSDJ6TTMsMjJINFYyM0gzek00LDIySDVWMjNINHpNNSwyMkg2VjIzSDV6TTYsMjJIN1YyM0g2ek0xMSwyMkgxMlYyM0gxMXpNMTMsMjJIMTRWMjNIMTN6TTE0LDIySDE1VjIzSDE0ek0xNSwyMkgxNlYyM0gxNXpNMTgsMjJIMTlWMjNIMTh6TTE5LDIySDIwVjIzSDE5ek0yMCwyMkgyMVYyM0gyMHpNMjIsMjJIMjNWMjNIMjJ6TTI0LDIySDI1VjIzSDI0ek0yNSwyMkgyNlYyM0gyNXpNMjYsMjJIMjdWMjNIMjZ6TTAsMjNIMVYyNEgwek02LDIzSDdWMjRINnpNMTAsMjNIMTFWMjRIMTB6TTExLDIzSDEyVjI0SDExek0xNCwyM0gxNVYyNEgxNHpNMTUsMjNIMTZWMjRIMTV6TTE2LDIzSDE3VjI0SDE2ek0xOCwyM0gxOVYyNEgxOHpNMTksMjNIMjBWMjRIMTl6TTIwLDIzSDIxVjI0SDIwek0yNCwyM0gyNVYyNEgyNHpNMjgsMjNIMjlWMjRIMjh6TTAsMjRIMVYyNUgwek0yLDI0SDNWMjVIMnpNMywyNEg0VjI1SDN6TTQsMjRINVYyNUg0ek02LDI0SDdWMjVINnpNMTAsMjRIMTFWMjVIMTB6TTEzLDI0SDE0VjI1SDEzek0xNCwyNEgxNVYyNUgxNHpNMTYsMjRIMTdWMjVIMTZ6TTE5LDI0SDIwVjI1SDE5ek0yMCwyNEgyMVYyNUgyMHpNMjEsMjRIMjJWMjVIMjF6TTIyLDI0SDIzVjI1SDIyek0yMywyNEgyNFYyNUgyM3pNMjQsMjRIMjVWMjVIMjR6TTI1LDI0SDI2VjI1SDI1ek0yNywyNEgyOFYyNUgyN3pNMCwyNUgxVjI2SDB6TTIsMjVIM1YyNkgyek0zLDI1SDRWMjZIM3pNNCwyNUg1VjI2SDR6TTYsMjVIN1YyNkg2ek05LDI1SDEwVjI2SDl6TTEwLDI1SDExVjI2SDEwek0xMSwyNUgxMlYyNkgxMXpNMTUsMjVIMTZWMjZIMTV6TTE5LDI1SDIwVjI2SDE5ek0yMSwyNUgyMlYyNkgyMXpNMjMsMjVIMjRWMjZIMjN6TTI1LDI1SDI2VjI2SDI1ek0yNiwyNUgyN1YyNkgyNnpNMjgsMjVIMjlWMjZIMjh6TTAsMjZIMVYyN0gwek0yLDI2SDNWMjdIMnpNMywyNkg0VjI3SDN6TTQsMjZINVYyN0g0ek02LDI2SDdWMjdINnpNMTAsMjZIMTFWMjdIMTB6TTEzLDI2SDE0VjI3SDEzek0xNCwyNkgxNVYyN0gxNHpNMTUsMjZIMTZWMjdIMTV6TTE2LDI2SDE3VjI3SDE2ek0xNywyNkgxOFYyN0gxN3pNMTgsMjZIMTlWMjdIMTh6TTIyLDI2SDIzVjI3SDIyek0yMywyNkgyNFYyN0gyM3pNMjQsMjZIMjVWMjdIMjR6TTI1LDI2SDI2VjI3SDI1ek0yNiwyNkgyN1YyN0gyNnpNMjcsMjZIMjhWMjdIMjd6TTAsMjdIMVYyOEgwek02LDI3SDdWMjhINnpNOSwyN0gxMFYyOEg5ek0xMiwyN0gxM1YyOEgxMnpNMTMsMjdIMTRWMjhIMTN6TTE1LDI3SDE2VjI4SDE1ek0yMiwyN0gyM1YyOEgyMnpNMjMsMjdIMjRWMjhIMjN6TTI0LDI3SDI1VjI4SDI0ek0yNSwyN0gyNlYyOEgyNXpNMjYsMjdIMjdWMjhIMjZ6TTI4LDI3SDI5VjI4SDI4ek0wLDI4SDFWMjlIMHpNMSwyOEgyVjI5SDF6TTIsMjhIM1YyOUgyek0zLDI4SDRWMjlIM3pNNCwyOEg1VjI5SDR6TTUsMjhINlYyOUg1ek02LDI4SDdWMjlINnpNOCwyOEg5VjI5SDh6TTksMjhIMTBWMjlIOXpNMTIsMjhIMTNWMjlIMTJ6TTEzLDI4SDE0VjI5SDEzek0xNywyOEgxOFYyOUgxN3pNMTksMjhIMjBWMjlIMTl6TTIyLDI4SDIzVjI5SDIyek0yMywyOEgyNFYyOUgyM3pNMjQsMjhIMjVWMjlIMjR6TTI2LDI4SDI3VjI5SDI2eiIgaWQ9InFyLXBhdGgiIGZpbGw9IiMwMDAwMDAiIGZpbGwtb3BhY2l0eT0iMSIgZmlsbC1ydWxlPSJub256ZXJvIiBzdHJva2U9Im5vbmUiLz48L3N2Zz4=" alt="QR"><div><small>Etkileşimli analiz ve tam firma listesi</small><a href="https://ersan-asansor-callypso.vercel.app/">ersan-asansor-callypso.vercel.app</a></div></div>
+<div class="foot light"><span>Bu çalışma kamuya açık kaynaklara dayanır; satış veya sonuç garantisi içermez.</span><span></span><span>1 / 6</span></div></section><section class="pg "><div class="rail"></div><header><div class="fl">02</div><div><div class="k">Kaynak: ersanasansor.com</div><h2>Ersan'ı nasıl anladık?</h2></div></header>
+<div class="g2">
+ <div class="box"><h3>Sitede yayımlanan şirket bilgisi</h3><ul>
+  <li>İstanbul Ümraniye; imalat ve depo alanı dahil <b>6.500 m²</b> kapalı alan.</li>
+  <li>Her kapasitede <b>elektrikli ve hidrolik</b> asansörlerin tasarımı, imalatı, montajı, servisi ve bakımı; 25 yılı aşkın deneyim.</li>
+  <li>Türkiye dışında <b>Azerbaycan, Türkmenistan, Ermenistan, Kongo, Meksika</b>'da hastane, otel ve iş merkezi asansörleri kurulduğu belirtiliyor.</li>
+  <li>ISO 9001:2000, 95/16/EC ve Modül H beyanı <span class="tag chk">güncelliği teyit edilmeli</span></li>
+  <li>Kalite belgeleri: TSE Hizmet Yeterlilik, sanayi sicil, tescil belgeleri.</li>
+ </ul>
+ <h3 style="margin-top:12px">İş modeli değerlendirmesi</h3>
+ <table class="t"><tr><td><b>Proje bazlı tam sistem</b></td><td><span class="tag ok">Destekleniyor</span> tasarım–imalat–montaj + yurt dışı projeler</td></tr>
+ <tr><td><b>Distribütörlük</b></td><td><span class="tag inf">İkinci aşama</span> sitede bayi yapısı bilgisi yok</td></tr>
+ <tr><td><b>Ayrı kabin satışı</b></td><td><span class="tag chk">Kanıt yok</span> kabinler asansör seçeneği olarak sunuluyor</td></tr></table>
+ </div>
+ <div class="box"><h3>Ürün ve hizmet başlıkları</h3><table class="t">
+  <tr><td>Hastane (hasta) asansörü</td><td><span class="tag ok">Doğrulandı</span> Sınıf III, 1600–2500 kg</td></tr>
+  <tr><td>Yük asansörü</td><td><span class="tag ok">Doğrulandı</span> Sınıf IV, 630–2000 kg</td></tr>
+  <tr><td>Servis / düşük yük asansörü</td><td><span class="tag ok">Doğrulandı</span> Sınıf V, 40–250 kg</td></tr>
+  <tr><td>İnsan asansörleri</td><td><span class="tag ok">Doğrulandı</span> boyut tablosu</td></tr>
+  <tr><td>Kabin modelleri ve kaplamalar</td><td><span class="tag ok">Doğrulandı</span> 14 model, düğme, granit, tavan</td></tr>
+  <tr><td>Montaj, bakım, servis, modernizasyon</td><td><span class="tag ok">Doğrulandı</span></td></tr>
+  <tr><td>Otel / iş merkezi asansörleri</td><td><span class="tag ok">Doğrulandı</span> referans metni</td></tr>
+  <tr><td>Engelli asansörü, yürüyen merdiven</td><td><span class="tag inf">Kısmen</span> ürün sayfası yok</td></tr>
+  <tr><td>Konut, yangın, araç, ağır yük</td><td><span class="tag chk">Doğrulanmadı</span> yalnızca sayfa başlığında</td></tr>
+ </table>
+ <p class="src">Kaynaklar: <a href="https://ersanasansor.com/hakkimizda/">Hakkımızda</a> · <a href="https://ersanasansor.com/teknik-ozellikler/">Teknik özellikler</a> · <a href="https://ersanasansor.com/kalite-belgeleri/">Kalite belgeleri</a> · <a href="https://ersanasansor.com/zeos/">Kabin modelleri</a></p></div>
+</div><div class="foot"><span>Ersan Asansör × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://ersan-asansor-callypso.vercel.app/">ersan-asansor-callypso.vercel.app</a><span>2 / 6</span></div></section><section class="pg "><div class="rail"></div><header><div class="fl">03</div><div><div class="k">Kaynak: UN Comtrade (HS 842810), resmi açıklamalar</div><h2>Pazar ve ürün fırsatı: Azerbaycan</h2></div></header>
+<div class="g2 w">
+ <div><table class="t data"><thead><tr><th>Aday ülke</th><th>İthalat 2023 (M$)</th><th>İthalat 2024 (M$)</th><th>Türkiye payı</th><th>Ersan referansı</th></tr></thead><tbody><tr class="hl"><td><a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=31&period=2024&cmdCode=842810&flowCode=M">Azerbaycan</a></td><td class="n">23,2</td><td class="n">28,1</td><td>%7 (1,92 M$)</td><td>Var (sitede belirtilen ülke)</td></tr><tr class=""><td><a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=268&period=2023&cmdCode=842810&flowCode=M">Gürcistan</a></td><td class="n">23,5</td><td class="n">—</td><td>%39 (2023, 9,06 M$)</td><td>Belirtilmemiş</td></tr><tr class=""><td><a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=398&period=2024&cmdCode=842810&flowCode=M">Kazakistan</a></td><td class="n">118,1</td><td class="n">103,2</td><td>%1 (1,37 M$)</td><td>Belirtilmemiş</td></tr><tr class=""><td><a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=860&period=2024&cmdCode=842810&flowCode=M">Özbekistan</a></td><td class="n">40,2</td><td class="n">15,2</td><td>%6 (0,86 M$)</td><td>Belirtilmemiş</td></tr><tr class=""><td><a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=368&period=2024&cmdCode=842810&flowCode=M">Irak</a></td><td class="n">4,5</td><td class="n">11,3</td><td>%1 (beyan)</td><td>Belirtilmemiş</td></tr></tbody></table>
+ <p class="src">İthalatçı ülke beyanı, UN Comtrade; Gürcistan 2024 beyanı yok. Irak verisinde beyan tutarsızlığı var. Erişim: 01.12.2026</p>
+ <div class="box" style="margin-top:10px"><h3>Neden Azerbaycan?</h3><ul>
+  <li>Asansör ithalatı 2024'te <b>28,1 M$</b> (2023: 23,2 M$). Çin payı ~%79, Türkiye ~%7: Türk tedarikçiler için alan var.</li>
+  <li>Ersan'ın sitesinde <b>yurt dışı referans ülkesi</b> olarak geçiyor; dil yakınlığı ve kısa lojistik.</li>
+  <li>Tek markaya bağlı olmayan yerel <b>satış–montaj–servis</b> firmaları mevcut; montaj ve servisi onlar üstlenebilir.</li>
+ </ul></div></div>
+ <div><div class="box"><h3>Neden hastane ve yük asansörleri?</h3><ul>
+  <li>Ersan sitesinde bu iki grubun <b>teknik tabloları</b> yayımlanmış; hastane asansörü yurt dışı referans metninde geçiyor.</li>
+  <li>Sağlık Bakanlığı açıklamasına göre <a href="https://en.apa.az/social/azerbaijan-builds-150-bed-hospital-complex-on-46-hectares-in-jabrayil-photo-506090">Cəbrayıl'da 150 yataklı hastane</a> %55 tamamlandı; hizmete giriş 2028 planlı.</li>
+  <li><a href="https://report.az/daxili-siyaset/agdam-rayon-merkezi-xestexanasinin-temeli-qoyulub">Ağdam'da 210 yataklı</a> bölge hastanesinin temeli atıldı.</li>
+ </ul></div>
+ <div class="box chkbox"><h3>Doğrulanması gerekenler</h3><ul>
+  <li>Asansöre özel güncel teknik düzenleme, AZC işareti ve ithalat uygunluk belgesi (<a href="https://caspianlegalcenter.az/news/more/Regulation-of-technical-safety-of-goods-is-adopted">Teknik Düzenleme Kanunu, 2019</a>).</li>
+  <li>İşletme denetimi ve tescilde yetkili kurum (FHN Sanayi Güvenliği Ajansı adı geçiyor).</li>
+  <li>Büyük markaların (KONE, OTIS, Mitsubishi) resmi distribütörleri ve Türk rakipler pazarda.</li>
+ </ul></div></div>
+</div><div class="foot"><span>Ersan Asansör × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://ersan-asansor-callypso.vercel.app/">ersan-asansor-callypso.vercel.app</a><span>3 / 6</span></div></section><section class="pg "><div class="rail"></div><header><div class="fl">04</div><div><div class="k">23 aday incelendi · 19 tanesi firmanın kendi sitesinden doğrulandı</div><h2>Potansiyel müşteri örnekleri</h2></div></header>
+<div class="cos"><div class="co"><div class="coh"><b>TS GROUP MMC</b><span class="tag fit">Yüksek uyum</span></div>
+<div class="meta">Bakü · Çok markalı satış–montaj–servis · <a href="https://tsservice.az/">tsservice.az</a></div>
+<p>Lift, yürüyen merdiven ve travelatör satışı, projelendirme, montaj, yedek parça ve modernizasyon. Sitede Almanya, Kore, Türkiye ve Çin üretimi ekipman sattığı belirtiliyor; referanslar arasında Dəniz Mall ve Bakıxanov Mall var.</p>
+<dl><dt>Ersan eşleşmesi</dt><dd>Hastane ve yük asansörü tam sistemi; kabin yenileme / modernizasyon</dd><dt>Karar verici</dt><dd>Direktör / genel müdür; tedarik (təchizat) sorumlusu</dd><dt>Kaynak</dt><dd><a href="https://tsservice.az/haqqimizda/">tsservice.az/haqqimizda</a></dd></dl></div><div class="co"><div class="coh"><b>AZPRIDE Group MMC</b><span class="tag fit">Yüksek uyum</span></div>
+<div class="meta">Bakü · Çok markalı satış–montaj–servis · <a href="https://azpride.az/">azpride.az</a></div>
+<p>Yolcu ve yük asansörleri, yürüyen merdiven, inşaat ekipmanı ve otomatik kapılar: projelendirme, satış, montaj, teknik servis. Sitede lisans ve proje sayfaları var.</p>
+<dl><dt>Ersan eşleşmesi</dt><dd>Yolcu, hastane ve yük asansörü tam sistemi</dd><dt>Karar verici</dt><dd>Direktör; satış / proje müdürü</dd><dt>Kaynak</dt><dd><a href="https://azpride.az/">azpride.az</a></dd></dl></div><div class="co"><div class="coh"><b>EVOLIFT MMC</b><span class="tag fit">Yüksek uyum</span></div>
+<div class="meta">Bakü (Yasamal) · Çok markalı satış–montaj–servis · <a href="https://evolift.az/">evolift.az</a></div>
+<p>Lift, yürüyen merdiven, yükleme rampası ve otomatik kapı satışı, montajı ve servisi. Projeler Bakü, Abşeron, Şabran ve Xankəndi&#x27;de; her markaya yedek parça sağladığını belirtiyor.</p>
+<dl><dt>Ersan eşleşmesi</dt><dd>Yük asansörü ve hastane asansörü; Karabağ bölgesindeki projeler için tedarik</dd><dt>Karar verici</dt><dd>Kurucu / direktör; teknik müdür</dd><dt>Kaynak</dt><dd><a href="https://evolift.az/">evolift.az</a></dd></dl></div><div class="co"><div class="coh"><b>KİNDEF MMC</b><span class="tag fit">Yüksek uyum</span></div>
+<div class="meta">Bakü · Çok markalı satış–montaj–servis · <a href="https://kindef.az/">kindef.az</a></div>
+<p>Yolcu, hastane, engelli, yük ve mutfak asansörleri, yürüyen merdiven, otomatik kapılar; montaj, projelendirme, servis ve modernizasyon.</p>
+<dl><dt>Ersan eşleşmesi</dt><dd>Hastane asansörü (ürün listesinde ayrı kategori), yük asansörü</dd><dt>Karar verici</dt><dd>Direktör; projelendirme / satış müdürü</dd><dt>Kaynak</dt><dd><a href="https://kindef.az/haqqimizda/">kindef.az/haqqimizda</a></dd></dl></div><div class="co"><div class="coh"><b>Perlit MMC</b><span class="tag fit">Orta uyum</span></div>
+<div class="meta">Azerbaycan · Genel yüklenici / geliştirici · <a href="https://perlitmmc.com/">perlitmmc.com</a></div>
+<p>Konut ve konut dışı bina tadilat ve inşaatı; Sağlık Bakanlığı projesi kapsamında Şəki Aşağı Göynük köy hastanesi binasını inşa etmiş (2011–2012).</p>
+<dl><dt>Ersan eşleşmesi</dt><dd>Hastane asansörü (sağlık yapıları)</dd><dt>Karar verici</dt><dd>Direktör; teknik müdür</dd><dt>Kaynak</dt><dd><a href="https://perlitmmc.com/az/projects/36">perlitmmc.com/az/projects/36</a></dd></dl></div></div>
+<p class="src">"Uyum" Callypso'nun eşleşme değerlendirmesidir; firmaların satın alma niyeti doğrulanmamıştır, kişi adı ve e-posta derlenmemiştir. Tam liste ve filtreler: <a href="https://ersan-asansor-callypso.vercel.app/#firmalar">ersan-asansor-callypso.vercel.app#firmalar</a></p><div class="foot"><span>Ersan Asansör × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://ersan-asansor-callypso.vercel.app/">ersan-asansor-callypso.vercel.app</a><span>4 / 6</span></div></section><section class="pg "><div class="rail"></div><header><div class="fl">05</div><div><div class="k">Gerçek firma · taslak mesaj · gönderilmedi</div><h2>Örnek müşteri kazanımı: TS GROUP MMC</h2></div></header>
+<div class="g2 m">
+ <div><div class="box"><h3>Eşleşme gerekçesi</h3><ul>
+  <li>Sitesinde <b>Almanya, Kore, Türkiye ve Çin</b> üretimi lift ve yürüyen merdiven sattığını ve kurduğunu yazıyor; tek markaya bağlı görünmüyor.</li>
+  <li>Projelendirme, montaj, yedek parça ve eski asansör yenileme hizmeti var.</li>
+  <li>Referanslar: Dəniz Mall, Grand Hayat, Bakıxanov Mall.</li>
+  <li>Ersan tarafı: Sınıf III hasta asansörü (1600–2500 kg), yük asansörü (630–2000 kg), 14 kabin modeli.</li>
+  <li>Hedef pozisyon: direktör / genel müdür → tedarik sorumlusu.</li>
+ </ul><p class="src">Kaynak: <a href="https://tsservice.az/">tsservice.az</a> · <a href="https://tsservice.az/haqqimizda/">Haqqımızda</a></p></div>
+ <div class="box chkbox"><h3>Taslakta bilinçli olarak yok</h3><ul><li>Sertifika, kapasite, teslim süresi veya fiyat iddiası</li><li>Daha önce görüşülmüş izlenimi</li><li>Satış veya sonuç vaadi</li></ul></div></div>
+ <div class="mail"><div class="mbar">TASLAK · İngilizce ilk temas · gönderilmedi · Ersan onayı gerekir</div>
+ <div class="mh"><b>Subject:</b> Hospital and freight lifts from Ersan Asansör (Istanbul) for your projects</div>
+ <div class="mb">Dear Director,
+
+I came across TS Group&#x27;s website and saw that you sell, install and service lifts, escalators and travelators in Baku, working with equipment from several countries, including Türkiye. Projects such as Dəniz Mall and Bakıxanov Mall are listed among your references.
+
+I am writing on behalf of Ersan Asansör, an Istanbul-based company that designs, manufactures and installs electric and hydraulic lifts. Its published range includes hospital lifts (Class III) in 1,600–2,000–2,500 kg capacities, freight lifts from 630 to 2,000 kg, and 14 cabin designs. According to its company profile, Ersan has already delivered hospital, hotel and business-centre lifts in Azerbaijan.
+
+If you have an upcoming hospital, hotel or commercial project where a hospital or freight lift package is needed, would it be useful to receive Ersan&#x27;s technical sheets for comparison? If someone else at TS Group handles supplier evaluation, I would be grateful if you could point me to them.
+
+Kind regards,
+[Name Surname] — on behalf of Ersan Asansör</div></div>
+</div><div class="foot"><span>Ersan Asansör × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://ersan-asansor-callypso.vercel.app/">ersan-asansor-callypso.vercel.app</a><span>5 / 6</span></div></section><section class="pg "><div class="rail"></div><header><div class="fl">06</div><div><div class="k">Garanti edilmiş sonuç içermez</div><h2>Pilot ve sonraki adım</h2></div></header>
+<div class="g3">
+ <div class="box"><h3>Önerilen pilot · ~6 hafta</h3><ol>
+  <li><b>Hafta 1:</b> Ersan'dan belge ve referans teyidi; kısa İngilizce/Rusça teknik föy.</li>
+  <li><b>Hafta 1–2:</b> Aday listesinin derinleştirilmesi; çok markalı montaj firmaları ve sağlık yapısı yüklenicileri önceliği.</li>
+  <li><b>Hafta 2–6:</b> Ersan onaylı kişiselleştirilmiş ilk mesaj + tek takip.</li>
+  <li><b>Hafta 6 sonu:</b> Sonuç raporu; devam, değiştir veya durdur kararı.</li>
+ </ol></div>
+ <div class="box"><h3>Ölçülebilecek göstergeler</h3><ul>
+  <li>Kaynakla doğrulanan nitelikli firma sayısı</li><li>Ersan'ın onayladığı mesaj sayısı</li><li>Yanıt oranı</li>
+  <li>Nitelikli görüşme sayısı</li><li>Teknik doküman / teklif talebi sayısı</li><li>Belge, fiyat, teslim ve servis kaynaklı itirazlar</li></ul>
+  <p class="src">Hedef sayı verilmemiştir; pilot sonunda gerçekleşen değerler raporlanır.</p></div>
+ <div class="box chkbox"><h3>Ersan'dan teyit edilecekler</h3><ul>
+  <li>Güncel ISO 9001 sertifikası (sitede 9001:2000)</li>
+  <li>2014/33/AB kapsamında geçerli Modül H belgesi (sitede 95/16/EC)</li>
+  <li>Hasta asansörlerinin EN 81-20/50 uygunluğu</li>
+  <li>Güncel TSE Hizmet Yeterlilik Belgesi (sitedeki 12.11.2020'de sona eriyor)</li>
+  <li>Azerbaycan projeleri: ad, yıl, referans izni</li>
+  <li>Montaj modeli: yerel ortak, süpervizyon, garanti, yedek parça</li>
+  <li>İhracat kapasitesi ve teklif koşulları</li></ul></div>
+</div>
+<div class="next"><div><b>Sonraki adım:</b> 20 dakikalık bir değerlendirme görüşmesinde ülke ve ürün seçimini birlikte netleştirmek.</div><a href="https://ersan-asansor-callypso.vercel.app/">ersan-asansor-callypso.vercel.app</a></div><div class="foot"><span>Ersan Asansör × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://ersan-asansor-callypso.vercel.app/">ersan-asansor-callypso.vercel.app</a><span>6 / 6</span></div></section></body></html>
