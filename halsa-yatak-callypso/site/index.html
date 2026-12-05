@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hälsa Yatak × Callypso — İhracat Müşteri Bulma Ön Analizi</title>
+<style>
+:root{--ink:#1d2433;--muted:#5d6678;--line:#e3e6ec;--bg:#fbfaf7;--card:#fff;--navy:#1f3352;--accent:#b3702f;--ok:#2f7a4f;--warn:#a5641c;--bad:#a23b3b;--soft:#f2efe8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--navy)}
+header.hero{background:var(--navy);color:#fff;padding:56px 24px 44px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.hero .wrap{padding:0}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:40px;line-height:1.15;margin:10px 0 14px}
+.hero p{max-width:760px;opacity:.9;margin:0}
+.meta{margin-top:22px;font-size:13px;opacity:.7}
+nav.toc{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav.toc a{white-space:nowrap;text-decoration:none;font-size:13px;color:var(--muted);padding:6px 10px;border-radius:6px}
+nav.toc a:hover{background:var(--soft);color:var(--ink)}
+section{padding:44px 0 8px}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:28px;margin:0 0 6px}
+h2 .n{color:var(--accent);margin-right:8px}
+h3{font-size:17px;margin:26px 0 8px}
+.lead{color:var(--muted);margin:0 0 20px;max-width:820px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card h4{margin:0 0 6px;font-size:16px}
+.card p{margin:6px 0}
+.card ul{margin:6px 0;padding-left:20px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:99px;margin-right:4px;vertical-align:middle}
+.t-ver{background:#e4f1e9;color:var(--ok)}
+.t-rec{background:#e7ecf5;color:var(--navy)}
+.t-asm{background:#f8ecdc;color:var(--warn)}
+.t-gap{background:#f6e3e3;color:var(--bad)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:0 0 18px}
+.callout{border-left:4px solid var(--accent);background:#fff;padding:14px 18px;border-radius:0 8px 8px 0;margin:16px 0}
+.callout.red{border-color:var(--bad)}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;font-size:13px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.leads table{min-width:1500px}.leads td:nth-child(4){min-width:280px}.leads td:nth-child(2){min-width:190px}.leads td:nth-child(7){min-width:210px}.leads td:nth-child(9){min-width:190px}
+.small{font-size:13px;color:var(--muted)}
+.conf{font-weight:600}
+.c-h{color:var(--ok)}.c-m{color:var(--warn)}.c-l{color:var(--bad)}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;margin:10px 0}
+summary{cursor:pointer;padding:14px 18px;font-weight:600}
+details .body{padding:0 18px 16px}
+pre.mail{white-space:pre-wrap;font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soft);padding:14px;border-radius:8px;margin:8px 0}
+.q{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:10px 0}
+.q .qq{font-weight:600}
+.q .why{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.step{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.step b{display:block;color:var(--accent);font-size:13px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kpi div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.kpi strong{display:block;font-size:22px;font-family:Georgia,serif;font-weight:400}
+footer{margin-top:50px;padding:28px 0 50px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media print{nav.toc{display:none}header.hero{padding:24px}section{break-inside:avoid-page}details{break-inside:avoid}details:not([open]) .body{display:block}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Callypso · İhracat Müşteri Bulma Ön Analizi</div>
+    <h1>Hälsa Yatak için yurt dışı alıcı araştırması ve satış süreci önerisi</h1>
+    <p>Bu çalışma ilk görüşme öncesinde hazırlandı. Amacı satış yapmak değil; Hälsa'nın ürünlerini ve mevcut yapısını kamuya açık kaynaklardan anlamak, potansiyel alıcı araştırmasının nasıl yapılacağını somut örneklerle göstermek ve görüşmede netleştirilmesi gereken konuları ortaya koymaktır.</p>
+    <div class="meta">Hazırlanma: 5 Aralık 2026 · Kaynaklar: halsayatak.com.tr, Hälsa kataloğu (W21), firma web siteleri, Google arama sonuçları (Apify ile) · Hedef pazar ve firma listesi müşteri onayı bekleyen öneridir.</div>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#s1">1 Doğrulanmış bilgiler</a><a href="#s2">2 Fırsatlar & riskler</a><a href="#s3">3 Eksik bilgiler</a><a href="#s4">4 Alıcı profilleri</a><a href="#s5">5 Hedef pazarlar</a><a href="#s6">6 Yöntem</a><a href="#s7">7 Firma tablosu</a><a href="#s8">8 İlk temas & takip</a><a href="#s9">9 Öncelikli sorular</a><a href="#s10">10 Ek sorular</a><a href="#s11">11 Çalışma önerisi</a>
+</div></nav>
+
+<main class="wrap">
+
+<div class="legend" style="margin-top:24px">
+  <span><span class="tag t-ver">Doğrulandı</span> kaynağı belirtilmiş bilgi</span>
+  <span><span class="tag t-rec">Öneri</span> Callypso'nun önerisi</span>
+  <span><span class="tag t-asm">Varsayım</span> doğrulanması gereken çıkarım</span>
+  <span><span class="tag t-gap">Bilinmiyor</span> müşteriden öğrenilmeli</span>
+</div>
+
+<div class="callout red">
+  <strong>Görüşmede ilk netleştirilecek konu:</strong> Hälsa'nın kendi sitesindeki SSS'ye göre <em>yataklar İsveç'teki üretim tesisinde</em> üretiliyor; <em>baza, başlık ve ev tekstili ise Türkiye'de</em> üretiliyor. Kataloğun son sayfasında iki ayrı şirket yer alıyor: <strong>HALSA SWEDEN Mobilya San. Tic. A.Ş.</strong> (İstanbul) ve <strong>HÄLSA SÄNGAR AB</strong> (Landskrona, İsveç). Bu nedenle "Türkiye'den hangi ürün, hangi şirket adına, hangi ülkelere ihraç edilebilir?" sorusunun yanıtı, tüm alıcı araştırmasının kapsamını belirler. Bu analiz, aksi öğrenilene kadar <strong>Türkiye'de üretilen baza/başlık/mobilya ve ev tekstilini</strong> ana ihracat ürünü, İsveç yapımı yatakları ise "müşteriden teyit edilecek" seçenek olarak ele alıyor.
+</div>
+
+<!-- 1 -->
+<section id="s1">
+  <h2><span class="n">1</span>Hälsa Yatak hakkında doğrulanmış bilgiler</h2>
+  <p class="lead">Yalnızca kaynakta gördüğümüz bilgiler. Kaynak bağlantıları her kartın altında.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h4><span class="tag t-ver">Doğrulandı</span> Şirket ve marka</h4>
+      <ul>
+        <li>Satıcı unvanı: <strong>Halsa Sweden Mobilya San. Tic. A.Ş.</strong>, Bağdat Cad. No:340 Erenköy/İstanbul.</li>
+        <li>"Hälsa" İsveççe "sağlık" demek; marka İsveç uyku kültürü ve İskandinav tasarım anlayışı üzerine kurulu.</li>
+        <li>Tescilli olduğu belirtilen markalar: Uyku Sanatı®, Sömn Konst®, Art of Sleep®, LagomSäng®.</li>
+        <li>Katalogda iki şirket yer alıyor: Halsa Sweden Mobilya (İstanbul) ve Hälsa Sängar AB (Landskrona, İsveç). Katalogda "Landskrona, İsveç Hälsa Sängar AB Üretim Tesisi" ifadesi var.</li>
+        <li>Tasarım iş birlikleri: Rik Claerhout (Belçika) ve Camilla Zanatta (İtalya).</li>
+      </ul>
+      <p class="small">Kaynak: <a href="https://halsayatak.com.tr/musteri-hizmetleri/mesafeli-satis-sozlesmesi/">Mesafeli satış sözleşmesi</a> · <a href="https://halsayatak.com.tr/musteri-hizmetleri/sikca-sorulan-sorular/">SSS</a> · <a href="https://halsayatak.com.tr/wp-content/uploads/HALSA-KATALOG-W21.pdf">Katalog W21</a> · <a href="https://halsayatak.com.tr/isvec-uyku-uzmanligi/">İsveç Uyku Uzmanlığı</a></p>
+    </div>
+    <div class="card">
+      <h4><span class="tag t-ver">Doğrulandı</span> Üretim yeri (şirketin kendi beyanı)</h4>
+      <ul>
+        <li><strong>Doğal yataklar:</strong> İsveç'teki üretim tesisinde üretiliyor.</li>
+        <li><strong>Baza, başlık ve ev tekstili:</strong> Türkiye'de üretiliyor.</li>
+        <li><strong>Lateks yastıklar:</strong> Malezya'dan temin ediliyor.</li>
+        <li>Bazı yatak modellerinin el işçiliğiyle üretimi 7 iş gününe kadar sürüyor.</li>
+        <li>Ayrı bir kaynak: İsveç-İngiltere Ticaret Odası'nın 2017 tarihli haberi, "Hälsa, Art of Sweden"ın Landskrona'da yıllardır lüks yatak ürettiğini ve Londra'da showroom açtığını yazıyor. Bugün de açık olup olmadığı doğrulanamadı.</li>
+      </ul>
+      <p class="small">Kaynak: <a href="https://halsayatak.com.tr/musteri-hizmetleri/sikca-sorulan-sorular/">SSS</a> · <a href="https://www.scc.org.uk/resources/chamber-news/halsa-member-highlight">SCC haberi (2017)</a></p>
+    </div>
+    <div class="card">
+      <h4><span class="tag t-ver">Doğrulandı</span> Ürün grupları (web mağazası, ~105 ürün)</h4>
+      <ul>
+        <li><strong>Yatak (13 model):</strong> 8 doğal malzemeye dayanıyor: at kuyruğu kılı, doğal lateks, yün, deve tüyü, ipek, doğal pamuk, keten, İsveç çeliği. Modeller: Lappland, Närke, Karlstad, Norrbottens, Skellefte, Stockholm vb.</li>
+        <li><strong>Mobilya:</strong> baza (8), başlık (9), Bäsk baza+başlık setleri (3), Svärm yataklı koltuklar (3). Hepsi kişiye özel üretiliyor: kumaş, renk, ölçü, sandık ve ayak seçilebiliyor.</li>
+        <li><strong>Ev tekstili:</strong> yastık (16), yorgan (10), nevresim (7), alez (5), havlu (5, Ege pamuğu vurgusu), yatak örtüsü, kimono.</li>
+        <li><strong>Alt marka:</strong> SleepLab (yastık ve yorgan, 8 ürün).</li>
+        <li><strong>Bebek:</strong> bebek yatağı, yastık, yorgan, alez (8 ürün).</li>
+      </ul>
+      <p class="small">Kaynak: halsayatak.com.tr ürün kataloğu (WooCommerce mağaza verisi, 5.12.2026)</p>
+    </div>
+    <div class="card">
+      <h4><span class="tag t-ver">Doğrulandı</span> Konumlanma ve satış modeli</h4>
+      <ul>
+        <li><strong>Premium segment.</strong> Web fiyatları (5.12.2026, TRY): yataklar yaklaşık 36.000–455.000; bazalar 17.000–75.000; başlıklar 14.500–60.000; nevresim takımları 7.400–45.500; havlular 815–2.420.</li>
+        <li><strong>Satış kanalları:</strong> marka mağazaları ve web sitesi. "Satış Noktaları" sayfasında 9 ilde 18 mağaza listeleniyor (İstanbul 9, Ankara 2, İzmir 2, Kocaeli, Muğla/Bodrum, Adana, Mersin, Denizli). AVM, cadde ve mobilya sitelerinde (Modoko, Masko) mağazası var.</li>
+        <li><strong>Garanti:</strong> ProFlex® yay sistemli yataklarda 25 yıl, ProPocket®'te 15 yıl.</li>
+        <li><strong>Sürdürülebilirlik söylemi:</strong> doğal ve biyolojik olarak parçalanabilir malzeme, uzun ömürlü ürün. Katalogda "ekolojik sertifikalı keten" deniyor ama sertifikanın adı verilmiyor.</li>
+      </ul>
+      <p class="small">Kaynak: <a href="https://halsayatak.com.tr/satis-noktalari/">Satış noktaları</a> · <a href="https://halsayatak.com.tr/magaza/">Mağaza</a> · <a href="https://halsayatak.com.tr/surdurulebilir-gelecek/">Sürdürülebilir gelecek</a></p>
+    </div>
+  </div>
+  <p class="small" style="margin-top:14px">Not: <em>halsa.com.tr</em> alan adı Hälsa Yatak'a değil, Trodat distribütörü bir kırtasiye firmasına (Halsa Kırtasiye) ait; analizde kullanılmadı.</p>
+</section>
+
+<!-- 2 -->
+<section id="s2">
+  <h2><span class="n">2</span>Analizden çıkan fırsatlar ve dikkat edilmesi gereken noktalar</h2>
+  <div class="grid g2">
+    <div class="card">
+      <h4>Fırsatlar</h4>
+      <ul>
+        <li><span class="tag t-rec">Öneri</span> <strong>Kişiye özel baza ve başlık, proje satışına uygun.</strong> Kumaş, renk, ölçü ve ayak seçeneği, otel ve rezidans projelerinin FF&amp;E (mobilya, sabit donanım ve ekipman) şartnamelerinde aranan esnekliği karşılıyor.</li>
+        <li><span class="tag t-rec">Öneri</span> <strong>Doğal malzeme ve İskandinav hikâyesi</strong> (Ege pamuğu, keten, yün, deve tüyü), lüks konaklama ve villa projelerinde ayırt edici bir anlatı sağlıyor.</li>
+        <li><span class="tag t-rec">Öneri</span> <strong>Tek tedarikçiden "uyku odası paketi":</strong> baza, başlık, yastık, yorgan, nevresim ve havlu. Satın almacının tedarikçi sayısını azaltır.</li>
+        <li><span class="tag t-asm">Varsayım</span> 18 mağazalık perakende deneyimi, yurt dışında mağaza içi mağaza (shop-in-shop) veya bayilik modeline aktarılabilir.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Dikkat edilmesi gerekenler</h4>
+      <ul>
+        <li><span class="tag t-gap">Bilinmiyor</span> <strong>İhracat hakkı ve bölge paylaşımı.</strong> İsveç'teki Hälsa Sängar AB ile Türkiye'deki şirket arasında hangi ülkelerin kime ait olduğu bilinmiyor. Yanlış pazara gidilirse kanal çatışması doğar.</li>
+        <li><span class="tag t-ver">Doğrulandı</span> <strong>İsim çakışması:</strong> IKEA Türkiye'nin "HÄLSA" adlı bir ürün serisi var (<a href="https://www.ikea.com.tr/seriler/halsa-serisi">kaynak</a>). Yurt dışı aramalarda marka görünürlüğü ve marka tescili açısından kontrol edilmeli.</li>
+        <li><span class="tag t-asm">Varsayım</span> <strong>Fiyat seviyesi:</strong> Körfez otel tekstili tedarikçilerinin çoğu Çin, Hindistan veya Pakistan'dan tedarik ediyor. Hälsa ancak premium ve butik segmentte rekabet edebilir; ana akım otel tekstili ihalelerine uygun olmayabilir.</li>
+        <li><span class="tag t-gap">Bilinmiyor</span> <strong>Sertifika ve teknik belge:</strong> otel projelerinde yanmazlık testleri (ör. döşemeli mobilya ve yatak için), OEKO-TEX veya GOTS gibi tekstil belgeleri sık istenir. Hälsa'nın elinde hangilerinin olduğu bilinmiyor.</li>
+        <li><span class="tag t-ver">Doğrulandı</span> <strong>Yabancı dilde materyal yok.</strong> Web sitesi ve katalog (2021) yalnızca Türkçe. İlk temastan önce İngilizce bir B2B ürün dosyası gerekecek.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section id="s3">
+  <h2><span class="n">3</span>Eksik bilgiler (kaynaklardan doğrulanamayan, müşteriden öğrenilmesi gereken)</h2>
+  <div class="tbl"><table>
+    <tr><th>Konu</th><th>Neden önemli</th><th>Kaynak durumu</th></tr>
+    <tr><td>Türkiye'den ihraç edilebilecek ürünler ve ihracatı yapacak şirket</td><td>Araştırmanın kapsamını belirler; yataklar İsveç'te üretiliyor</td><td><span class="tag t-gap">Bilinmiyor</span></td></tr>
+    <tr><td>Hälsa Sängar AB ile bölge ve distribütörlük paylaşımı</td><td>Kanal çatışmasını önler; bazı pazarlar kapalı olabilir</td><td><span class="tag t-gap">Bilinmiyor</span></td></tr>
+    <tr><td>Mevcut ihracat (ülke, ciro payı, referans müşteri)</td><td>Mevcut ilişkiyi tekrar aramamak ve referans göstermek için</td><td><span class="tag t-gap">Bilinmiyor</span> (sitede yurt dışı satış noktası yok)</td></tr>
+    <tr><td>Üretim kapasitesi, minimum sipariş (MOQ), termin</td><td>Otel projesi (100–300 oda) mi, butik proje mi hedeflenecek?</td><td><span class="tag t-gap">Bilinmiyor</span></td></tr>
+    <tr><td>B2B veya proje fiyat listesi, Incoterms, döviz</td><td>Teklif aşamasının hızı ve fiyat konumlanması</td><td><span class="tag t-gap">Bilinmiyor</span> (yalnızca TL perakende fiyatı var)</td></tr>
+    <tr><td>Sertifikalar (OEKO-TEX, GOTS, yanmazlık, ISO)</td><td>Otel projelerinde ön yeterlilik şartı</td><td><span class="tag t-gap">Bilinmiyor</span> ("sertifikalı organik" deniyor, belge adı yok)</td></tr>
+    <tr><td>Otel, proje veya kurumsal referanslar</td><td>FF&amp;E satın almacısı ilk olarak referans sorar</td><td><span class="tag t-gap">Bilinmiyor</span></td></tr>
+    <tr><td>Özel markalı (private label) üretime açıklık</td><td>Alıcı profili listesini genişletir veya daraltır</td><td><span class="tag t-gap">Bilinmiyor</span></td></tr>
+    <tr><td>İhracattan sorumlu ekip ve dil yetkinliği</td><td>Yanıtları kimin, ne hızla karşılayacağı</td><td><span class="tag t-gap">Bilinmiyor</span></td></tr>
+  </table></div>
+</section>
+
+<!-- 4 -->
+<section id="s4">
+  <h2><span class="n">4</span>Önerilen alıcı profilleri</h2>
+  <p class="lead">Türkiye'de üretilen ürünlere göre önceliklendirildi. "Uygunluk" bir öneridir; müşteri yanıtlarıyla güncellenecek.</p>
+  <div class="tbl"><table>
+    <tr><th>Alıcı türü</th><th>Neden uygun olabilir</th><th>İlgili ürün</th><th>Uygunluk</th></tr>
+    <tr><td><strong>FF&amp;E satın alma ve tedarik firmaları</strong> (otel, villa, markalı konut)</td><td>Projeye özel ölçü ve kumaşla mobilya alıyorlar; tedarikçi havuzlarına yeni üretici ekliyorlar (bazılarının tedarikçi kayıt formu var)</td><td>Baza, başlık, Bäsk setleri, yataklı koltuk; ek olarak tekstil</td><td class="conf c-h">Yüksek</td></tr>
+    <tr><td><strong>Otel tekstili ve OS&amp;E tedarikçileri</strong> (OS&amp;E: işletme malzemeleri ve ekipmanı)</td><td>Premium bir "doğal pamuk / Ege pamuğu" seçeneğini portföylerine ekleyebilirler</td><td>Havlu, nevresim, yorgan, yastık, alez</td><td class="conf c-m">Orta</td></tr>
+    <tr><td><strong>Premium çok markalı mobilya showroom'ları</strong></td><td>Avrupa markası satan showroom'lar için İskandinav uyku markası portföyü tamamlar</td><td>Baza ve başlık setleri, tekstil; teyit edilirse yatak</td><td class="conf c-m">Orta</td></tr>
+    <tr><td><strong>Premium ev tekstili perakendecileri</strong></td><td>Doğal malzeme (keten, ipek, pamuk) arayan lüks müşteri kitlesi</td><td>Nevresim, yorgan, yastık, kimono</td><td class="conf c-m">Orta</td></tr>
+    <tr><td><strong>Bayi veya mağaza ortağı</strong> (shop-in-shop, franchise)</td><td>Hälsa'nın Türkiye'deki mağaza modeli tekrarlanabilir</td><td>Tüm ürünler</td><td class="conf c-m">Orta (bölge hakkına bağlı)</td></tr>
+    <tr><td><strong>Online yatak/mobilya satıcıları</strong></td><td>Hacimli, iade riski yüksek ürünler; perakende fiyatı yüksek</td><td>Tekstil daha uygun</td><td class="conf c-l">Düşük</td></tr>
+    <tr><td><strong>Özel markalı (private label) üretim isteyen firmalar</strong></td><td>Premium marka konumunu zayıflatabilir; kapasite ve politika bilinmiyor</td><td>Tekstil, baza</td><td class="conf c-l">Müşteriye sorulmalı</td></tr>
+  </table></div>
+  <h3>Önerilmeyen alıcı türleri</h3>
+  <ul>
+    <li><strong>Yerel yatak ve mobilya üreticileri</strong> (ör. Bakü'de Embawood, Perla, Comfort Plus, Fabbrica; BAE'de Derby Textile/GAGT): rakip konumundalar.</li>
+    <li><strong>Kendi markalı yatak zincirleri</strong> (ör. Heveya, Magniflex BAE mağazaları): kendi ürünlerini satıyorlar.</li>
+    <li><strong>Kitlesel indirim perakendecileri</strong> (JYSK, IKEA vb.): fiyat uyumsuz; IKEA'da ayrıca "HÄLSA" isim çakışması var.</li>
+    <li><strong>Çin ve Hindistan menşeli ihracatçılar</strong>, aramalarda "tedarikçi" olarak çıksalar da alıcı değiller.</li>
+  </ul>
+</section>
+
+<!-- 5 -->
+<section id="s5">
+  <h2><span class="n">5</span>Önerilen hedef pazarlar ve gerekçeleri</h2>
+  <p class="lead"><span class="tag t-rec">Öneri</span> En fazla üç pazar öneriyoruz; kesin seçim, mevcut ihracat bilgisi ve İsveç'teki şirketle bölge paylaşımı öğrenildikten sonra müşteriyle birlikte yapılmalı. Pazar büyüklüğü için rakam vermedik; kaynaklı veriler görüşme sonrası hazırlanacak.</p>
+  <div class="grid g3">
+    <div class="card">
+      <h4>1 · Birleşik Arap Emirlikleri (Dubai) <span class="tag t-rec">Pilot önerisi</span></h4>
+      <ul>
+        <li><strong>Alıcı yoğunluğu:</strong> İlk taramada otel, villa ve markalı konut projelerine çalışan çok sayıda FF&amp;E satın alma firması bulundu (Interni, IHG Brands, Atelier Sabonyte, Royal Infinity). Bazıları açık tedarikçi kaydı alıyor.</li>
+        <li><strong>Ürün uyumu:</strong> Kişiye özel başlık ve baza, premium tekstil, doğal malzeme hikâyesi.</li>
+        <li><strong>Rekabet:</strong> Yüksek. Türk mobilyası zaten pazarda; ayrışmak için İskandinav tasarım ve doğal malzeme anlatısı kullanılmalı.</li>
+        <li><strong>Lojistik:</strong> Deniz yoluyla konteyner; projeye göre konsolidasyon. <span class="tag t-asm">Varsayım</span> süreler forwarder ile teyit edilecek.</li>
+        <li><strong>Mevzuat ve belge:</strong> <span class="tag t-gap">Bilinmiyor</span> Proje şartnamesine göre değişen yanmazlık ve tekstil belgeleri.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>2 · Suudi Arabistan (Riyad, Cidde)</h4>
+      <ul>
+        <li><strong>Alıcı yoğunluğu:</strong> Otel OS&amp;E ve FF&amp;E tedarikçileri yeni projelere (Riyad, Cidde, Kızıldeniz, AlUla) açıkça odaklandıklarını yazıyor (EDGE Hospitality, Mono Supplies, Pearl Coast).</li>
+        <li><strong>Ürün uyumu:</strong> Proje tekstili ve otel odası paketleri; premium ev tekstili perakendesi (Karaz Linen).</li>
+        <li><strong>Rekabet:</strong> Yüksek, fiyat odaklı tedarik yaygın.</li>
+        <li><strong>Mevzuat:</strong> <span class="tag t-gap">Bilinmiyor</span> Ürün uygunluk belgelendirmesi gerekebilir (SASO/SABER). Görüşme sonrası ürün bazında kontrol edilecek.</li>
+        <li>BAE'deki bazı tedarikçiler Suudi Arabistan'da da ofis sahibi, bu yüzden iki pazar birlikte ilerleyebilir.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>3 · Azerbaycan (Bakü)</h4>
+      <ul>
+        <li><strong>Alıcı yoğunluğu:</strong> Orta. Premium çok markalı showroom'lar (Collezione Italia, Haus Luxury Interiors) ve otel ekipmanı tedarikçileri (Azenn) var.</li>
+        <li><strong>Ürün uyumu:</strong> Mağaza içi mağaza / bayilik ve otel tekstili.</li>
+        <li><strong>Rekabet:</strong> Türk markaları biliniyor; yerel üreticiler (Embawood vb.) güçlü.</li>
+        <li><strong>Lojistik:</strong> Karayolu ile ulaşılabilir; dil ve kültür yakınlığı iletişimi kolaylaştırır.</li>
+        <li><span class="tag t-asm">Varsayım</span> Daha düşük hacimli ama daha hızlı karar alınan bir test pazarı olabilir.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="small" style="margin-top:12px">Değerlendirilip ilk aşamada önerilmeyenler: <strong>Almanya ve İskandinavya</strong> (doğal yatak pazarı güçlü ama İsveç'teki Hälsa ile çakışma riski var, sertifika beklentisi yüksek); <strong>Birleşik Krallık</strong> (Hälsa'nın İsveç şirketinin 2017'de Londra'da showroom açtığı biliniyor, kanal çatışması olabilir).</p>
+</section>
+
+<!-- 6 -->
+<section id="s6">
+  <h2><span class="n">6</span>Potansiyel müşteri bulma yöntemi</h2>
+  <div class="flow">
+    <div class="step"><b>1 · Tanımla</b>Pazar × alıcı türü × ürün matrisi. Örnek: "Dubai × FF&amp;E satın alma × kişiye özel başlık".</div>
+    <div class="step"><b>2 · Tara</b>Çok dilli Google aramaları (EN, AR, AZ, RU), sektör rehberleri (Kompass, yello.ae), fuar katılımcı listeleri, LinkedIn şirket sayfaları.</div>
+    <div class="step"><b>3 · Ele</b>Üreticiler (rakip), Çin ve Hindistan menşeli ihracatçılar, bozuk veya spam içerikli siteler ve kendi markasını satan zincirler listeden çıkarılır.</div>
+    <div class="step"><b>4 · Doğrula</b>Firmanın kendi sitesinde faaliyet alanı, proje referansı ve iletişim bilgisi kontrol edilir. Kaynağı olmayan bilgi tabloya girmez.</div>
+    <div class="step"><b>5 · Karar vericiyi bul</b>Satın alma, FF&amp;E veya tedarik müdürü; sitede adı geçen yönetici; tedarikçi kayıt formu.</div>
+    <div class="step"><b>6 · Skorla</b>Ürün uyumu, segment (premium mi), proje hacmi, ulaşılabilirlik ve bilgi güven düzeyi.</div>
+  </div>
+  <p class="small" style="margin-top:12px">Bu ön çalışmada üç pazar için 27 Google sorgusu çalıştırıldı (yaklaşık 270 sonuç). Sonuçlardan 30'dan fazla firma sitesi açılarak incelendi ve 17 firma tabloya alındı. Bot korumalı sitelerin bilgileri doğrulanamadığı için düşük güvenle işaretlendi.</p>
+</section>
+
+<!-- 7 -->
+<section id="s7">
+  <h2><span class="n">7</span>Örnek potansiyel müşteri tablosu</h2>
+  <p class="lead">Bu tablo bir örnek çalışmadır, nihai liste değildir. Tablo yatay kaydırılabilir. İletişim bilgileri yalnızca firmanın kendi web sitesinde yayımlanan genel adreslerdir. Kişi adı yalnızca firma sitesinde açıkça yazıyorsa verildi; diğer alanlar "bulunamadı" olarak bırakıldı.</p>
+  <div class="tbl leads"><table>
+    <tr><th>#</th><th>Firma / Ülke, şehir</th><th>Tür</th><th>Uygunluk gerekçesi</th><th>İlgili ürün</th><th>Yetkili</th><th>İletişim (kaynak: firma sitesi)</th><th>Güven</th><th>İlk temas yaklaşımı</th></tr>
+
+    <tr><td>1</td><td><strong>Interni Turnkey Projects Contracting</strong><br>BAE, Dubai (Business Bay); Abu Dabi, Kuveyt, Roma<br><a href="https://www.interni.ae/ffe-and-procurement">interni.ae</a></td><td>FF&amp;E satın alma, anahtar teslim iç mekân</td><td>Otel, villa ve markalı konutlar için FF&amp;E tedarik ediyor; sitede 400+ proje beyanı ve açık tedarikçi kayıt süreci var</td><td>Başlık, baza, Bäsk setleri, tekstil</td><td>Bulunamadı (satın alma ekibi)</td><td>info@interni.ae · +971 4 564 1401 · <a href="https://www.interni.ae/vendor-registration">tedarikçi kaydı</a></td><td class="conf c-h">Yüksek</td><td>Tedarikçi kaydı + kısa e-posta ile ürün dosyası</td></tr>
+
+    <tr><td>2</td><td><strong>IHG Brands (IHG Brands Lighting LLC)</strong><br>BAE, Dubai<br><a href="https://ihgbrands.com/about">ihgbrands.com</a></td><td>FF&amp;E satın alma</td><td>Lüks konaklama ve konut projeleri; Asya, Hindistan, Avrupa ve BAE'den tedarik ediyor; 150+ proje beyanı. IHG Hotels &amp; Resorts ile bağlantısı yok.</td><td>Başlık, baza, yataklı koltuk</td><td>Bulunamadı</td><td>sales@ihgbrands.com · +971 4 338 3448</td><td class="conf c-h">Yüksek</td><td>Değer mühendisliği açısı: Avrupa tasarımına Türkiye üretimi alternatifi</td></tr>
+
+    <tr><td>3</td><td><strong>Atelier Sabonyte</strong><br>BAE, Dubai<br><a href="https://www.ateliersabonyte.com/">ateliersabonyte.com</a></td><td>Butik FF&amp;E satın alma danışmanlığı</td><td>Kendini "doğrudan üreticiye erişim sağlayan satın alma ortağı" olarak tanımlıyor; özel üretim mobilya, otel ve konut projeleri</td><td>Kişiye özel başlık ve baza</td><td>Sitedeki e-postada "Jolita" adı geçiyor (unvanı doğrulanmadı)</td><td>jolita@ateliersabonyte.com · +971 50 469 7612</td><td class="conf c-h">Yüksek</td><td>Üretici olarak tanışma, BOQ'ya fiyat verme teklifi</td></tr>
+
+    <tr><td>4</td><td><strong>Royal Infinity Hospitality Management</strong><br>BAE, Dubai<br><a href="https://royalinfinityhospitality.com/about-us/">royalinfinityhospitality.com</a></td><td>Otel danışmanlığı, FF&amp;E/OS&amp;E satın alma</td><td>Körfez, Orta Doğu ve Afrika'da otel, resort ve villa projeleri; "butik otel çözümleri" hizmeti var</td><td>Oda paketi: baza, başlık, tekstil</td><td>Anish Kumar, CEO (sitede); Praneesh Prabhakaran, Direktör</td><td>sales@royalihm.com · +971 4 228 5551</td><td class="conf c-h">Yüksek</td><td>Butik otel oda paketi önerisi</td></tr>
+
+    <tr><td>5</td><td><strong>Pearl Coast International</strong><br>BAE, Dubai (merkez); Suudi Arabistan, Riyad ve Cidde<br><a href="https://pearlcoastint.com/">pearlcoastint.com</a></td><td>Otel tekstili ve OS&amp;E tedarikçisi</td><td>Otel, resort ve rezidans için çarşaf, havlu ve yatak ürünleri; açılış öncesi proje tedariki. Çin'de tedarik ofisleri var, bu yüzden premium bir seçenek arıyor olabilirler <span class="tag t-asm">Varsayım</span></td><td>Havlu, nevresim, yorgan, yastık</td><td>Bulunamadı</td><td>trading@pearlcoast.com · +971 4 347 5721 · +966 12 614 0018</td><td class="conf c-m">Orta</td><td>Premium "doğal pamuk" seri önerisi, numune seti</td></tr>
+
+    <tr><td>6</td><td><strong>PureTex UAE</strong><br>BAE<br><a href="https://puretexuae.com/">puretexuae.com</a></td><td>Otel tekstili tedarikçisi</td><td>Otel, spa, serviced apartman ve kliniklere havlu ve yatak tekstili; markaya özel ürün sunuyor</td><td>Havlu, nevresim, alez</td><td>Bulunamadı</td><td>info@puretexuae.com · +971 56 505 3611</td><td class="conf c-m">Orta</td><td>Spa ve butik otel için premium havlu serisi</td></tr>
+
+    <tr><td>7</td><td><strong>Bed and Bath</strong><br>BAE, Dubai<br><a href="https://bedandbath.ae/">bedandbath.ae</a></td><td>Otel tekstili ve misafir ürünleri</td><td>Otel ve restoran tekstili, oda aksesuarları. Segmenti büyük olasılıkla orta seviye <span class="tag t-asm">Varsayım</span></td><td>Havlu, nevresim</td><td>Bulunamadı</td><td>sales@bedandbath.ae · +971 4 335 2328</td><td class="conf c-m">Orta</td><td>Kısa tanışma; premium seri için ilgi yoklaması</td></tr>
+
+    <tr><td>8</td><td><strong>Huxberry</strong><br>BAE, Dubai<br><a href="https://huxberry.com/">huxberry.com</a></td><td>Doğal ve organik yatak perakendecisi</td><td>Arama sonucunda "Natural &amp; Organic Mattresses" olarak görünüyor; doğal malzeme konumlanması Hälsa ile örtüşüyor. Kendi markası mı, çok markalı mı bilinmiyor.</td><td>Tekstil; teyit edilirse yatak</td><td>Bulunamadı</td><td>Bulunamadı (site bot korumalı, doğrulanamadı)</td><td class="conf c-l">Düşük</td><td>Önce firma modelinin doğrulanması</td></tr>
+
+    <tr><td>9</td><td><strong>EDGE Hospitality</strong><br>Suudi Arabistan, Riyad<br><a href="https://edgehospitality.co/">edgehospitality.co</a></td><td>Otel OS&amp;E ve FF&amp;E tedarikçisi</td><td>Suudi otel projelerine çalışıyor; tekstilde Avrupalı bir üreticiyle (Resuinsa) çalıştığını yazıyor, yani Avrupa kalitesinde tedarikçi kullanıyor</td><td>Tekstil, oda mobilyası</td><td>Bulunamadı</td><td>info@edgehospitality.co · +966 53 934 4406</td><td class="conf c-h">Yüksek</td><td>Tamamlayıcı ürün: doğal dolgulu yorgan, yastık ve başlık</td></tr>
+
+    <tr><td>10</td><td><strong>Mono Supplies</strong><br>Kıbrıs merkezli; Suudi Arabistan pazarı<br><a href="https://monosupplies.com/markets/saudi-arabia">monosupplies.com</a></td><td>Otel FF&amp;E ve OS&amp;E tedarikçisi</td><td>Riyad, Cidde, Mekke, Medine, Kızıldeniz ve AlUla projelerine genişlediğini yazıyor; yatak odası mobilyası tedarik ediyor</td><td>Baza, başlık, tekstil</td><td>E-posta adresinde "Anastasios" adı geçiyor (unvanı doğrulanmadı)</td><td>anastasios@monosupplies.com · +357 97 588 508</td><td class="conf c-m">Orta</td><td>Suudi projeleri için Türkiye'den üretici ortak</td></tr>
+
+    <tr><td>11</td><td><strong>Karaz Linen</strong><br>Suudi Arabistan<br><a href="https://karazlinen.com/en/">karazlinen.com</a></td><td>Premium ev tekstili perakendecisi (showroom ve online)</td><td>Pamuk, doğal ipek nevresim, havlu ve otel tipi yorgan kılıfları satıyor; doğal malzeme ve lüks konumlanma örtüşüyor</td><td>Nevresim, yorgan, yastık, kimono</td><td>Bulunamadı</td><td>+966 55 566 7342 (sitede e-posta bulunamadı)</td><td class="conf c-m">Orta</td><td>Kategori satın alma için kapsül koleksiyon önerisi</td></tr>
+
+    <tr><td>12</td><td><strong>Dar Al-Andalus</strong><br>Suudi Arabistan<br><a href="https://al-andalous.com/">al-andalous.com</a></td><td>Otel tedariki ve döşeme</td><td>Otel tekstili ve kapsamlı otel döşemesi sunuyor</td><td>Tekstil, oda mobilyası</td><td>Bulunamadı</td><td>Bulunamadı (sitede açık iletişim bilgisi görülmedi)</td><td class="conf c-l">Düşük</td><td>İletişim kanalı bulunduktan sonra</td></tr>
+
+    <tr><td>13</td><td><strong>Azenn</strong><br>Azerbaycan, Bakü<br><a href="https://azenn.az/">azenn.az</a></td><td>Otel ekipmanı tedarikçisi (tekstil, otel mobilyası)</td><td>2019'dan beri otel sektörüne tekstil, otel mobilyası ve oda içi ürün tedarik ediyor</td><td>Tekstil, baza, başlık</td><td>Bulunamadı</td><td>info@azenn.az · +994 50 646 14 14</td><td class="conf c-h">Yüksek</td><td>Türkçe/Azerbaycanca kısa tanışma; otel tekstili kataloğu</td></tr>
+
+    <tr><td>14</td><td><strong>Collezione Italia</strong><br>Azerbaycan, Bakü<br><a href="https://collezioneitalia.az/">collezioneitalia.az</a></td><td>Premium çok markalı showroom</td><td>Avrupa'nın premium iç mekân markalarının resmî çok markalı temsilcisi olduğunu yazıyor; mobilya ve proje satışı yapıyor</td><td>Bäsk setleri, başlık; teyit edilirse yatak</td><td>Bulunamadı</td><td>customercare@collezioneitalia.az · +994 50 228 11 00</td><td class="conf c-m">Orta</td><td>İskandinav uyku kategorisi için mağaza içi köşe önerisi</td></tr>
+
+    <tr><td>15</td><td><strong>Haus Luxury Interiors</strong><br>Azerbaycan, Bakü (Port Baku Mall)<br><a href="https://hausluxuryinteriors.az/en">hausluxuryinteriors.az</a></td><td>Premium çok markalı mobilya showroom'u</td><td>İtalyan ve Amerikan markaları satıyor; projeler ve iç mimari hizmeti var</td><td>Başlık, baza, tekstil</td><td>Bulunamadı</td><td>marketing@hausluxury.az · +994 51 215 66 00</td><td class="conf c-m">Orta</td><td>Proje müşterileri için yatak odası tamamlayıcı ürünleri</td></tr>
+
+    <tr><td>16</td><td><strong>Luxury Life Interiors</strong><br>Azerbaycan, Bakü</td><td>Mobilya mağazası</td><td>Yalnızca harita kaydında görüldü; ürün gamı doğrulanamadı</td><td>Bilinmiyor</td><td>Bulunamadı</td><td>+994 50 988 00 80 (<a href="https://yandex.com/maps/org/luxury_life_interiors/233886667357/">Yandex Haritalar</a>)</td><td class="conf c-l">Düşük</td><td>Önce doğrulama</td></tr>
+
+    <tr><td>17</td><td><strong>Cosmocare International</strong><br>BAE, Dubai<br><a href="https://www.cosmoqintl.com/">cosmoqintl.com</a></td><td>Üniforma ve otel tekstili</td><td>Otel ve hastane tekstili. Kendini aynı zamanda üretici olarak tanımlıyor; olası rakip <span class="tag t-asm">Varsayım</span></td><td>Havlu</td><td>Bulunamadı</td><td>info@cosmoqintl.com · +971 4 295 4003</td><td class="conf c-l">Düşük</td><td>Düşük öncelik</td></tr>
+  </table></div>
+  <p class="small">Güven düzeyi: <span class="conf c-h">Yüksek</span> = firmanın sitesinde faaliyet ve iletişim bilgisi doğrulandı, ürün uyumu net · <span class="conf c-m">Orta</span> = site doğrulandı, segment veya ürün uyumu belirsiz · <span class="conf c-l">Düşük</span> = site açılamadı, iletişim bilgisi bulunamadı veya model belirsiz.</p>
+</section>
+
+<!-- 8 -->
+<section id="s8">
+  <h2><span class="n">8</span>İlk temas ve takip süreci</h2>
+  <p class="lead">Taslaklar İngilizce (alıcıların iş dili). Kanıtlanmamış kapasite, referans veya ödül iddiası içermiyor; yalnızca Hälsa'nın kendi sitesinde yazan bilgileri kullanıyor. Köşeli parantezli alanlar müşteri onayıyla doldurulacak.</p>
+
+  <details open><summary>Taslak 1 · Interni (FF&amp;E satın alma, Dubai)</summary><div class="body">
+<pre class="mail">Subject: Custom headboards &amp; bed bases for your FF&amp;E projects – Hälsa (Istanbul)
+
+Hello Interni procurement team,
+
+I saw on your site that you handle FF&amp;E for hotels, villas and branded residences, and that you accept new supplier profiles.
+
+Hälsa is a Swedish-inspired sleep brand. In Turkey we manufacture upholstered headboards, bed bases and coordinated bedding, made to order in fabric, colour, size and leg finish. Our bedding uses natural materials such as cotton, linen and wool.
+
+I have also submitted our profile through your vendor registration form. If it is useful, I can send a short product sheet for bespoke headboards and bed bases, with the options we can customise.
+
+Would that be relevant for any of your current residential or hospitality schedules?
+
+Best regards,
+[Name], [Title]
+Hälsa – Halsa Sweden Mobilya San. Tic. A.Ş., Istanbul
+[email] · [phone] · halsayatak.com.tr</pre>
+  </div></details>
+
+  <details><summary>Taslak 2 · Atelier Sabonyte (butik FF&amp;E danışmanlığı, Dubai)</summary><div class="body">
+<pre class="mail">Subject: Made-to-order headboards &amp; bed bases – manufacturer in Istanbul
+
+Hi Jolita,
+
+Your site describes Atelier Sabonyte as a procurement partner that gives clients direct access to manufacturing for bespoke furniture. That is why I am writing.
+
+Hälsa produces upholstered headboards and bed bases in Turkey, with fabric, colour, size, storage and leg options. We can also supply matching bedding made from natural fibres.
+
+If you have a BOQ with bedroom items coming up, I would be glad to price a few lines as a test. Alternatively, I can simply send our product sheet for your supplier file.
+
+Kind regards,
+[Name], [Title] – Hälsa, Istanbul</pre>
+  </div></details>
+
+  <details><summary>Taslak 3 · Azenn (otel ekipmanı, Bakü), Türkçe</summary><div class="body">
+<pre class="mail">Konu: Otel odaları için doğal pamuk tekstil ve kişiye özel başlık – Hälsa
+
+Merhaba Azenn ekibi,
+
+Otellere tekstil ve otel mobilyası tedarik ettiğinizi sitenizde gördük.
+
+Hälsa olarak Türkiye'de nevresim, yorgan, yastık ve havlu gibi doğal elyaflı ev tekstilleri ile ölçü, kumaş ve renge göre üretilen baza ve başlıklar üretiyoruz.
+
+Uygun görürseniz otel projelerine uygun ürünlerimizi içeren kısa bir katalog paylaşabiliriz. Şu an üzerinde çalıştığınız bir proje varsa ihtiyaç listesine göre örnek bir teklif de hazırlayabiliriz.
+
+Saygılarımızla,
+[Ad Soyad], [Unvan] – Hälsa, İstanbul</pre>
+  </div></details>
+
+  <h3>Olumlu yanıt sonrası adımlar</h3>
+  <div class="flow">
+    <div class="step"><b>24 saat içinde</b>İngilizce ürün dosyası, ölçü/kumaş seçenekleri, (varsa) sertifikalar</div>
+    <div class="step"><b>İhtiyaç netleştirme</b>Proje türü, adet, termin, şartname, teslim şekli (Incoterms)</div>
+    <div class="step"><b>Numune</b>Kumaş kartelası + 1 başlık/baza modülü veya tekstil numune seti; numune bedeli ve kargo kuralı önceden belirlenir</div>
+    <div class="step"><b>Fiyat teklifi</b>BOQ satırı bazında, geçerlilik süresi, termin ve ödeme koşuluyla</div>
+    <div class="step"><b>Toplantı</b>Online veya fuar/showroom; numune geri bildirimiyle birlikte</div>
+  </div>
+
+  <h3>Takip akışı <span class="tag t-asm">Varsayım</span></h3>
+  <p class="small">FF&amp;E satın alma döngüsü genellikle proje takvimine bağlıdır ve haftalar ile aylar arasında sürer. Aşağıdaki zamanlama, ilk yanıtlara göre güncellenecek bir başlangıç önerisidir.</p>
+  <div class="tbl"><table>
+    <tr><th>Gün</th><th>Adım</th><th>İçerik</th></tr>
+    <tr><td>0</td><td>İlk e-posta (+ varsa tedarikçi kayıt formu)</td><td>Firmaya özel uyum ve tek küçük sonraki adım</td></tr>
+    <tr><td>3–4</td><td>LinkedIn bağlantısı (karar verici bulunduysa)</td><td>Not içermeyen veya tek cümlelik bağlantı isteği</td></tr>
+    <tr><td>7</td><td>Takip 1</td><td>Değer ekleyen içerik: başlık ve baza seçenekleri tek sayfa</td></tr>
+    <tr><td>14</td><td>Takip 2</td><td>Kısa soru: "Satın alma ekibinizde bu kategoriye kim bakıyor?"</td></tr>
+    <tr><td>21–30</td><td>Kapanış mesajı</td><td>Kapıyı açık bırakır; 3 ay sonra yeniden temas listesine alınır</td></tr>
+  </table></div>
+
+  <h3>Ölçülecek göstergeler</h3>
+  <div class="kpi">
+    <div><span class="small">Araştırılan uygun firma</span><strong>17 → 60</strong><span class="small">ilk ay hedefi <span class="tag t-asm">Varsayım</span></span></div>
+    <div><span class="small">Bulunan doğru karar verici</span><strong>1 / 17</strong><span class="small">bugün (sitede adı geçen)</span></div>
+    <div><span class="small">Yanıt oranı</span><strong>—</strong><span class="small">gönderim sonrası ölçülecek</span></div>
+    <div><span class="small">Olumlu yanıt</span><strong>—</strong><span class="small">katalog veya bilgi talebi</span></div>
+    <div><span class="small">Numune / fiyat talebi</span><strong>—</strong><span class="small">BOQ veya numune isteği</span></div>
+    <div><span class="small">Toplantıya dönüşüm</span><strong>—</strong><span class="small">olumlu yanıtlar içinde</span></div>
+  </div>
+  <p class="small">Hedef oranlar bilerek verilmedi: ilk 30–40 gönderimden sonra gerçek veriye göre belirlenmesini öneriyoruz.</p>
+</section>
+
+<!-- 9 -->
+<section id="s9">
+  <h2><span class="n">9</span>İlk görüşmede sorulacak öncelikli sorular</h2>
+  <p class="lead">Sitede yanıtı olan konular (ürün grupları, mağazalar, özelleştirme, garanti, üretim yeri beyanı) sorulmuyor. Sorular, araştırmayı doğrudan değiştirecek bilgi boşluklarından seçildi.</p>
+
+  <div class="q"><div class="qq">1. Sitenizde yatakların İsveç'te, baza, başlık ve tekstilin Türkiye'de üretildiğini gördük. Türkiye'den ihracatta hangi ürünleri öne çıkarmak istersiniz? Yataklar da bu kapsama giriyor mu?</div>
+  <p class="why"><b>Neden:</b> Ürün kapsamı alıcı türünü belirler. <b>Etkisi:</b> Yalnızca baza, başlık ve tekstilse FF&amp;E ile otel tekstili öne çıkar; yatak da dahilse premium yatak perakendecileri listeye eklenir.</p></div>
+
+  <div class="q"><div class="qq">2. İsveç'teki Hälsa Sängar AB ile ülke ya da bölge paylaşımınız var mı? Sizin açabileceğiniz ve kapalı olan pazarlar hangileri?</div>
+  <p class="why"><b>Neden:</b> Kanal çatışmasını önlemek. <b>Etkisi:</b> Önerilen üç pazar listesi bu yanıta göre daraltılır veya değiştirilir.</p></div>
+
+  <div class="q"><div class="qq">3. Şu an yurt dışına satış yapıyor musunuz? Yapıyorsanız hangi ülkelere, hangi müşteri tipine ve yaklaşık ne hacimde?</div>
+  <p class="why"><b>Neden:</b> Sitede yurt dışı satış noktası görünmüyor. <b>Etkisi:</b> Mevcut müşteriler listeden çıkarılır; işe yarayan model tekrarlanabilir.</p></div>
+
+  <div class="q"><div class="qq">4. İlk yıl için ihracattan beklentiniz ne? Birkaç büyük proje mi, yoksa düzenli sipariş veren birkaç bayi mi?</div>
+  <p class="why"><b>Neden:</b> Başarı ölçütünü ve alıcı profilini belirler. <b>Etkisi:</b> FF&amp;E (proje) veya bayi/showroom (tekrarlayan) ağırlığı seçilir.</p></div>
+
+  <div class="q"><div class="qq">5. Bir otel projesi için aylık kaç baza ve başlık üretebilirsiniz? Standart termin ve minimum sipariş adedi nedir?</div>
+  <p class="why"><b>Neden:</b> FF&amp;E alıcıları ilk olarak kapasite ve termin sorar. <b>Etkisi:</b> 300 odalık otel mi, 20 odalık butik otel ve villa mı hedefleneceği belirlenir.</p></div>
+
+  <div class="q"><div class="qq">6. Proje veya bayi satışları için ayrı bir fiyat yapınız var mı? Döviz ve teslim şekli (EXW, FOB vb.) tercihiniz nedir?</div>
+  <p class="why"><b>Neden:</b> Sitede yalnızca TL perakende fiyatı var. <b>Etkisi:</b> Fiyat seviyesine göre premium butik veya ana akım otel segmenti seçilir; teklif aşaması hızlanır.</p></div>
+
+  <div class="q"><div class="qq">7. Ürünleriniz için hangi belgeler hazır? Örneğin tekstil sertifikaları (OEKO-TEX, GOTS), yanmazlık test raporları, ISO.</div>
+  <p class="why"><b>Neden:</b> Katalogda "sertifikalı" deniyor ama belge adı yok. Otel projelerinde ön yeterlilik bu belgelere bağlı. <b>Etkisi:</b> Belge yoksa önce belge gerektirmeyen kanallar (showroom, perakende) hedeflenir.</p></div>
+
+  <div class="q"><div class="qq">8. Daha önce otel, rezidans veya kurumsal bir projeye ürün verdiniz mi? Referans olarak paylaşabilir misiniz?</div>
+  <p class="why"><b>Neden:</b> FF&amp;E satın almacısı referans ister. <b>Etkisi:</b> İlk e-postalarda kullanılabilecek kanıt; yoksa daha küçük test siparişiyle başlanır.</p></div>
+
+  <div class="q"><div class="qq">9. Bugün müşteri bulma ve teklif sürecini kim yönetiyor? Yabancı dilde gelen talepleri kim yanıtlayacak?</div>
+  <p class="why"><b>Neden:</b> Olumlu yanıtların hızla karşılanması gerekir. <b>Etkisi:</b> Takip akışı ve Callypso ile Hälsa arasındaki görev dağılımı netleşir.</p></div>
+
+  <div class="q"><div class="qq">10. İngilizce katalog, ürün fotoğrafı ve teknik bilgi formu var mı? Sitedeki katalog Türkçe ve 2021 tarihli.</div>
+  <p class="why"><b>Neden:</b> İlk temastan sonraki "küçük adım" bu dosya. <b>Etkisi:</b> Yoksa ilk iş B2B ürün dosyasının hazırlanması olur.</p></div>
+</section>
+
+<!-- 10 -->
+<section id="s10">
+  <h2><span class="n">10</span>Zaman kalırsa sorulabilecek ek sorular</h2>
+  <div class="grid g2">
+    <div class="q"><div class="qq">Özel markalı (private label) veya alıcının markasıyla üretime açık mısınız?</div><p class="why">Açıksa otel zinciri ve tekstil tedarikçisi listesi genişler.</p></div>
+    <div class="q"><div class="qq">Numune politikanız nedir: ücretli mi, ücretsiz mi, sipariş halinde mahsup mu?</div><p class="why">Olumlu yanıttan sonra beklemeden numune gönderebilmek için.</p></div>
+    <div class="q"><div class="qq">Yurt dışında mağaza içi mağaza veya bayilik modeline sıcak bakar mısınız? Mağaza kurulum desteği verebilir misiniz?</div><p class="why">Bakü ve Körfez showroom'larına önerilecek modeli belirler.</p></div>
+    <div class="q"><div class="qq">İhracat için çalıştığınız bir lojistik veya gümrük firması var mı? Ürünler demonte ve paketli gönderilebiliyor mu?</div><p class="why">Teklifteki teslim maliyeti ve süresi buna bağlı.</p></div>
+    <div class="q"><div class="qq">Yurt dışı fuarlara katılıyor musunuz ya da katılmayı düşünüyor musunuz?</div><p class="why">Takip akışına fuar öncesi randevu kampanyası eklenebilir.</p></div>
+    <div class="q"><div class="qq">"Hälsa" markası hedef ülkelerde tescilli mi? IKEA'nın "HÄLSA" serisi aramalarda karışıklık yaratıyor mu?</div><p class="why">Marka görünürlüğü ve hukuki risk açısından.</p></div>
+    <div class="q"><div class="qq">Kumaşı alıcının sağladığı (COM) siparişleri kabul ediyor musunuz? Türkiye'de müşteri kendi kumaşını getirebiliyor.</div><p class="why">FF&amp;E şartnamelerinde tasarımcının seçtiği kumaş sık kullanılır; uyumu güçlü bir argümandır.</p></div>
+    <div class="q"><div class="qq">Bu çalışmadan 90 gün sonra neyi görürseniz başarılı sayarsınız?</div><p class="why">Ölçüm planındaki hedefleri müşteriyle birlikte belirlemek için.</p></div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section id="s11">
+  <h2><span class="n">11</span>İlk görüşmede sunulabilecek kısa çalışma önerisi</h2>
+  <div class="card">
+    <p><span class="tag t-rec">Öneri</span> <strong>30 günlük pilot: "Dubai × FF&amp;E satın alma × kişiye özel başlık ve baza"</strong>. Görüşmede ürün kapsamı ve bölge hakkı teyit edilirse başlatılabilir.</p>
+    <div class="flow" style="margin-top:12px">
+      <div class="step"><b>1. hafta</b>Ürün kapsamı, fiyat yapısı ve belgelerin netleşmesi; İngilizce tek sayfalık B2B ürün dosyası</div>
+      <div class="step"><b>2. hafta</b>Dubai'de 40–60 FF&amp;E ve otel tekstili firmasının doğrulanması; karar verici araştırması</div>
+      <div class="step"><b>3. hafta</b>Firmaya özel ilk e-postalar ve tedarikçi kayıt formları; Hälsa'nın onayıyla gönderim</div>
+      <div class="step"><b>4. hafta</b>Takip mesajları, yanıtların sınıflanması, numune ve teklif talebi yönetimi; ilk sonuç raporu</div>
+    </div>
+    <p style="margin-top:14px"><strong>Hälsa'dan beklenen:</strong> ürün kapsamı ve bölge teyidi, B2B fiyat aralığı, mevcut belgeler, teklif ve numune için bir sorumlu kişi.</p>
+    <p><strong>Teslim edilecekler:</strong> doğrulanmış firma listesi (kaynaklarıyla), gönderilen e-postalar, haftalık gösterge tablosu ve yanıt özetleri. İkinci ayda Suudi Arabistan ve Azerbaycan'a genişleme kararı bu verilerle alınır.</p>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Yöntem ve sınırlar.</strong> Şirket bilgileri yalnızca halsayatak.com.tr, Hälsa'nın 2021 kataloğu ve İsveç-İngiltere Ticaret Odası'nın 2017 haberinden alındı. Firma bilgileri ilgili firmaların kendi web sitelerinden 5 Aralık 2026'da kontrol edildi. Bot korumalı sitelerin bilgileri doğrulanamadı ve "Düşük" güvenle işaretlendi. İletişim bilgileri yalnızca firmaların herkese açık genel adresleridir; kişisel iletişim bilgisi tahmin edilmedi veya üretilmedi. Hedef pazar ve firma seçimleri müşteri onayı bekleyen önerilerdir.</p>
+  <p>Hazırlayan: Callypso · Bu sayfa arama motorlarına kapalıdır (noindex).</p>
+</footer>
+</main>
+</body>
+</html>
