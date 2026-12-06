@@ -1,0 +1,2183 @@
+{
+ "King Slide": {
+  "total": 3154,
+  "by_country": {
+   "US": 294,
+   "CN": 326,
+   "TW": 330,
+   "EP": 267,
+   "JP": 291,
+   "DE": 35,
+   "WO": 0
+  },
+  "granted": 1403
+ },
+ "Nan Juen": {
+  "total": 117,
+  "by_country": {
+   "US": 29,
+   "CN": 40,
+   "TW": 58,
+   "EP": 0,
+   "JP": 0,
+   "DE": 6,
+   "WO": 0
+  },
+  "granted": 77
+ },
+ "Accuride International": {
+  "total": 193,
+  "by_country": {
+   "US": 29,
+   "CN": 137,
+   "TW": 10,
+   "EP": 44,
+   "JP": 5,
+   "DE": 38,
+   "WO": 24
+  },
+  "granted": 151
+ },
+ "Jonathan": {
+  "total": 0,
+  "by_country": {
+   "US": 0,
+   "CN": 0,
+   "TW": 0,
+   "EP": 0,
+   "JP": 0,
+   "DE": 0,
+   "WO": 0
+  },
+  "granted": 0
+ },
+ "Martas": {
+  "total": 73,
+  "by_country": {
+   "US": 23,
+   "CN": 0,
+   "TW": 50,
+   "EP": 0,
+   "JP": 0,
+   "DE": 2,
+   "WO": 0
+  },
+  "granted": 28
+ },
+ "Gslide/General Devices": {
+  "total": 4,
+  "by_country": {
+   "US": 3,
+   "CN": 1,
+   "TW": 0,
+   "EP": 0,
+   "JP": 0,
+   "DE": 0,
+   "WO": 2
+  },
+  "granted": 4
+ },
+ "king_slide_recent": [
+  {
+   "id": "US20260266097A1",
+   "title": "<b>Slide rail</b> kit",
+   "priority": "2023-10-24",
+   "filing": "2026-05-26",
+   "pub": "2026-09-10",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "US20260272164A1",
+   "title": "<b>Slide Rail</b> Assembly",
+   "priority": "2023-01-13",
+   "filing": "2026-05-13",
+   "pub": "2026-09-17",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "US20260215585A1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-11-09",
+   "filing": "2026-03-24",
+   "pub": "2026-07-30",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP2026086932A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-04-17",
+   "filing": "2026-03-06",
+   "pub": "2026-05-26",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2026148474A",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2025-03-05",
+   "filing": "2026-02-13",
+   "pub": "2026-09-17",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "EP4815650A1",
+   "title": "Supporting device",
+   "priority": "2025-03-25",
+   "filing": "2026-02-12",
+   "pub": "2026-09-30",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "US20260240325A1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2025-02-18",
+   "filing": "2025-12-15",
+   "pub": "2026-08-20",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP2026064987A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-06-08",
+   "filing": "2025-11-27",
+   "pub": "2026-04-14",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "TWI928933B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2025-10-27",
+   "filing": "2025-10-27",
+   "pub": "2026-06-11",
+   "grant": "2026-06-11",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7915866B1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2025-06-26",
+   "filing": "2025-10-16",
+   "pub": "2026-09-04",
+   "grant": "2026-09-04",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "US20260304675A1",
+   "title": "Supporting device",
+   "priority": "2025-03-25",
+   "filing": "2025-09-17",
+   "pub": "2026-10-01",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "TWI929989B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2025-09-01",
+   "filing": "2025-09-01",
+   "pub": "2026-06-21",
+   "grant": "2026-06-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TWI913205B",
+   "title": "<b>Slide rail</b> mechanism and <b>slide rail</b> assembly thereof",
+   "priority": "2025-08-19",
+   "filing": "2025-08-19",
+   "pub": "2026-01-21",
+   "grant": "2026-01-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TWI926844B",
+   "title": "<b>Slide rail</b> assembly and rail kit thereof",
+   "priority": "2025-08-14",
+   "filing": "2025-08-14",
+   "pub": "2026-05-21",
+   "grant": "2026-05-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2026119731A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2025-01-07",
+   "filing": "2025-07-28",
+   "pub": "2026-07-17",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "TWI908693B",
+   "title": "<b>Rack</b> system and bracket assembly thereof",
+   "priority": "2025-07-17",
+   "filing": "2025-07-17",
+   "pub": "2025-12-11",
+   "grant": "2025-12-11",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TWI929957B",
+   "title": "<b>Rack</b> system and bracket assembly thereof",
+   "priority": "2025-07-17",
+   "filing": "2025-07-17",
+   "pub": "2026-06-21",
+   "grant": "2026-06-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2026073926A",
+   "title": "Method for finding items for an intelligent cabinet system, and method for &hellip;",
+   "priority": "2024-10-18",
+   "filing": "2025-07-10",
+   "pub": "2026-05-01",
+   "grant": null,
+   "assignee": "川益科技股▲ふん▼有限公司"
+  },
+  {
+   "id": "JP2026073925A",
+   "title": "Intelligent Cabinet System",
+   "priority": "2024-10-18",
+   "filing": "2025-07-10",
+   "pub": "2026-05-01",
+   "grant": null,
+   "assignee": "川益科技股▲ふん▼有限公司"
+  },
+  {
+   "id": "JP2026094008A",
+   "title": "Bracket device and associated <b>slide rail</b> mechanism",
+   "priority": "2024-11-28",
+   "filing": "2025-07-08",
+   "pub": "2026-06-09",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2026073923A",
+   "title": "Intelligent Cabinet System",
+   "priority": "2024-10-18",
+   "filing": "2025-07-04",
+   "pub": "2026-05-01",
+   "grant": null,
+   "assignee": "川益科技股▲ふん▼有限公司"
+  },
+  {
+   "id": "JP2026073922A",
+   "title": "Intelligent Cabinet System",
+   "priority": "2024-10-18",
+   "filing": "2025-07-04",
+   "pub": "2026-05-01",
+   "grant": null,
+   "assignee": "川益科技股▲ふん▼有限公司"
+  },
+  {
+   "id": "TWI929943B",
+   "title": "<b>Rack</b> system and <b>slide rail</b> assembly thereof",
+   "priority": "2025-07-03",
+   "filing": "2025-07-03",
+   "pub": "2026-06-21",
+   "grant": "2026-06-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2026089005A",
+   "title": "Bracket assembly",
+   "priority": "2024-11-19",
+   "filing": "2025-07-02",
+   "pub": "2026-05-29",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2026089006A",
+   "title": "Bracket assembly",
+   "priority": "2024-11-19",
+   "filing": "2025-07-02",
+   "pub": "2026-05-29",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "TWI929939B",
+   "title": "Bracket device",
+   "priority": "2025-06-26",
+   "filing": "2025-06-26",
+   "pub": "2026-06-21",
+   "grant": "2026-06-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2026089002A",
+   "title": "Bracket assembly",
+   "priority": "2024-11-19",
+   "filing": "2025-06-06",
+   "pub": "2026-05-29",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "TWI921206B",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2025-05-22",
+   "filing": "2025-05-22",
+   "pub": "2026-04-01",
+   "grant": "2026-04-01",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TWI928767B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2025-05-12",
+   "filing": "2025-05-12",
+   "pub": "2026-06-11",
+   "grant": "2026-06-11",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2026085217A",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2024-11-12",
+   "filing": "2025-04-11",
+   "pub": "2026-05-22",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2026085216A",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2024-11-12",
+   "filing": "2025-04-03",
+   "pub": "2026-05-22",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN122846640A",
+   "title": "Supporting device",
+   "priority": null,
+   "filing": "2025-03-26",
+   "pub": "2026-09-29",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2026079670A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2024-10-30",
+   "filing": "2025-03-25",
+   "pub": "2026-05-15",
+   "grant": null,
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN122719032A",
+   "title": "Sliding rail mechanism",
+   "priority": "2025-03-07",
+   "filing": "2025-03-07",
+   "pub": "2026-09-08",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN122604183A",
+   "title": "Sliding rail assembly",
+   "priority": "2025-02-19",
+   "filing": "2025-02-19",
+   "pub": "2026-08-21",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "EP4672880A1",
+   "title": "SUPPORT ARRANGEMENT AND METHOD FOR MOUNTING THE SALATED SUPPORT ARRANGEMENT ON &hellip;",
+   "priority": "2024-06-27",
+   "filing": "2025-02-12",
+   "pub": "2025-12-31",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN121038209A",
+   "title": "support device",
+   "priority": "2024-05-27",
+   "filing": "2025-02-05",
+   "pub": "2025-11-28",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7840441B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2024-06-19",
+   "filing": "2025-02-03",
+   "pub": "2026-04-03",
+   "grant": "2026-04-03",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2026001679A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2024-06-19",
+   "filing": "2025-01-31",
+   "pub": "2026-01-07",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN122350461A",
+   "title": "Sliding rail assembly",
+   "priority": "2025-01-09",
+   "filing": "2025-01-09",
+   "pub": "2026-07-10",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN122140083A",
+   "title": "<b>Slide rail</b> mechanism and its bracket device",
+   "priority": "2024-12-03",
+   "filing": "2024-12-03",
+   "pub": "2026-06-05",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN122161036A",
+   "title": "Bracket assembly",
+   "priority": "2024-12-03",
+   "filing": "2024-12-03",
+   "pub": "2026-06-05",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN122161037A",
+   "title": "Bracket assembly",
+   "priority": "2024-12-03",
+   "filing": "2024-12-03",
+   "pub": "2026-06-05",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TWI890634B",
+   "title": "Bracket assembly",
+   "priority": "2024-11-29",
+   "filing": "2024-11-29",
+   "pub": "2025-07-11",
+   "grant": "2025-07-11",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TWI908511B",
+   "title": "Bracket assembly",
+   "priority": "2024-11-29",
+   "filing": "2024-11-29",
+   "pub": "2025-12-11",
+   "grant": "2025-12-11",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN122073784A",
+   "title": "Bracket assembly",
+   "priority": "2024-11-21",
+   "filing": "2024-11-21",
+   "pub": "2026-05-22",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN122054499A",
+   "title": "Sliding rail assembly",
+   "priority": "2024-11-13",
+   "filing": "2024-11-13",
+   "pub": "2026-05-15",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN122030719A",
+   "title": "Sliding rail mechanism",
+   "priority": "2024-11-13",
+   "filing": "2024-11-13",
+   "pub": "2026-05-15",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN122030720A",
+   "title": "Sliding rail mechanism",
+   "priority": "2024-11-13",
+   "filing": "2024-11-13",
+   "pub": "2026-05-15",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2025171925A",
+   "title": "<b>Rack</b> Mounting Kit",
+   "priority": "2024-05-09",
+   "filing": "2024-11-06",
+   "pub": "2025-11-20",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN121938079A",
+   "title": "Object searching method and object information establishing method of &hellip;",
+   "priority": "2024-10-28",
+   "filing": "2024-10-28",
+   "pub": "2026-04-28",
+   "grant": null,
+   "assignee": "川益科技股份有限公司"
+  },
+  {
+   "id": "CN121926440A",
+   "title": "Intelligent cabinet system",
+   "priority": "2024-10-28",
+   "filing": "2024-10-28",
+   "pub": "2026-04-28",
+   "grant": null,
+   "assignee": "川益科技股份有限公司"
+  },
+  {
+   "id": "JP7863157B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-12-25",
+   "filing": "2024-10-28",
+   "pub": "2026-05-20",
+   "grant": "2026-05-20",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7858757B2",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2024-03-12",
+   "filing": "2024-10-28",
+   "pub": "2026-05-14",
+   "grant": "2026-05-14",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN121926441A",
+   "title": "Intelligent cabinet system",
+   "priority": "2024-10-28",
+   "filing": "2024-10-28",
+   "pub": "2026-04-28",
+   "grant": null,
+   "assignee": "川益科技股份有限公司"
+  },
+  {
+   "id": "CN121926442A",
+   "title": "Intelligent cabinet system",
+   "priority": "2024-10-28",
+   "filing": "2024-10-28",
+   "pub": "2026-04-28",
+   "grant": null,
+   "assignee": "川益科技股份有限公司"
+  },
+  {
+   "id": "JP7820473B2",
+   "title": "support device",
+   "priority": "2024-05-23",
+   "filing": "2024-10-24",
+   "pub": "2026-02-25",
+   "grant": "2026-02-25",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7794927B2",
+   "title": "support device",
+   "priority": "2024-05-23",
+   "filing": "2024-10-24",
+   "pub": "2026-01-06",
+   "grant": "2026-01-06",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "TWI916250B",
+   "title": "Object searching and information establishing methods of intelligent cabinet &hellip;",
+   "priority": "2024-10-18",
+   "filing": "2024-10-18",
+   "pub": "2026-02-21",
+   "grant": "2026-02-21",
+   "assignee": "川益科技股份有限公司"
+  },
+  {
+   "id": "JP2025164662A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2024-04-03",
+   "filing": "2024-10-03",
+   "pub": "2025-10-30",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "JP7743586B2",
+   "title": "<b>Slide Rail</b> Kit",
+   "priority": "2023-12-18",
+   "filing": "2024-09-27",
+   "pub": "2025-09-24",
+   "grant": "2025-09-24",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2025106183A",
+   "title": "<b>Slide Rail</b> Mechanism",
+   "priority": "2024-01-03",
+   "filing": "2024-09-26",
+   "pub": "2025-07-15",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "JP7794906B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-12-01",
+   "filing": "2024-08-02",
+   "pub": "2026-01-06",
+   "grant": "2026-01-06",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2025089245A",
+   "title": "<b>Slide Rail</b> Assembly",
+   "priority": "2023-12-01",
+   "filing": "2024-07-30",
+   "pub": "2025-06-12",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN121382790A",
+   "title": "Support assembly and method for mounting the same to a frame",
+   "priority": "2024-07-23",
+   "filing": "2024-07-23",
+   "pub": "2026-01-23",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7832996B2",
+   "title": "Mounting assembly and mounting device thereof",
+   "priority": "2023-11-21",
+   "filing": "2024-07-22",
+   "pub": "2026-03-18",
+   "grant": "2026-03-18",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN121218501A",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2024-06-25",
+   "filing": "2024-06-25",
+   "pub": "2025-12-26",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN121218502A",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2024-06-25",
+   "filing": "2024-06-25",
+   "pub": "2025-12-26",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2025074923A",
+   "title": "<b>Slide Rail</b> Assembly",
+   "priority": "2023-10-30",
+   "filing": "2024-06-04",
+   "pub": "2025-05-14",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "JP7707503B2",
+   "title": "<b>Slide Rail</b> Assembly",
+   "priority": "2023-10-12",
+   "filing": "2024-05-28",
+   "pub": "2025-07-15",
+   "grant": "2025-07-15",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN121038208A",
+   "title": "support device",
+   "priority": "2024-05-27",
+   "filing": "2024-05-27",
+   "pub": "2025-11-28",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7725785B2",
+   "title": "Drive mechanism",
+   "priority": "2023-09-06",
+   "filing": "2024-05-17",
+   "pub": "2025-08-20",
+   "grant": "2025-08-20",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7790013B2",
+   "title": "Support Assembly",
+   "priority": "2023-09-23",
+   "filing": "2024-05-16",
+   "pub": "2025-12-23",
+   "grant": "2025-12-23",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN120969675A",
+   "title": "<b>Rack</b> Mount Kit",
+   "priority": "2024-05-15",
+   "filing": "2024-05-15",
+   "pub": "2025-11-18",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7736343B2",
+   "title": "<b>Slide Rail</b> Assembly",
+   "priority": "2023-09-20",
+   "filing": "2024-05-10",
+   "pub": "2025-09-09",
+   "grant": "2025-09-09",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN120786834A",
+   "title": "Sliding rail assembly",
+   "priority": "2024-04-09",
+   "filing": "2024-04-09",
+   "pub": "2025-10-14",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN120659269A",
+   "title": "Sliding rail mechanism",
+   "priority": "2024-03-13",
+   "filing": "2024-03-13",
+   "pub": "2025-09-16",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2025003286A",
+   "title": "<b>Slide rail</b> assembly and <b>slide rail</b> kit",
+   "priority": "2023-06-21",
+   "filing": "2024-02-14",
+   "pub": "2025-01-09",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "JP7772397B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-08-04",
+   "filing": "2024-02-01",
+   "pub": "2025-11-18",
+   "grant": "2025-11-18",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN120240808A",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2024-01-04",
+   "filing": "2024-01-04",
+   "pub": "2025-07-04",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN120203363A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-12-26",
+   "filing": "2023-12-26",
+   "pub": "2025-06-27",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN120186937A",
+   "title": "<b>Slide rail</b> kit",
+   "priority": "2023-12-20",
+   "filing": "2023-12-20",
+   "pub": "2025-06-20",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN120111824A",
+   "title": "Sliding rail assembly",
+   "priority": "2023-12-05",
+   "filing": "2023-12-05",
+   "pub": "2025-06-06",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN120093102A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-12-05",
+   "filing": "2023-12-05",
+   "pub": "2025-06-06",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN120035080A",
+   "title": "Accessory assembly and accessory device",
+   "priority": "2023-11-23",
+   "filing": "2023-11-23",
+   "pub": "2025-05-23",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN120018435A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-11-15",
+   "filing": "2023-11-15",
+   "pub": "2025-05-16",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "US12440026B2",
+   "title": "<b>Slide rail</b> kit",
+   "priority": "2023-07-11",
+   "filing": "2023-11-10",
+   "pub": "2025-10-14",
+   "grant": "2025-10-14",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP2025009694A",
+   "title": "<b>Slide Rail</b> Mechanism",
+   "priority": "2023-07-05",
+   "filing": "2023-11-09",
+   "pub": "2025-01-20",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN119947025A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-11-01",
+   "filing": "2023-11-01",
+   "pub": "2025-05-06",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN119907213A",
+   "title": "<b>Slide rail</b> kit",
+   "priority": "2023-10-26",
+   "filing": "2023-10-26",
+   "pub": "2025-04-29",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN119856841A",
+   "title": "Sliding rail assembly",
+   "priority": "2023-10-19",
+   "filing": "2023-10-19",
+   "pub": "2025-04-22",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2024100680A",
+   "title": "<b>Slide Rail</b> Mechanism",
+   "priority": "2023-01-13",
+   "filing": "2023-10-17",
+   "pub": "2024-07-26",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "JP2024100681A",
+   "title": "<b>Slide Rail</b> Assembly",
+   "priority": "2023-01-13",
+   "filing": "2023-10-17",
+   "pub": "2024-07-26",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN119730128A",
+   "title": "Support assembly",
+   "priority": "2023-09-28",
+   "filing": "2023-09-28",
+   "pub": "2025-03-28",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN119697935B",
+   "title": "Sliding rail assembly",
+   "priority": "2023-09-22",
+   "filing": "2023-09-22",
+   "pub": "2025-11-21",
+   "grant": "2025-11-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN119603897A",
+   "title": "Driving mechanism",
+   "priority": "2023-09-11",
+   "filing": "2023-09-11",
+   "pub": "2025-03-11",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2024119012A",
+   "title": "<b>Slide Rail</b> Mechanism",
+   "priority": "2023-02-21",
+   "filing": "2023-08-16",
+   "pub": "2024-09-02",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN119453679A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-08-08",
+   "filing": "2023-08-08",
+   "pub": "2025-02-18",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN119302523A",
+   "title": "<b>Slide rail</b> kit",
+   "priority": "2023-07-13",
+   "filing": "2023-07-13",
+   "pub": "2025-01-14",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "US12203292B2",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2023-02-06",
+   "filing": "2023-07-11",
+   "pub": "2025-01-21",
+   "grant": "2025-01-21",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP2024083224A",
+   "title": "<b>Slide rail</b> mechanism and <b>slide rail</b> assembly",
+   "priority": "2022-12-09",
+   "filing": "2023-07-10",
+   "pub": "2024-06-20",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN119257378A",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2023-07-07",
+   "filing": "2023-07-07",
+   "pub": "2025-01-07",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "EP4403733A1",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2023-01-19",
+   "filing": "2023-07-07",
+   "pub": "2024-07-24",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "EP4403732B1",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2023-01-19",
+   "filing": "2023-07-07",
+   "pub": "2025-09-17",
+   "grant": "2025-09-17",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN119196170A",
+   "title": "<b>Slide rail</b> assembly and <b>slide rail</b> external member thereof",
+   "priority": "2023-06-25",
+   "filing": "2023-06-25",
+   "pub": "2024-12-27",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN119110528A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2023-06-09",
+   "filing": "2023-06-09",
+   "pub": "2024-12-10",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "EP4393349B1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2022-12-28",
+   "filing": "2023-06-07",
+   "pub": "2025-09-10",
+   "grant": "2025-09-10",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "US11950695B2",
+   "title": "<b>Slide rail</b> mechanism and <b>slide rail</b> kit thereof",
+   "priority": "2021-03-10",
+   "filing": "2023-04-19",
+   "pub": "2024-04-09",
+   "grant": "2024-04-09",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN118806055B",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2023-04-18",
+   "filing": "2023-04-18",
+   "pub": "2025-11-14",
+   "grant": "2025-11-14",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7442714B1",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2022-10-13",
+   "filing": "2023-04-11",
+   "pub": "2024-03-04",
+   "grant": "2024-03-04",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "EP4349220B1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2022-10-07",
+   "filing": "2023-04-04",
+   "pub": "2025-10-01",
+   "grant": "2025-10-01",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP7533852B2",
+   "title": "<b>Slide Rail</b> Assembly",
+   "priority": "2022-08-08",
+   "filing": "2023-03-06",
+   "pub": "2024-08-14",
+   "grant": "2024-08-14",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "TWI843468B",
+   "title": "Furniture and furniture assembly thereof",
+   "priority": "2023-03-06",
+   "filing": "2023-03-06",
+   "pub": "2024-05-21",
+   "grant": "2024-05-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN118540900A",
+   "title": "Sliding rail mechanism",
+   "priority": "2023-02-23",
+   "filing": "2023-02-23",
+   "pub": "2024-08-23",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN118476702A",
+   "title": "Sliding rail mechanism",
+   "priority": "2023-02-10",
+   "filing": "2023-02-10",
+   "pub": "2024-08-13",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN118368844A",
+   "title": "Sliding rail assembly",
+   "priority": "2023-01-17",
+   "filing": "2023-01-17",
+   "pub": "2024-07-19",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN118368843A",
+   "title": "Sliding rail assembly",
+   "priority": "2023-01-17",
+   "filing": "2023-01-17",
+   "pub": "2024-07-19",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN118368842A",
+   "title": "Sliding rail mechanism",
+   "priority": "2023-01-17",
+   "filing": "2023-01-17",
+   "pub": "2024-07-19",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN118274029A",
+   "title": "Sliding rail assembly",
+   "priority": "2022-12-30",
+   "filing": "2022-12-30",
+   "pub": "2024-07-02",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "US20230128515A1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-06-30",
+   "filing": "2022-12-23",
+   "pub": "2023-04-27",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN118203207A",
+   "title": "<b>Slide rail</b> mechanism and <b>slide rail</b> assembly",
+   "priority": "2022-12-15",
+   "filing": "2022-12-15",
+   "pub": "2024-06-18",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2023182509A",
+   "title": "locking device",
+   "priority": "2022-06-14",
+   "filing": "2022-12-02",
+   "pub": "2023-12-26",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Technology Co Ltd"
+  },
+  {
+   "id": "CN117617690B",
+   "title": "Sliding rail assembly",
+   "priority": "2022-08-18",
+   "filing": "2022-08-18",
+   "pub": "2026-05-12",
+   "grant": "2026-05-12",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7474806B2",
+   "title": "Locking device",
+   "priority": "2022-03-18",
+   "filing": "2022-07-21",
+   "pub": "2024-04-25",
+   "grant": "2024-04-25",
+   "assignee": "川益科技股▲ふん▼有限公司"
+  },
+  {
+   "id": "CN117287093B",
+   "title": "Lock device",
+   "priority": "2022-06-20",
+   "filing": "2022-06-20",
+   "pub": "2026-03-03",
+   "grant": "2026-03-03",
+   "assignee": "川益科技股份有限公司"
+  },
+  {
+   "id": "CN116831399A",
+   "title": "lock device",
+   "priority": "2022-03-25",
+   "filing": "2022-03-25",
+   "pub": "2023-10-03",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7312281B2",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2021-09-29",
+   "filing": "2022-01-11",
+   "pub": "2023-07-20",
+   "grant": "2023-07-20",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7426419B2",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2021-10-05",
+   "filing": "2022-01-07",
+   "pub": "2024-02-01",
+   "grant": "2024-02-01",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2022188731A",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2021-06-09",
+   "filing": "2021-12-13",
+   "pub": "2022-12-21",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "JP2023017677A",
+   "title": "Support device",
+   "priority": "2021-07-26",
+   "filing": "2021-12-01",
+   "pub": "2023-02-07",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "US11805899B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-08-19",
+   "filing": "2021-11-29",
+   "pub": "2023-11-07",
+   "grant": "2023-11-07",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP7254881B2",
+   "title": "Intelligent cabinet system and its locking mechanism",
+   "priority": "2021-06-16",
+   "filing": "2021-11-25",
+   "pub": "2023-04-10",
+   "grant": "2023-04-10",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "US20220052516A1",
+   "title": "Cable management device and connection mechanism",
+   "priority": "2019-11-05",
+   "filing": "2021-10-26",
+   "pub": "2022-02-17",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN115989932A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2021-10-18",
+   "filing": "2021-10-18",
+   "pub": "2023-04-21",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN115968157A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2021-10-11",
+   "filing": "2021-10-11",
+   "pub": "2023-04-14",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2022117922A",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2021-02-01",
+   "filing": "2021-08-18",
+   "pub": "2022-08-12",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "JP2022099225A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-12-22",
+   "filing": "2021-08-18",
+   "pub": "2022-07-04",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN115701754B",
+   "title": "Supporting device",
+   "priority": "2021-08-02",
+   "filing": "2021-08-02",
+   "pub": "2024-12-20",
+   "grant": "2024-12-20",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2022172438A",
+   "title": "<b>Slide rail</b> assembly and its <b>slide rail</b> kit",
+   "priority": "2021-05-04",
+   "filing": "2021-07-08",
+   "pub": "2022-11-16",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN115500630B",
+   "title": "Intelligent cabinet system and lock mechanism for same",
+   "priority": "2021-06-22",
+   "filing": "2021-06-22",
+   "pub": "2024-01-16",
+   "grant": "2024-01-16",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7170092B2",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2020-09-30",
+   "filing": "2021-06-18",
+   "pub": "2022-11-11",
+   "grant": "2022-11-11",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN115479079B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2021-06-16",
+   "filing": "2021-06-16",
+   "pub": "2025-05-27",
+   "grant": "2025-05-27",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7083064B1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-12-30",
+   "filing": "2021-06-11",
+   "pub": "2022-06-09",
+   "grant": "2022-06-09",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7162694B2",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2020-10-29",
+   "filing": "2021-05-10",
+   "pub": "2022-10-28",
+   "grant": "2022-10-28",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN115306823A",
+   "title": "<b>Slide rail</b> assembly and its <b>slide rail</b> kit",
+   "priority": "2021-05-08",
+   "filing": "2021-05-08",
+   "pub": "2022-11-08",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2022053472A",
+   "title": "<b>Slide rail</b> kit",
+   "priority": "2020-09-24",
+   "filing": "2021-04-22",
+   "pub": "2022-04-05",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN115076232A",
+   "title": "<b>Slide rail</b> mechanism and <b>slide rail</b> external member thereof",
+   "priority": "2021-03-12",
+   "filing": "2021-03-12",
+   "pub": "2022-09-20",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "US20210195784A1",
+   "title": "Support assembly and cable management kit",
+   "priority": "2018-07-27",
+   "filing": "2021-03-09",
+   "pub": "2021-06-24",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP7170766B2",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2020-11-24",
+   "filing": "2021-03-05",
+   "pub": "2022-11-14",
+   "grant": "2022-11-14",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7118190B2",
+   "title": "<b>slide rail</b> assembly",
+   "priority": "2020-08-20",
+   "filing": "2021-02-18",
+   "pub": "2022-08-15",
+   "grant": "2022-08-15",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN114847691A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2021-02-04",
+   "filing": "2021-02-04",
+   "pub": "2022-08-05",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "US20210127827A1",
+   "title": "Bracket device",
+   "priority": "2017-08-28",
+   "filing": "2021-01-13",
+   "pub": "2021-05-06",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN114711572B",
+   "title": "Sliding rail assembly",
+   "priority": "2021-01-04",
+   "filing": "2021-01-04",
+   "pub": "2023-09-26",
+   "grant": "2023-09-26",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN114680489B",
+   "title": "<b>Slide rail</b> assembly and <b>slide rail</b> external member thereof",
+   "priority": "2020-12-28",
+   "filing": "2020-12-28",
+   "pub": "2023-09-26",
+   "grant": "2023-09-26",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP6980086B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-05-18",
+   "filing": "2020-12-11",
+   "pub": "2021-12-15",
+   "grant": "2021-12-15",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7050885B2",
+   "title": "<b>Slide rail</b> assembly and how to install the rail",
+   "priority": "2020-05-12",
+   "filing": "2020-12-04",
+   "pub": "2022-04-08",
+   "grant": "2022-04-08",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN114554772A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-11-27",
+   "filing": "2020-11-27",
+   "pub": "2022-05-27",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN114449828B",
+   "title": "Sliding rail assembly",
+   "priority": "2020-11-02",
+   "filing": "2020-11-02",
+   "pub": "2024-10-01",
+   "grant": "2024-10-01",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN114390836B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-10-16",
+   "filing": "2020-10-16",
+   "pub": "2024-11-15",
+   "grant": "2024-11-15",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP7042882B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-04-28",
+   "filing": "2020-10-08",
+   "pub": "2022-03-28",
+   "grant": "2022-03-28",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2021154104A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-03-25",
+   "filing": "2020-09-28",
+   "pub": "2021-10-07",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN114340283B",
+   "title": "<b>Slide rail</b> kit",
+   "priority": "2020-09-28",
+   "filing": "2020-09-28",
+   "pub": "2024-06-07",
+   "grant": "2024-06-07",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN114258229A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-09-21",
+   "filing": "2020-09-21",
+   "pub": "2022-03-29",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TW202214079A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-09-16",
+   "filing": "2020-09-16",
+   "pub": "2022-04-01",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN114126312A",
+   "title": "Sliding rail assembly",
+   "priority": "2020-09-01",
+   "filing": "2020-09-01",
+   "pub": "2022-03-01",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TW202207842A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-08-28",
+   "filing": "2020-08-28",
+   "pub": "2022-03-01",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN114096106B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-08-24",
+   "filing": "2020-08-24",
+   "pub": "2024-08-06",
+   "grant": "2024-08-06",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TWI717307B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-08-20",
+   "filing": "2020-08-20",
+   "pub": "2021-01-21",
+   "grant": "2021-01-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN114060408A",
+   "title": "Sliding rail assembly",
+   "priority": "2020-08-03",
+   "filing": "2020-08-03",
+   "pub": "2022-02-18",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TWI737421B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-07-24",
+   "filing": "2020-07-24",
+   "pub": "2021-08-21",
+   "grant": "2021-08-21",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "US20200345138A1",
+   "title": "<b>Slide rail</b> assembly and bracket device thereof",
+   "priority": "2018-03-08",
+   "filing": "2020-07-15",
+   "pub": "2020-11-05",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP7022788B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-02-14",
+   "filing": "2020-07-08",
+   "pub": "2022-02-18",
+   "grant": "2022-02-18",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN113915233B",
+   "title": "Sliding rail assembly",
+   "priority": "2020-07-07",
+   "filing": "2020-07-07",
+   "pub": "2024-01-09",
+   "grant": "2024-01-09",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2021097993A",
+   "title": "<b>Rack</b> system and <b>slide rail</b> mechanism for the same",
+   "priority": "2019-12-23",
+   "filing": "2020-07-03",
+   "pub": "2021-07-01",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "TWI718076B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-06-30",
+   "filing": "2020-06-30",
+   "pub": "2021-02-01",
+   "grant": "2021-02-01",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP6902659B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-12-16",
+   "filing": "2020-06-29",
+   "pub": "2021-07-14",
+   "grant": "2021-07-14",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7030897B2",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2019-11-19",
+   "filing": "2020-06-11",
+   "pub": "2022-03-07",
+   "grant": "2022-03-07",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "EP3833169B1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-12-06",
+   "filing": "2020-06-10",
+   "pub": "2023-04-26",
+   "grant": "2023-04-26",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN113693388A",
+   "title": "Sliding rail assembly",
+   "priority": "2020-05-20",
+   "filing": "2020-05-20",
+   "pub": "2021-11-26",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2021087757A",
+   "title": "<b>Slide rail</b> assembly and bracket device thereof",
+   "priority": "2019-12-02",
+   "filing": "2020-05-14",
+   "pub": "2021-06-10",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN113677144B",
+   "title": "Sliding rail assembly and sliding rail installation method thereof",
+   "priority": "2020-05-13",
+   "filing": "2020-05-13",
+   "pub": "2023-05-05",
+   "grant": "2023-05-05",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN113597190B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2020-04-30",
+   "filing": "2020-04-30",
+   "pub": "2022-11-08",
+   "grant": "2022-11-08",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP6941710B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-10-28",
+   "filing": "2020-04-27",
+   "pub": "2021-09-29",
+   "grant": "2021-09-29",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP6995921B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-11-18",
+   "filing": "2020-04-27",
+   "pub": "2022-01-17",
+   "grant": "2022-01-17",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP6994078B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-11-18",
+   "filing": "2020-04-27",
+   "pub": "2022-01-14",
+   "grant": "2022-01-14",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP7022778B2",
+   "title": "Cabinet and its <b>slide rail</b> kit",
+   "priority": "2019-10-07",
+   "filing": "2020-04-01",
+   "pub": "2022-02-18",
+   "grant": "2022-02-18",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN113455843A",
+   "title": "Sliding rail assembly",
+   "priority": "2020-03-30",
+   "filing": "2020-03-30",
+   "pub": "2021-10-01",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP6964158B2",
+   "title": "<b>Slide rail</b> assembly and its bracket mechanism",
+   "priority": "2019-08-28",
+   "filing": "2020-03-13",
+   "pub": "2021-11-10",
+   "grant": "2021-11-10",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "US10888015B2",
+   "title": "Cable management assembly",
+   "priority": "2018-11-23",
+   "filing": "2020-03-11",
+   "pub": "2021-01-05",
+   "grant": "2021-01-05",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "JP7064523B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-08-14",
+   "filing": "2020-03-05",
+   "pub": "2022-05-10",
+   "grant": "2022-05-10",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN113331612A",
+   "title": "Mounting device and mounting method for furniture component",
+   "priority": "2020-03-02",
+   "filing": "2020-03-02",
+   "pub": "2021-09-03",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN113273829B",
+   "title": "Sliding rail assembly",
+   "priority": "2020-02-19",
+   "filing": "2020-02-19",
+   "pub": "2022-06-10",
+   "grant": "2022-06-10",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2021040474A",
+   "title": "Connection assembly and cable management device thereof",
+   "priority": "2019-09-04",
+   "filing": "2020-01-28",
+   "pub": "2021-03-11",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "JP6945017B2",
+   "title": "Telescopic mechanism",
+   "priority": "2019-09-12",
+   "filing": "2020-01-10",
+   "pub": "2021-10-06",
+   "grant": "2021-10-06",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "JP2020199242A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-06-12",
+   "filing": "2020-01-08",
+   "pub": "2020-12-17",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN113056151B",
+   "title": "<b>Rack</b> system and <b>slide rail</b> mechanism thereof",
+   "priority": "2019-12-26",
+   "filing": "2019-12-26",
+   "pub": "2022-08-09",
+   "grant": "2022-08-09",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112971407B",
+   "title": "Sliding rail assembly",
+   "priority": "2019-12-18",
+   "filing": "2019-12-18",
+   "pub": "2023-09-22",
+   "grant": "2023-09-22",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP6876781B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-06-12",
+   "filing": "2019-12-17",
+   "pub": "2021-05-26",
+   "grant": "2021-05-26",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN112996333B",
+   "title": "Cable management assembly",
+   "priority": "2019-12-13",
+   "filing": "2019-12-13",
+   "pub": "2022-06-10",
+   "grant": "2022-06-10",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112996332A",
+   "title": "<b>Slide rail</b> assembly and bracket driving mechanism thereof",
+   "priority": "2019-12-13",
+   "filing": "2019-12-13",
+   "pub": "2021-06-18",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112930069B",
+   "title": "<b>Slide rail</b> assembly and its bracket device",
+   "priority": "2019-12-05",
+   "filing": "2019-12-05",
+   "pub": "2022-03-18",
+   "grant": "2022-03-18",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112841949A",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2019-11-26",
+   "filing": "2019-11-26",
+   "pub": "2021-05-28",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN114766847A",
+   "title": "Sliding rail assembly",
+   "priority": "2019-11-19",
+   "filing": "2019-11-19",
+   "pub": "2022-07-22",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP6890167B2",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2019-07-29",
+   "filing": "2019-11-19",
+   "pub": "2021-06-18",
+   "grant": "2021-06-18",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN112901656B",
+   "title": "Sliding rail assembly",
+   "priority": "2019-11-19",
+   "filing": "2019-11-19",
+   "pub": "2022-07-19",
+   "grant": "2022-07-19",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP6870059B2",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-07-31",
+   "filing": "2019-11-13",
+   "pub": "2021-05-12",
+   "grant": "2021-05-12",
+   "assignee": "川湖科技股▲分▼有限公司"
+  },
+  {
+   "id": "CN112788905A",
+   "title": "Connecting mechanism and wire arranging device thereof",
+   "priority": "2019-11-07",
+   "filing": "2019-11-07",
+   "pub": "2021-05-11",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "JP2021005352A",
+   "title": "Cable management assembly",
+   "priority": "2019-06-25",
+   "filing": "2019-11-05",
+   "pub": "2021-01-14",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co Ltd"
+  },
+  {
+   "id": "CN112754197B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-11-01",
+   "filing": "2019-11-01",
+   "pub": "2023-04-25",
+   "grant": "2023-04-25",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "US20200049195A1",
+   "title": "Supporting device for rail member",
+   "priority": "2016-06-16",
+   "filing": "2019-10-22",
+   "pub": "2020-02-13",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "EP3738469B1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-05-15",
+   "filing": "2019-10-18",
+   "pub": "2021-08-11",
+   "grant": "2021-08-11",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "US20200029690A1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2018-07-27",
+   "filing": "2019-10-06",
+   "pub": "2020-01-30",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "US20200029692A1",
+   "title": "<b>Rack</b> system",
+   "priority": "2016-06-16",
+   "filing": "2019-10-04",
+   "pub": "2020-01-30",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN112515386B",
+   "title": "retractable mechanism",
+   "priority": "2019-09-17",
+   "filing": "2019-09-17",
+   "pub": "2022-07-29",
+   "grant": "2022-07-29",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "US20200337462A1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-04-23",
+   "filing": "2019-09-06",
+   "pub": "2020-10-29",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN112449541B",
+   "title": "Connection assembly and wire arranging device thereof",
+   "priority": "2019-09-05",
+   "filing": "2019-09-05",
+   "pub": "2022-03-22",
+   "grant": "2022-03-22",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112449540B",
+   "title": "<b>Slide rail</b> assembly and bracket mechanism thereof",
+   "priority": "2019-09-03",
+   "filing": "2019-09-03",
+   "pub": "2022-02-08",
+   "grant": "2022-02-08",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112412976B",
+   "title": "Sliding rail assembly",
+   "priority": "2019-08-22",
+   "filing": "2019-08-22",
+   "pub": "2022-07-29",
+   "grant": "2022-07-29",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "TW202126225A",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-08-19",
+   "filing": "2019-08-19",
+   "pub": "2021-07-16",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112386025A",
+   "title": "Sliding rail assembly",
+   "priority": "2019-08-19",
+   "filing": "2019-08-19",
+   "pub": "2021-02-23",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112333973B",
+   "title": "Sliding rail assembly",
+   "priority": "2019-08-05",
+   "filing": "2019-08-05",
+   "pub": "2022-03-01",
+   "grant": "2022-03-01",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112312713A",
+   "title": "<b>Slide rail</b> mechanism",
+   "priority": "2019-07-31",
+   "filing": "2019-07-31",
+   "pub": "2021-02-02",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "EP3730001B1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-04-23",
+   "filing": "2019-07-23",
+   "pub": "2021-11-03",
+   "grant": "2021-11-03",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "EP3700310A1",
+   "title": "<b>Slide rail</b> mechanism and supporting assembly thereof",
+   "priority": "2019-02-25",
+   "filing": "2019-07-05",
+   "pub": "2020-08-26",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "EP3700311A1",
+   "title": "<b>Slide rail</b> mechanism and supporting assembly thereof",
+   "priority": "2019-02-25",
+   "filing": "2019-07-05",
+   "pub": "2020-08-26",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN112188784B",
+   "title": "Wire management assembly",
+   "priority": "2019-07-02",
+   "filing": "2019-07-02",
+   "pub": "2021-11-30",
+   "grant": "2021-11-30",
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "EP3666117A1",
+   "title": "Bracket mounting structure",
+   "priority": "2018-12-14",
+   "filing": "2019-06-28",
+   "pub": "2020-06-17",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "EP3668287A1",
+   "title": "Bracket device",
+   "priority": "2018-12-14",
+   "filing": "2019-06-28",
+   "pub": "2020-06-17",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "EP3679833B1",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-01-08",
+   "filing": "2019-06-28",
+   "pub": "2021-05-05",
+   "grant": "2021-05-05",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "US10910804B2",
+   "title": "Cable management device and coupling assembly for <b>rack</b> system",
+   "priority": "2017-08-18",
+   "filing": "2019-06-27",
+   "pub": "2021-02-02",
+   "grant": "2021-02-02",
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "US20190313795A1",
+   "title": "Supporting device for rail member",
+   "priority": "2016-11-22",
+   "filing": "2019-06-27",
+   "pub": "2019-10-17",
+   "grant": null,
+   "assignee": "<b>King Slide</b> Works Co., Ltd."
+  },
+  {
+   "id": "CN112089232A",
+   "title": "Sliding rail assembly",
+   "priority": "2019-06-17",
+   "filing": "2019-06-17",
+   "pub": "2020-12-18",
+   "grant": null,
+   "assignee": "川湖科技股份有限公司"
+  },
+  {
+   "id": "CN112105209B",
+   "title": "<b>Slide rail</b> assembly",
+   "priority": "2019-06-17",
+   "filing": "2019-06-17",
+   "pub": "2022-02-11",
+   "grant": "2022-02-11",
+   "assignee": "川湖科技股份有限公司"
+  }
+ ],
+ "ks_topic_liquid cooling": 0,
+ "ks_topic_tool-less OR toolless": 346,
+ "ks_topic_locking": 3994,
+ "ks_topic_cable management arm": 146
+}
