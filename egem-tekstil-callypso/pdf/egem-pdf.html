@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Egem Tekstil × Callypso — Örnek Çalışma</title>
+<style>
+@page{size:1280px 720px;margin:0}
+:root{--navy:#10213a;--navy2:#1a2d4a;--gold:#c9973f;--goldd:#a87a2a;--ink:#1b2333;--mut:#667085;--line:#e4e7ec;--ok:#1f7a4a;--okb:#e3f3ea;--blu:#33507a;--blub:#e6edf6;--red:#a33b3b;--redb:#fbe9e7;--cream:#f6efe0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:var(--goldd);text-decoration:none;border-bottom:1px solid #e2c48d}
+.page{width:1280px;height:720px;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+.rail{position:absolute;left:0;top:0;bottom:0;width:34px;background:var(--navy)}
+.rail:after{content:"";position:absolute;left:12px;top:0;bottom:0;width:6px;border-left:1px solid var(--gold);border-right:1px solid var(--gold)}
+.in{position:absolute;left:98px;right:66px;top:58px;bottom:62px}
+.hd{display:flex;gap:18px;align-items:center;margin-bottom:26px}
+.num{width:54px;height:54px;border-radius:8px;background:var(--navy);color:var(--gold);font:600 19px "JetBrains Mono",monospace;display:flex;align-items:center;justify-content:center}
+.kick{font:600 11px "JetBrains Mono",monospace;letter-spacing:.16em;color:var(--goldd);text-transform:uppercase}
+h2{font-size:32px;font-weight:700;letter-spacing:-.02em;margin-top:2px}
+.foot{position:absolute;left:98px;right:66px;bottom:24px;border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;font-size:11.5px;color:var(--mut)}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+.card h3{font-size:17px;font-weight:700;margin-bottom:10px}
+.card.red{background:#fdf5f4;border-color:#f1d9d6}
+ul.b{padding-left:18px}ul.b li{font-size:13.6px;line-height:1.5;margin-bottom:5px}
+.tag{display:inline-block;font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap;vertical-align:1px}
+.ok{background:var(--okb);color:var(--ok)}.bl{background:var(--blub);color:var(--blu)}.rd{background:var(--redb);color:var(--red)}.gd{background:var(--cream);color:#8a5d14}
+table{width:100%;border-collapse:collapse}
+td,th{font-size:13px;line-height:1.4;padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);background:#f5f6f8;font-weight:600}
+.src{font-size:11px;color:var(--mut);margin-top:8px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+/* cover */
+.cover{background:var(--navy);color:#fff}
+.cover .grid{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:128px 100%}
+.cover .band{position:absolute;top:0;bottom:0;left:800px;width:198px;border-left:1px solid var(--gold);border-right:1px solid var(--gold);background:rgba(255,255,255,.03)}
+.cover .k{position:absolute;left:92px;top:118px;font:600 12px "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--gold)}
+.cover h1{position:absolute;left:90px;top:146px;font-size:56px;font-weight:700;letter-spacing:-.025em}
+.cover h1 span{color:var(--gold)}
+.cover .sub{position:absolute;left:92px;top:222px;font-size:23px;font-weight:300;color:#c9d3e3}
+.cover .boxes{position:absolute;left:92px;top:288px;display:flex;gap:16px}
+.cover .box{width:232px;min-height:84px;border:1px solid rgba(255,255,255,.22);border-radius:10px;background:rgba(255,255,255,.04);padding:14px 16px}
+.cover .box small{display:block;font-size:10.5px;letter-spacing:.1em;color:#9fb0c8;margin-bottom:5px}
+.cover .box b{font-size:15.5px;line-height:1.35}
+.cover .by{position:absolute;left:92px;top:420px;font-size:14.5px;color:#c9d3e3}
+.cover .by b{color:#fff}
+.cover .qr{position:absolute;right:68px;bottom:78px;background:#fff;border-radius:14px;padding:16px 20px;display:flex;gap:18px;align-items:center;color:var(--ink)}
+.cover .qr img{width:92px;height:92px}
+.cover .qr small{display:block;font-size:11px;color:var(--mut);margin-bottom:8px;max-width:170px}
+.cover .qr a{font-weight:600;font-size:13px}
+.cover .cf{position:absolute;left:92px;right:68px;bottom:26px;border-top:1px solid rgba(255,255,255,.18);padding-top:10px;display:flex;justify-content:space-between;font-size:11.5px;color:#9fb0c8}
+/* firm cards */
+.fc{border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:15px 15px 13px;display:flex;flex-direction:column}
+.fc h4{font-size:16px;font-weight:700;line-height:1.2;margin-bottom:6px}
+.fc .meta{font-size:11.5px;color:var(--mut);margin:7px 0 8px;line-height:1.4}
+.fc p{font-size:12.6px;line-height:1.45}
+.fc .lb{font-size:11.5px;font-weight:700;color:var(--mut);margin-top:9px}
+.fc .v{font-size:12px;line-height:1.4}
+.fc .sp{flex:1}
+.mail{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mail .mh{background:var(--cream);color:#8a5d14;font-size:12px;font-weight:700;padding:9px 16px}
+.mail .ms{font-size:13px;padding:9px 16px;border-bottom:1px solid var(--line)}
+.mail .mb{font-size:12.8px;line-height:1.52;padding:12px 16px;white-space:pre-line}
+.bar{background:var(--navy);color:#fff;border-radius:12px;padding:16px 24px;font-size:15px;display:flex;justify-content:space-between;align-items:center;margin-top:20px}
+.bar a{color:var(--gold);border-color:var(--gold);font-weight:600}
+ol.s{padding-left:20px}ol.s li{font-size:13.4px;line-height:1.5;margin-bottom:7px}
+</style>
+</head>
+<body>
+
+<!-- 1 COVER -->
+<div class="page cover">
+  <div class="grid"></div><div class="band"></div>
+  <div class="k">CALLYPSOTECH · ARALIK 2026</div>
+  <h1>Egem Tekstil <span>×</span> Callypso</h1>
+  <div class="sub">Yurt Dışı Müşteri Kazanımı İçin Örnek Çalışma</div>
+  <div class="boxes">
+    <div class="box"><small>ÖNERİLEN BAŞLANGIÇ ÜLKESİ</small><b>Almanya</b></div>
+    <div class="box"><small>ÜRÜN GRUBU</small><b>Organik havlu ve bornoz</b></div>
+    <div class="box"><small>ALICI TİPİ</small><b>Otel tekstili tedarikçileri ve sürdürülebilir ev tekstili markaları</b></div>
+  </div>
+  <div class="by">Hazırlayan: <b>CallypsoTech</b> · İbrahim Uzunoğlu ve Arif Bey'in bilgisine</div>
+  <div class="qr"><img src="qr.svg" alt="QR"><div><small>Etkileşimli analiz, tam firma listesi ve görüşme soruları</small><a href="https://egem-tekstil-callypso.vercel.app/">egem-tekstil-callypso.vercel.app</a></div></div>
+  <div class="cf"><span>Bu çalışma kamuya açık kaynaklara dayanır; ülke ve ürün seçimi Egem ile birlikte netleşecek bir öneridir. Satış veya sonuç garantisi içermez.</span><span>1 / 6</span></div>
+</div>
+
+<!-- 2 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">02</div><div><div class="kick">Kaynak: egemtekstil.com.tr · kontrol 07.12.2026</div><h2>Egem'i nasıl anladık?</h2></div></div>
+  <div class="g2">
+    <div class="card">
+      <h3>Sitede yayımlanan şirket bilgisi</h3>
+      <ul class="b">
+        <li>1996'da <b>Denizli</b>'de kuruldu; <b>150+ çalışan</b>, <b>8.500 m²</b> kapalı alan, yıllık <b>1.500 ton</b> üretim kapasitesi.</li>
+        <li>Organik Türk Ege pamuğunun işlendiği tesis; keten, kenevir ve diğer organik lifler.</li>
+        <li>2012'den beri kendi markaları <b>Ecocotton</b> ve <b>GreenBlack</b>; "dünyaca ünlü markalar" için fason ve özel üretim.</li>
+        <li><b>2023:</b> 24 ülke/bölgeye ihracat; <b>4 milyon havlu, 200 bin bornoz, 100 bin nevresim takımı</b>. <span class="tag rd">bugünkü durum teyit edilmeli</span></li>
+        <li>Sitede GOTS, BSCI, OEKO-TEX 100 ve STeP. <span class="tag rd">kapsam ve geçerlilik teyit edilmeli</span></li>
+      </ul>
+      <h3 style="margin-top:14px">İş modeli değerlendirmesi</h3>
+      <table>
+        <tr><td style="width:36%"><b>Fason / private label</b></td><td><span class="tag ok">Destekleniyor</span> sitede fason ve özel üretim</td></tr>
+        <tr><td><b>Otel / proje tedariki</b></td><td><span class="tag bl">Çıkarım</span> havlu hacmi ve nakış kabiliyeti uygun</td></tr>
+        <tr><td style="border:0"><b>Kendi marka ihracatı</b></td><td style="border:0"><span class="tag bl">Öğrenilecek</span> önceliği ve kanal çatışması</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>Ürün ve üretim başlıkları</h3>
+      <table>
+        <tr><td>Havlu, bornoz, paspas</td><td><span class="tag ok">Doğrulandı</span> 2023 hacmin ana kalemi</td></tr>
+        <tr><td>Nevresim, yatak örtüsü, pike</td><td><span class="tag ok">Doğrulandı</span></td></tr>
+        <tr><td>Mutfak tekstili</td><td><span class="tag ok">Doğrulandı</span></td></tr>
+        <tr><td>Bukle, kadife, jakar, armür</td><td><span class="tag ok">Doğrulandı</span> dokuma teknikleri</td></tr>
+        <tr><td>İplik boyalı, top boyalı, nakışlı</td><td><span class="tag ok">Doğrulandı</span></td></tr>
+        <tr><td>Organik Ege pamuğu, keten, kenevir</td><td><span class="tag ok">Doğrulandı</span> ürün bazında oran yok</td></tr>
+        <tr><td>Kapasite, MOQ, termin, fiyat</td><td><span class="tag rd">Sitede yok</span> görüşmede öğrenilecek</td></tr>
+        <tr><td style="border:0">Sertifika kapsamı</td><td style="border:0"><span class="tag rd">Belirsiz</span> belge no. ve tarih yok</td></tr>
+      </table>
+      <div class="src">Kaynaklar: <a href="https://www.egemtekstil.com.tr/hakk%C4%B1m%C4%B1zda">Hakkımızda</a> · <a href="https://www.egemtekstil.com.tr/%C3%BCretim">Üretim</a> · <a href="https://www.egemtekstil.com.tr/kalite-belgelerimiz">Kalite belgeleri</a> · <a href="https://www.egemtekstil.com.tr/">Ana sayfa</a>. Sitede yayın tarihi yok; altbilgi © 2023.</div>
+    </div>
+  </div>
+</div>
+<div class="foot"><span>Egem Tekstil × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://egem-tekstil-callypso.vercel.app/">egem-tekstil-callypso.vercel.app</a><span>2 / 6</span></div></div>
+
+<!-- 3 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">03</div><div><div class="kick">Hipotez · Egem'in güncel pazar bilgisiyle netleşecek</div><h2>Pazar ve ürün fırsatı: Almanya</h2></div></div>
+  <div class="g2">
+    <div>
+      <table>
+        <tr><th>Aday ülke</th><th>2023'te Egem ihracatı</th><th>Bulunan alıcı tipi</th><th>Belge sinyali</th></tr>
+        <tr style="background:var(--cream)"><td><b>Almanya</b></td><td>Var (sitede)</td><td>Otel tekstili toptancıları, organik markalar</td><td>GOTS, Grüner Knopf, MADE IN GREEN ürün sayfalarında</td></tr>
+        <tr><td><b>Hollanda</b></td><td>Var (sitede)</td><td>Organik bornoz/havlu D2C markaları, kurumsal otel tekstili</td><td>GOTS, Fairtrade</td></tr>
+        <tr><td><b>Danimarka</b></td><td>Var (sitede)</td><td>GOTS'lu havlu + mutfak tekstili markaları</td><td>GOTS, B Corp</td></tr>
+      </table>
+      <div class="src">Kaynak: Egem Hakkımızda (2023 listesi) ve aday firmaların siteleri, 07.12.2026. Kaynağı doğrulanmamış pazar büyüklüğü verisi bilerek eklenmedi.</div>
+      <div class="card" style="margin-top:16px">
+        <h3>Neden Almanya?</h3>
+        <ul class="b">
+          <li>Egem'in 2023 ihracat listesinde yer alıyor; <b>yeni ülke değil, henüz ulaşılmamış alıcı tipi</b> hedefleniyor.</li>
+          <li>Aramada hem <b>otel tekstili toptancıları</b> hem <b>organik ev tekstili markaları</b> ilk sayfada çıktı.</li>
+          <li>Toptancılar GOTS ve diğer sürdürülebilirlik etiketlerini ürün sayfasında öne çıkarıyor.</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <h3>Neden organik havlu ve bornoz?</h3>
+        <ul class="b">
+          <li>2023 hacminin ağırlığı banyo tekstilinde: <b>4 milyon havlu, 200 bin bornoz</b>.</li>
+          <li>Organik Ege pamuğu + bukle/kadife/jakar + nakış, otel ve marka alıcısının iki ihtiyacını birlikte karşılıyor: dayanıklılık ve sürdürülebilirlik.</li>
+          <li>Otel tedarikçisi tekrar sipariş verir; logo nakışı ve standart beyaz ürünle hızlı numune mümkün <span class="tag bl">Çıkarım</span></li>
+        </ul>
+      </div>
+      <div class="card red" style="margin-top:16px">
+        <h3>Doğrulanması gerekenler</h3>
+        <ul class="b">
+          <li>Almanya'daki mevcut müşteri ve distribütörler: <b>hariç tutma listesi</b>.</li>
+          <li>GOTS kapsamının havlu/bornoz ürünlerini ve ilgili tesisi kapsayıp kapsamadığı.</li>
+          <li>Otel kalitesi beyaz havluda MOQ, numune süresi ve fiyat konumu.</li>
+          <li>Kendi marka (Ecocotton) ile private label önceliği.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="foot"><span>Egem Tekstil × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://egem-tekstil-callypso.vercel.app/">egem-tekstil-callypso.vercel.app</a><span>3 / 6</span></div></div>
+
+<!-- 4 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">04</div><div><div class="kick">13 aday incelendi · tamamı firmanın kendi sitesinden kontrol edildi</div><h2>Potansiyel müşteri örnekleri</h2></div></div>
+  <div class="g5">
+    <div class="fc"><h4>Gastrotex Völcker GmbH</h4><span><span class="tag ok">Yüksek uyum</span></span>
+      <div class="meta">Düsseldorf · Otel tekstili toptancısı · <a href="https://gastrotex-hotelwaesche.de/">gastrotex-hotelwaesche.de</a></div>
+      <p>Hotel, pansiyon ve bakım evlerine Frottier, bornoz ve paspas. Ürün gamında "GOTS-Baumwolle" ibareli 550 g/m² havlu serisi var.</p><div class="sp"></div>
+      <div class="lb">Egem eşleşmesi</div><div class="v">Organik otel havlusu ve bornoz</div>
+      <div class="lb">Karar verici</div><div class="v">Geschäftsführung; Einkauf</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://gastrotex-hotelwaesche.de/">gastrotex-hotelwaesche.de</a></div></div>
+    <div class="fc"><h4>Schnurr + Haupt GmbH &amp; Co. KG</h4><span><span class="tag ok">Yüksek uyum</span></span>
+      <div class="meta">Bad Salzuflen · Otel ve klinik tekstili toptancısı (1949) · <a href="https://schnurr-haupt.de/">schnurr-haupt.de</a></div>
+      <p>Bornoz, banyo paspası, havlu kategorileri; GOTS, Grüner Knopf ve MADE IN GREEN etiketli tekstiller sunduğunu belirtiyor.</p><div class="sp"></div>
+      <div class="lb">Egem eşleşmesi</div><div class="v">GOTS'lu havlu, bornoz, paspas</div>
+      <div class="lb">Karar verici</div><div class="v">Einkauf; ürün yönetimi</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://schnurr-haupt.de/impressum">schnurr-haupt.de/impressum</a></div></div>
+    <div class="fc"><h4>Handtuch-Profis (WEWA Promotion GmbH)</h4><span><span class="tag ok">Yüksek uyum</span></span>
+      <div class="meta">Passau · Otel/spa ve kurumsal logolu havlu · <a href="https://www.handtuch-profis.de/hotelhandtuecher/">handtuch-profis.de</a></div>
+      <p>Otel havlusu, nakış ve dokuma logo; "BIO aus Bio-Baumwolle" 500 g havlu seçeneği sunuyor.</p><div class="sp"></div>
+      <div class="lb">Egem eşleşmesi</div><div class="v">Organik havlu, jakar logo dokuma, nakış</div>
+      <div class="lb">Karar verici</div><div class="v">Geschäftsführung; Einkauf</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://www.handtuch-profis.de/impressum/">handtuch-profis.de/impressum</a></div></div>
+    <div class="fc"><h4>Cint GmbH</h4><span><span class="tag gd">Orta uyum</span></span>
+      <div class="meta">Albstadt · Tekstil üretimi/baskı, otel frottier · <a href="https://www.cint-textil.de/hotel-frottierwaesche/">cint-textil.de</a></div>
+      <p>"Hotel-Frottierwäsche: Handtücher, Bademäntel &amp; Badevorlagen" sayfası ve özel tekstil üretimi hizmeti var.</p><div class="sp"></div>
+      <div class="lb">Egem eşleşmesi</div><div class="v">Otel havlusu ve bornoz tedariki (kendi üretimi var; ihtiyaç teyit)</div>
+      <div class="lb">Karar verici</div><div class="v">Einkauf; ürün yönetimi</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://www.cint-textil.de/hotel-frottierwaesche/">cint-textil.de</a></div></div>
+    <div class="fc"><h4>hessnatur</h4><span><span class="tag gd">Orta uyum</span></span>
+      <div class="meta">Almanya · Organik moda ve ev tekstili markası · <a href="https://www.hessnatur.com/de/">hessnatur.com</a></div>
+      <p>Bio-Baumwolle nevresim satıyor; GOTS sertifikasını ürünlerinin ekolojik güvencesi olarak öne çıkarıyor.</p><div class="sp"></div>
+      <div class="lb">Egem eşleşmesi</div><div class="v">Organik nevresim, havlu (private label)</div>
+      <div class="lb">Karar verici</div><div class="v">Einkauf / sourcing Heimtextil</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://www.hessnatur.com/de/">hessnatur.com</a></div></div>
+  </div>
+  <div class="src" style="margin-top:14px">"Uyum" Callypso'nun eşleşme değerlendirmesidir; satın alma niyeti doğrulanmamıştır, kişi adı ve e-posta derlenmemiştir. Firmaların Egem'in mevcut müşterisi olup olmadığı bilinmiyor. Hollanda ve Danimarka adayları dahil tam liste (13 firma): <a href="https://egem-tekstil-callypso.vercel.app/#s7">egem-tekstil-callypso.vercel.app#s7</a></div>
+</div>
+<div class="foot"><span>Egem Tekstil × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://egem-tekstil-callypso.vercel.app/">egem-tekstil-callypso.vercel.app</a><span>4 / 6</span></div></div>
+
+<!-- 5 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">05</div><div><div class="kick">Gerçek firma · taslak mesaj · gönderilmedi</div><h2>Örnek müşteri kazanımı: Gastrotex</h2></div></div>
+  <div style="display:grid;grid-template-columns:1fr 1.15fr;gap:26px">
+    <div>
+      <div class="card">
+        <h3>Eşleşme gerekçesi</h3>
+        <ul class="b">
+          <li>Düsseldorf merkezli; otel, pansiyon, ticari kiralık daire ve bakım evlerine B2B mağaza üzerinden tekstil satıyor.</li>
+          <li>Ürün gamında Frottier, bornoz ve paspas var; bir havlu serisi <b>"GOTS-Baumwolle"</b> olarak tanıtılıyor.</li>
+          <li>Egem tarafı: organik Ege pamuğu, bukle/jakar havlu, bornoz, nakış; 2023'te 4 milyon havlu.</li>
+          <li>Hedef pozisyon: Geschäftsführung → Einkauf.</li>
+        </ul>
+        <div class="src">Kaynak: <a href="https://gastrotex-hotelwaesche.de/">gastrotex-hotelwaesche.de</a> · <a href="https://www.egemtekstil.com.tr/hakk%C4%B1m%C4%B1zda">egemtekstil.com.tr</a></div>
+      </div>
+      <div class="card red" style="margin-top:16px">
+        <h3>Taslakta bilinçli olarak yok</h3>
+        <ul class="b">
+          <li>Sertifika kapsamı iddiası (teyit sonrası eklenecek)</li>
+          <li>Kapasite, fiyat, MOQ veya teslim süresi</li>
+          <li>Fason müşteri adı, satış veya sonuç vaadi</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mail">
+      <div class="mh">TASLAK · Almanca ilk temas · gönderilmedi · Egem onayı gerekir</div>
+      <div class="ms"><b>Betreff:</b> Bio-Frottier aus ägäischer Baumwolle für Ihr Hotel-Sortiment</div>
+      <div class="mb">Guten Tag [Name],
+
+in Ihrem Hotelwäsche-Sortiment ist uns die Frottierserie aus GOTS-Baumwolle aufgefallen.
+
+Ich schreibe im Namen von EGEM Tekstil aus Denizli (Türkei). Seit 1996 stellt EGEM Handtücher, Bademäntel und Heimtextilien her – aus Bio-Baumwolle aus der Ägäis, aber auch aus Leinen und Hanf, als Frottee, Velours und Jacquard, auf Wunsch mit Stickerei. EGEM produziert unter eigenen Marken und für andere Marken.
+
+Wäre es für Sie hilfreich, den Katalog für Hotel-Frottier zu erhalten? Falls ja, sende ich ihn gerne – und wir könnten danach über ein Musterset sprechen. Falls bei Gastrotex eine andere Person für die Lieferantenauswahl zuständig ist, wäre ich für einen kurzen Hinweis dankbar.
+
+Mit freundlichen Grüßen
+[Vorname Nachname] — im Namen von EGEM Tekstil</div>
+    </div>
+  </div>
+</div>
+<div class="foot"><span>Egem Tekstil × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://egem-tekstil-callypso.vercel.app/">egem-tekstil-callypso.vercel.app</a><span>5 / 6</span></div></div>
+
+<!-- 6 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">06</div><div><div class="kick">Garanti edilmiş sonuç içermez</div><h2>Pilot ve sonraki adım</h2></div></div>
+  <div class="g3">
+    <div class="card">
+      <h3>Önerilen pilot akışı</h3>
+      <ol class="s">
+        <li><b>Başlangıç:</b> Egem ürün grubu ve ülkeyi seçer; hariç tutma listesi, katalog ve belge kapsamı paylaşılır.</li>
+        <li><b>Araştırma:</b> Aday listesinin derinleştirilmesi; karar verici rolü ve doğrulanmış iletişim.</li>
+        <li><b>Temas:</b> Egem onaylı kişiselleştirilmiş ilk mesaj (Almanca/İngilizce) + takip.</li>
+        <li><b>Değerlendirme:</b> Sonuç raporu; devam, değiştir veya durdur kararı.</li>
+      </ol>
+      <div class="src">Süre ve kapsam Egem ile birlikte belirlenir.</div>
+    </div>
+    <div class="card">
+      <h3>Ölçülebilecek göstergeler</h3>
+      <ul class="b">
+        <li>Kaynakla doğrulanan nitelikli firma sayısı</li>
+        <li>Egem'in onayladığı mesaj sayısı</li>
+        <li>Yanıt oranı ve olumlu yanıt sayısı</li>
+        <li>Katalog / numune / fiyat talebi sayısı</li>
+        <li>Hazırlanan ve onaylanan teklif sayısı</li>
+        <li>Fiyat, MOQ, belge kaynaklı itirazlar</li>
+      </ul>
+      <div class="src">Hedef sayı verilmemiştir; pilot sonunda gerçekleşen değerler raporlanır.</div>
+    </div>
+    <div class="card red">
+      <h3>Egem'den öğrenilecekler</h3>
+      <ul class="b">
+        <li>Bugünkü ihracat pazarları ve öncelikli ürün grubu</li>
+        <li>Yeni alıcıda en çok zaman alan adım</li>
+        <li>GOTS / OEKO-TEX kapsamı, güncel belgeler</li>
+        <li>Kapasite, MOQ, numune ve termin</li>
+        <li>Fiyat yapısı ve Incoterms</li>
+        <li>Talep, teklif ve takiplerin tutulduğu kanallar</li>
+        <li>Pilotun başarılı sayılacağı somut çıktı</li>
+      </ul>
+    </div>
+  </div>
+  <div class="bar"><span><b>Sonraki adım:</b> Egem'in seçeceği tek ürün grubu ve tek ülke için örnek alıcı araştırmasını birlikte netleştirmek.</span><a href="https://egem-tekstil-callypso.vercel.app/">egem-tekstil-callypso.vercel.app</a></div>
+</div>
+<div class="foot"><span>Egem Tekstil × Callypso · Örnek çalışma · Aralık 2026</span><a href="https://egem-tekstil-callypso.vercel.app/">egem-tekstil-callypso.vercel.app</a><span>6 / 6</span></div></div>
+
+</body>
+</html>
