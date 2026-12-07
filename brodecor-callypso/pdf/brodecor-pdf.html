@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Brodecor × Callypso — Ön Çalışma</title>
+<style>
+@page{size:1280px 720px;margin:0}
+:root{--navy:#10213a;--navy2:#1a2d4a;--gold:#c9973f;--goldd:#a87a2a;--ink:#1b2333;--mut:#667085;--line:#e4e7ec;--ok:#1f7a4a;--okb:#e3f3ea;--blu:#33507a;--blub:#e6edf6;--red:#a33b3b;--redb:#fbe9e7;--cream:#f6efe0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:var(--goldd);text-decoration:none;border-bottom:1px solid #e2c48d}
+.page{width:1280px;height:720px;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+.rail{position:absolute;left:0;top:0;bottom:0;width:34px;background:var(--navy)}
+.rail:after{content:"";position:absolute;left:12px;top:0;bottom:0;width:6px;border-left:1px solid var(--gold);border-right:1px solid var(--gold)}
+.in{position:absolute;left:98px;right:66px;top:58px;bottom:62px}
+.hd{display:flex;gap:18px;align-items:center;margin-bottom:26px}
+.num{width:54px;height:54px;border-radius:8px;background:var(--navy);color:var(--gold);font:600 19px "JetBrains Mono",monospace;display:flex;align-items:center;justify-content:center}
+.kick{font:600 11px "JetBrains Mono",monospace;letter-spacing:.16em;color:var(--goldd);text-transform:uppercase}
+h2{font-size:32px;font-weight:700;letter-spacing:-.02em;margin-top:2px}
+.foot{position:absolute;left:98px;right:66px;bottom:24px;border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;font-size:11.5px;color:var(--mut)}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+.card h3{font-size:17px;font-weight:700;margin-bottom:10px}
+.card.red{background:#fdf5f4;border-color:#f1d9d6}
+ul.b{padding-left:18px}ul.b li{font-size:13.6px;line-height:1.5;margin-bottom:5px}
+.tag{display:inline-block;font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap;vertical-align:1px}
+.ok{background:var(--okb);color:var(--ok)}.bl{background:var(--blub);color:var(--blu)}.rd{background:var(--redb);color:var(--red)}.gd{background:var(--cream);color:#8a5d14}
+table{width:100%;border-collapse:collapse}
+td,th{font-size:13px;line-height:1.4;padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);background:#f5f6f8;font-weight:600}
+.src{font-size:11px;color:var(--mut);margin-top:8px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+/* cover */
+.cover{background:var(--navy);color:#fff}
+.cover .grid{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:128px 100%}
+.cover .band{position:absolute;top:0;bottom:0;left:800px;width:198px;border-left:1px solid var(--gold);border-right:1px solid var(--gold);background:rgba(255,255,255,.03)}
+.cover .k{position:absolute;left:92px;top:118px;font:600 12px "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--gold)}
+.cover h1{position:absolute;left:90px;top:146px;font-size:56px;font-weight:700;letter-spacing:-.025em}
+.cover h1 span{color:var(--gold)}
+.cover .sub{position:absolute;left:92px;top:222px;font-size:23px;font-weight:300;color:#c9d3e3}
+.cover .boxes{position:absolute;left:92px;top:288px;display:flex;gap:16px}
+.cover .box{width:232px;min-height:84px;border:1px solid rgba(255,255,255,.22);border-radius:10px;background:rgba(255,255,255,.04);padding:14px 16px}
+.cover .box small{display:block;font-size:10.5px;letter-spacing:.1em;color:#9fb0c8;margin-bottom:5px}
+.cover .box b{font-size:15.5px;line-height:1.35}
+.cover .by{position:absolute;left:92px;top:420px;font-size:14.5px;color:#c9d3e3}
+.cover .by b{color:#fff}
+.cover .qr{position:absolute;right:68px;bottom:78px;background:#fff;border-radius:14px;padding:16px 20px;display:flex;gap:18px;align-items:center;color:var(--ink)}
+.cover .qr img{width:92px;height:92px}
+.cover .qr small{display:block;font-size:11px;color:var(--mut);margin-bottom:8px;max-width:170px}
+.cover .qr a{font-weight:600;font-size:13px}
+.cover .cf{position:absolute;left:92px;right:68px;bottom:26px;border-top:1px solid rgba(255,255,255,.18);padding-top:10px;display:flex;justify-content:space-between;font-size:11.5px;color:#9fb0c8}
+/* firm cards */
+.fc{border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:15px 15px 13px;display:flex;flex-direction:column}
+.fc h4{font-size:16px;font-weight:700;line-height:1.2;margin-bottom:6px}
+.fc .meta{font-size:11.5px;color:var(--mut);margin:7px 0 8px;line-height:1.4}
+.fc p{font-size:12.6px;line-height:1.45}
+.fc .lb{font-size:11.5px;font-weight:700;color:var(--mut);margin-top:9px}
+.fc .v{font-size:12px;line-height:1.4}
+.fc .sp{flex:1}
+.mail{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mail .mh{background:var(--cream);color:#8a5d14;font-size:12px;font-weight:700;padding:9px 16px}
+.mail .ms{font-size:13px;padding:9px 16px;border-bottom:1px solid var(--line)}
+.mail .mb{font-size:12.8px;line-height:1.52;padding:12px 16px;white-space:pre-line}
+.bar{background:var(--navy);color:#fff;border-radius:12px;padding:16px 24px;font-size:15px;display:flex;justify-content:space-between;align-items:center;margin-top:20px}
+.bar a{color:var(--gold);border-color:var(--gold);font-weight:600}
+ol.s{padding-left:20px}ol.s li{font-size:13.4px;line-height:1.5;margin-bottom:7px}
+</style>
+</head>
+<body>
+
+<!-- 1 COVER -->
+<div class="page cover">
+  <div class="grid"></div><div class="band"></div>
+  <div class="k">CALLYPSOTECH · ARALIK 2026</div>
+  <h1>Brodecor <span>×</span> Callypso</h1>
+  <div class="sub">Yurt Dışı Müşteri Kazanımı İçin Ön Çalışma</div>
+  <div class="boxes">
+    <div class="box"><small>ÖNERİLEN BAŞLANGIÇ PAZARI</small><b>Birleşik Krallık<br><span style="font-weight:400;font-size:13px;color:#c9d3e3">alternatif: Suudi Arabistan</span></b></div>
+    <div class="box"><small>ÜRÜN GRUBU</small><b>SPC duvar paneli ve akustik / MDF duvar paneli</b></div>
+    <div class="box"><small>ALICI TİPİ</small><b>Profesyonele satış yapan zemin ve duvar paneli toptancıları</b></div>
+  </div>
+  <div class="by">Hazırlayan: <b>CallypsoTech</b> · E. Serdar Duman Bey'in bilgisine</div>
+  <div class="qr"><img src="qr.svg" alt="QR"><div><small>Tam analiz, 16 firmalık liste, kaynaklar ve görüşme soruları</small><a href="https://brodecor-callypso.vercel.app/">brodecor-callypso.vercel.app</a></div></div>
+  <div class="cf"><span>Bu çalışma kamuya açık kaynaklara dayanır; pazar ve ürün seçimi Brodecor ile birlikte netleşecek bir öneridir. Satış veya sonuç garantisi içermez.</span><span>1 / 6</span></div>
+</div>
+
+<!-- 2 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">02</div><div><div class="kick">Kaynak: brodecor.net, 13 katalog, marka siteleri, LinkedIn · kontrol 07.12.2026</div><h2>Brodecor'u nasıl anladık?</h2></div></div>
+  <div class="g2">
+    <div class="card">
+      <h3>Kaynaklarda yayımlanan bilgiler</h3>
+      <ul class="b">
+        <li><b>9 ürün grubu, 5 marka:</b> NextStep (SPC zemin ve duvar), Nextwall (MDF ve akustik panel), Nextbrick (esnek tuğla ve travertin), Brolux (WPC/PVC cephe, deck, çit), Nextwood (masif meşe ve desenli parke).</li>
+        <li>Site "üretici" diyor; kataloglardaki unvan <b>Brodecor Yapı Malzemeleri Dış Ticaret Ltd. Şti.</b>, tek adres Esenyurt'taki ofis. LinkedIn: "Turkey-based supplier", 11–50 çalışan. <span class="tag rd">ürün bazında rol teyit edilmeli</span></li>
+        <li><b>"67+ ülke"</b> (tarihsiz) ve <b>"2023 itibarıyla 35+ ülke"</b> ifadeleri birlikte yayında. <span class="tag rd">güncel rakam teyit edilmeli</span></li>
+        <li>Kataloglarda <b>TR / FR / EN / AR</b> satış hatları; LinkedIn'de 10–11 Aralık Türkiye–Arap Ülkeleri İş Zirvesi katılımı.</li>
+        <li>Nextwood için LinkedIn'de "yaklaşık 2 hafta" üretim süresi paylaşılmış.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Katalog ve belgeler</h3>
+      <table>
+        <tr><td style="width:44%">SPC duvar paneli</td><td><span class="tag ok">Kaynakta var</span> 2800×965×3 mm, 0,15 mm aşınma katmanı</td></tr>
+        <tr><td>SPC zemin (Hydra Floor)</td><td><span class="tag ok">Kaynakta var</span> 5 mm, 0,30 mm, Class 32</td></tr>
+        <tr><td>MDF / akustik panel</td><td><span class="tag ok">Kaynakta var</span> ölçü ve renkler; ses yutum değeri yok</td></tr>
+        <tr><td>CE / UKCA, EN 14041, yangın sınıfı</td><td><span class="tag rd">Bulunamadı</span></td></tr>
+        <tr><td>ISO, SASO, garanti süresi</td><td><span class="tag rd">Bulunamadı</span></td></tr>
+        <tr><td>Kapasite, MOQ, fiyat, termin</td><td><span class="tag rd">Bulunamadı</span> görüşmede öğrenilecek</td></tr>
+        <tr><td style="border:0">Mermer panelde "B1" yangın sınıfı</td><td style="border:0"><span class="tag bl">Çıkarım</span> standardı belirtilmemiş</td></tr>
+      </table>
+      <div class="src">Kaynaklar: <a href="https://www.brodecor.net/about-us/">Hakkımızda</a> · <a href="https://www.brodecor.net/download/">Download (kataloglar)</a> · <a href="https://www.nextstepspc.com/">nextstepspc.com</a> · <a href="https://www.next-wall.net/about/">next-wall.net</a> · <a href="https://www.linkedin.com/company/brodecor">LinkedIn</a></div>
+    </div>
+  </div>
+</div>
+<div class="foot"><span>Brodecor × Callypso · Ön çalışma · Aralık 2026</span><a href="https://brodecor-callypso.vercel.app/">brodecor-callypso.vercel.app</a><span>2 / 6</span></div></div>
+
+<!-- 3 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">03</div><div><div class="kick">Hipotez · Brodecor'un mevcut pazarlarıyla netleşecek</div><h2>Ürün → alıcı eşleşmesi ve aday pazarlar</h2></div></div>
+  <div class="g2">
+    <div>
+      <table>
+        <tr><th>Ürün grubu</th><th>Alıcı tipi</th><th>Karar verici</th></tr>
+        <tr><td><b>SPC zemin</b></td><td>Zemin toptancısı, perakendeci, uygulayıcı</td><td>Purchasing / Category Manager</td></tr>
+        <tr><td><b>SPC duvar paneli</b></td><td>Banyo/duvar paneli toptancısı, renovasyon, otel fit-out</td><td>Category Manager, Project Manager</td></tr>
+        <tr><td><b>MDF / akustik panel</b></td><td>İç mekân distribütörü, ofis/otel fit-out, iç mimar</td><td>Procurement, Interior Designer</td></tr>
+        <tr><td><b>WPC cephe, deck, çit</b></td><td>Dış mekân distribütörü, villa/resort müteahhidi</td><td>Purchasing, Contracts Manager</td></tr>
+        <tr><td><b>Esnek tuğla / travertin</b></td><td>Cephe kaplama distribütörü, renovasyon, mimar</td><td>Technical Sales, Architect</td></tr>
+        <tr><td style="border:0"><b>Masif meşe (Nextwood)</b></td><td style="border:0">Premium parke showroom, otel, konut geliştirici</td><td style="border:0">Owner / Buyer, Procurement</td></tr>
+      </table>
+      <div class="src">Tek bir "yapı malzemesi alıcısı" listesi yerine her ürün grubu için ayrı arama yapılması önerilir.</div>
+    </div>
+    <div>
+      <table>
+        <tr><th>Pazar</th><th>İthalat 2024*</th><th>Ana tedarikçi</th><th>Türkiye payı</th></tr>
+        <tr style="background:var(--cream)"><td><b>Birleşik Krallık</b></td><td>$488 M</td><td>Çin %42, Belçika %18</td><td>%1,0</td></tr>
+        <tr><td><b>Fransa</b></td><td>$458 M</td><td>Çin %31, Belçika %27</td><td>%0,9</td></tr>
+        <tr><td><b>Suudi Arabistan</b></td><td>$86 M</td><td>Belçika %50, Çin %10</td><td>%0,6</td></tr>
+      </table>
+      <div class="src">* UN Comtrade, HS 3918.10 (vinil zemin/duvar kaplamaları), ülke düzeyinde toplam veri. SPC'nin bu kodda olduğu varsayılmıştır, teyit gerekir.</div>
+      <div class="card" style="margin-top:14px">
+        <h3>Neden önce İngiltere?</h3>
+        <ul class="b">
+          <li>Türkiye'nin bu kodda 3. büyük ihracat pazarı (2024, $7,5 M).</li>
+          <li>Profesyonele satış yapan toptancılar SPC duvar paneli ve akustik paneli zaten aynı gamda satıyor.</li>
+          <li>Fransa (FR satış hattı) ve Suudi Arabistan (AR hattı, otel projeleri) sonraki adaylar.</li>
+          <li>Ön koşul: UKCA/CE ve EN 14041 belgelerinin durumu.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="foot"><span>Brodecor × Callypso · Ön çalışma · Aralık 2026</span><a href="https://brodecor-callypso.vercel.app/">brodecor-callypso.vercel.app</a><span>3 / 6</span></div></div>
+
+<!-- 4 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">04</div><div><div class="kick">16 aday incelendi · tamamı firmanın kendi sitesinden kontrol edildi</div><h2>Potansiyel müşteri örnekleri</h2></div></div>
+  <div class="g5">
+    <div class="fc"><h4>Witch Group</h4><span><span class="tag ok">Yüksek uyum</span></span>
+      <div class="meta">Accrington, Birleşik Krallık · Profesyonele satış yapan zemin toptancısı</div>
+      <p>Sitede "100% Waterproof SPC wall and floor panels", akustik duvar paneli, kompozit cephe ve çit kategorileri.</p><div class="sp"></div>
+      <div class="lb">Brodecor eşleşmesi</div><div class="v">SPC duvar paneli, akustik panel, Brolux</div>
+      <div class="lb">Karar verici</div><div class="v">Purchasing / Buying Manager</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://witchgroup.co.uk/">witchgroup.co.uk</a></div></div>
+    <div class="fc"><h4>Kraus Flooring (QEP Co.UK)</h4><span><span class="tag ok">Yüksek uyum</span></span>
+      <div class="meta">Birleşik Krallık · Zemin ve duvar paneli markası</div>
+      <p>Sitede "Click Vinyl Flooring (SPC)" ve sesi yumuşatan ahşap lamel duvar panelleri.</p><div class="sp"></div>
+      <div class="lb">Brodecor eşleşmesi</div><div class="v">Nextwall akustik panel, SPC zemin</div>
+      <div class="lb">Karar verici</div><div class="v">Sourcing / Product Development</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://www.kraus.co.uk/">kraus.co.uk</a></div></div>
+    <div class="fc"><h4>Wall Decor</h4><span><span class="tag ok">Yüksek uyum</span></span>
+      <div class="meta">Fransa · Duvar kaplama uzmanı online satıcı</div>
+      <p>Akustik lamel panel, SPC mermer duvar paneli, dış cephe tuğla plakası ve kompozit cephe aynı sitede.</p><div class="sp"></div>
+      <div class="lb">Brodecor eşleşmesi</div><div class="v">Dört ürün grubunda birebir</div>
+      <div class="lb">Karar verici</div><div class="v">Fondateur / Responsable achats</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://www.wall-decor.fr/">wall-decor.fr</a></div></div>
+    <div class="fc"><h4>ArchDeco</h4><span><span class="tag ok">Yüksek uyum</span></span>
+      <div class="meta">Suudi Arabistan · Parke ve dekorasyon acentesi (1982)</div>
+      <p>SPC, WPC iç kaplama, WPC paravan/pergola; "newly arrived Turkish parquet" ifadesi sitede.</p><div class="sp"></div>
+      <div class="lb">Brodecor eşleşmesi</div><div class="v">Nextwood masif meşe, Brolux WPC</div>
+      <div class="lb">Karar verici</div><div class="v">Purchasing / General Manager</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://archdeco-gcc.com/en/about-us/">archdeco-gcc.com</a></div></div>
+    <div class="fc"><h4>House of Quality</h4><span><span class="tag ok">Yüksek uyum</span></span>
+      <div class="meta">Riyad, Suudi Arabistan · Dekorasyon tedarik + uygulama</div>
+      <p>SPC parke, Türk parkesi, dış cephe kaplama, WPC zemin ve "tuğla alternatifi" satıyor.</p><div class="sp"></div>
+      <div class="lb">Brodecor eşleşmesi</div><div class="v">Esnek tuğla/travertin, WPC cephe</div>
+      <div class="lb">Karar verici</div><div class="v">Procurement / Owner</div>
+      <div class="lb">Kaynak</div><div class="v"><a href="https://aljawdahstore.com/en/about-us/">aljawdahstore.com</a></div></div>
+  </div>
+  <div class="src" style="margin-top:14px">"Uyum" Callypso'nun eşleşme değerlendirmesidir; satın alma niyeti doğrulanmamıştır, kişi adı ve e-posta derlenmemiştir. Firmaların Brodecor'un mevcut müşterisi olup olmadığı bilinmiyor. STS Flooring, Furlong, SMR ve diğerleri dahil tam liste (16 firma): <a href="https://brodecor-callypso.vercel.app/#s7">brodecor-callypso.vercel.app#s7</a></div>
+</div>
+<div class="foot"><span>Brodecor × Callypso · Ön çalışma · Aralık 2026</span><a href="https://brodecor-callypso.vercel.app/">brodecor-callypso.vercel.app</a><span>4 / 6</span></div></div>
+
+<!-- 5 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">05</div><div><div class="kick">Şeffaf yöntem · konşimento verisi kullanılmadı</div><h2>Alıcıyı nasıl buluyoruz?</h2></div></div>
+  <div class="g2">
+    <div>
+      <div class="card">
+        <h3>Araştırma adımları</h3>
+        <ol class="s">
+          <li><b>Apollo:</b> ülke, sektör ve ürün kelimeleriyle firma listesi; satın alma, kategori ve proje rollerindeki karar vericiler.</li>
+          <li><b>Firma sitesi:</b> Brodecor ürününe karşılık gelen kategori ve satış kanalı doğrulanır.</li>
+          <li><b>LinkedIn ve açık kaynaklar:</b> yeni ürün, yeni kategori, işe alım, fuar gibi satın alma sinyalleri, tarih ve bağlantısıyla.</li>
+          <li><b>Puanlama:</b> ürün uyumu, kanal, ölçek ve sinyal.</li>
+        </ol>
+      </div>
+      <div class="card red" style="margin-top:16px">
+        <h3>Konşimento sorusu</h3>
+        <ul class="b">
+          <li>Bu çalışmada konşimento, gümrük veya firma bazlı sevkiyat kaydı <b>kullanılmadı</b>.</li>
+          <li>Pazar rakamları UN Comtrade'in ülke düzeyindeki istatistikleri; hangi firmanın ne aldığını göstermez.</li>
+          <li>Sevkiyat geçmişine dayalı analiz istenirse ülke ve ürün birlikte tanımlanır, uygun veri sağlayıcısı ayrıca değerlendirilir.</li>
+          <li>Apollo kaydı tek başına iletişim izni anlamına gelmez; ülke mevzuatı ayrıca kontrol edilir.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mail">
+      <div class="mh">TASLAK · İngilizce ilk temas · gönderilmedi · Brodecor onayı gerekir</div>
+      <div class="ms"><b>Subject:</b> SPC wall panels and acoustic slat panels for your trade range</div>
+      <div class="mb">Hi [Name],
+
+I noticed Witch Group already stocks waterproof SPC wall and floor panels and acoustic wall panels for the trade.
+
+Brodecor is an Istanbul-based supplier of interior surfaces. Two of our ranges may fit next to yours:
+– NextStep SPC wall panel, 2800 x 965 x 3 mm, super-matte stone, marble and terrazzo designs
+– Nextwall acoustic panels, MDF slats on acoustic felt, 600 x 2800 mm
+
+Would it be useful if I sent the two catalogues and, if they look relevant, a small sample box?
+
+Best regards,
+[Brodecor contact]</div>
+      <div class="ms" style="border-top:1px solid var(--line);border-bottom:0;font-size:12px;color:var(--mut)"><b>Bilinçli olarak yok:</b> kapasite, fiyat, MOQ, termin, sertifika, ülke sayısı veya sonuç vaadi. Fransızca ve Suudi Arabistan örnekleri web sayfasında.</div>
+    </div>
+  </div>
+</div>
+<div class="foot"><span>Brodecor × Callypso · Ön çalışma · Aralık 2026</span><a href="https://brodecor-callypso.vercel.app/">brodecor-callypso.vercel.app</a><span>5 / 6</span></div></div>
+
+<!-- 6 -->
+<div class="page"><div class="rail"></div><div class="in">
+  <div class="hd"><div class="num">06</div><div><div class="kick">Garanti edilmiş sonuç içermez</div><h2>Pilot ve sonraki adım</h2></div></div>
+  <div class="g3">
+    <div class="card">
+      <h3>Önerilen pilot (4–6 hafta)</h3>
+      <ol class="s">
+        <li><b>Başlangıç:</b> Brodecor tek pazar, tek kanal ve 1–2 ürün grubu seçer; hariç tutma listesi ve belgeler paylaşılır.</li>
+        <li><b>Araştırma:</b> Apollo + web doğrulamasıyla aday listesi, karar verici ve sinyal kaydı.</li>
+        <li><b>Temas:</b> Brodecor onaylı kişiselleştirilmiş mesaj ve takipler; gelen talepler sınıflandırılır.</li>
+        <li><b>Değerlendirme:</b> Sonuç raporu; devam, değiştir veya durdur kararı.</li>
+      </ol>
+      <div class="src">Callypso Export Agent'ta mesaj, fiyat, stok, termin ve belge beyanları insan onayından geçer.</div>
+    </div>
+    <div class="card">
+      <h3>Ölçülebilecek göstergeler</h3>
+      <ul class="b">
+        <li>Kriterleri karşılayan doğrulanmış firma sayısı</li>
+        <li>Doğrulanmış karar vericiye ulaşma oranı</li>
+        <li>Kaynakla doğrulanan satın alma sinyali</li>
+        <li>Yanıt ve olumlu yanıt sayısı</li>
+        <li>Katalog / numune / teklif talebi sayısı</li>
+        <li>Numune ve teklif sonrası zamanında takip oranı</li>
+      </ul>
+      <div class="src">Hedef sayı verilmemiştir; Brodecor'un bugünkü verisi öğrenildikten sonra birlikte belirlenir.</div>
+    </div>
+    <div class="card red">
+      <h3>Brodecor'dan öğrenilecekler</h3>
+      <ul class="b">
+        <li>Öncelikli ürün grupları</li>
+        <li>Mevcut ihracat pazarları ve hedef ülkeler</li>
+        <li>Öncelikli kanal: distribütör, proje, perakende</li>
+        <li>Ürün bazında üretici / marka / tedarikçi rolü</li>
+        <li>MOQ, numune, kapasite, termin, teknik belgeler</li>
+        <li>Hariç tutulacak pazar ve firmalar</li>
+        <li>Talep, numune ve teklif takibinin yönetimi</li>
+        <li>Pilotun başarılı sayılacağı çıktı</li>
+      </ul>
+    </div>
+  </div>
+  <div class="bar"><span><b>Sonraki adım:</b> 30 dakikalık görüşmede bu 8 konuyu netleştirip pilot pazarını ve ürün grubunu birlikte seçmek.</span><a href="https://brodecor-callypso.vercel.app/">brodecor-callypso.vercel.app</a></div>
+</div>
+<div class="foot"><span>Brodecor × Callypso · Ön çalışma · Aralık 2026</span><a href="https://brodecor-callypso.vercel.app/">brodecor-callypso.vercel.app</a><span>6 / 6</span></div></div>
+
+</body>
+</html>
