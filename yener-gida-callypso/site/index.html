@@ -1,0 +1,1896 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yener Gıda × Callypso — HS 33029090 İhracat Müşteri Analizi</title><style>:root{--ink:#1d2433;--muted:#5d6678;--line:#e3e6ec;--bg:#fbfaf7;--navy:#1f3352;--accent:#8a5a9e;--ok:#2f7a4f;--warn:#a5641c;--bad:#a23b3b;--soft:#f2efe8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--navy)}
+header.hero{background:var(--navy);color:#fff;padding:52px 0 40px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.hero h1{font-family:Georgia,serif;font-weight:400;font-size:38px;line-height:1.15;margin:10px 0 14px}
+.hero p{max-width:780px;opacity:.9;margin:0}.meta{margin-top:20px;font-size:13px;opacity:.8}.meta a{color:#fff}
+nav.toc{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:2px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav.toc a{white-space:nowrap;text-decoration:none;font-size:13px;color:var(--muted);padding:5px 9px;border-radius:6px}
+nav.toc a:hover{background:var(--soft);color:var(--ink)}
+main h1{display:none}
+h2{font-family:Georgia,serif;font-weight:400;font-size:27px;margin:46px 0 10px;padding-top:8px;border-top:1px solid var(--line);scroll-margin-top:56px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:56px}
+blockquote{margin:14px 0;padding:12px 18px;background:#fff;border-left:4px solid var(--accent);border-radius:0 8px 8px 0}
+blockquote p{margin:6px 0}
+h3+p+blockquote,p+blockquote{font-size:15px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:12px 0;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;font-size:13px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:99px;vertical-align:middle;white-space:nowrap}
+.t-ver{background:#e4f1e9;color:var(--ok)}.t-rec{background:#e7ecf5;color:var(--navy)}.t-asm{background:#f8ecdc;color:var(--warn)}.t-gap{background:#f6e3e3;color:var(--bad)}
+hr{display:none}code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:13px}
+footer{margin-top:50px;padding:28px 24px 50px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media print{nav.toc{display:none}}
+</style></head>
+<body><header class="hero"><div class="wrap"><div class="eyebrow">Callypso · HS 33029090 örnek çalışma</div>
+<h1>Yener Gıda için yurt dışı alıcı araştırması</h1>
+<p>Koku verici karışımlar (HS 33029090) için pazar analizi, resmi kaynaklarla doğrulanmış 16 potansiyel alıcı, karar vericiler, satın alma sinyalleri, ilk temas taslakları ve 30 günlük pilot önerisi.</p>
+<div class="meta">Araştırma tarihi: 9 Aralık 2026 · Hedef pazarlar ve firmalar Yener Gıda onayı bekleyen önerilerdir · İndir: <a href="Yener_Gida_HS33029090_Ihracat_Musteri_Analizi.md">Markdown analiz</a> · <a href="Yener_Gida_HS33029090_Potansiyel_Musteriler.csv">Potansiyel müşteriler (CSV)</a></div></div></header>
+<nav class="toc"><div class="wrap"><a href="#1-yonetici-ozeti">1 Özet</a><a href="#2-yener-gda-sirket-ve-urun-analizi">2 Yener Gıda</a><a href="#3-33029090-hs-kodu-kapsam">3 HS kodu</a><a href="#4-uluslararas-ithalat-ve-pazar-analizi">4 Pazar verisi</a><a href="#5-en-uygun-uc-hedef-pazar-oneri">5 3 hedef pazar</a><a href="#6-ideal-musteri-profilleri">6 Alıcı profilleri</a><a href="#7-apollo-ve-apify-arastrma-metodolojisi">7 Yöntem</a><a href="#8-potansiyel-musteri-listesi-16-firma">8 16 firma</a><a href="#9-karar-verici-ve-iletisim-bilgileri">9 Karar vericiler</a><a href="#10-satn-alma-sinyalleri">10 Sinyaller</a><a href="#11-potansiyel-musteri-puanlama-tablosu">11 Puanlama</a><a href="#12-en-uygun-bes-firmann-detayl-analizi">12 İlk 5 firma</a><a href="#13-kisisellestirilmis-ilk-temas-ve-takip-e-postalar">13 E-postalar</a><a href="#14-callypso-export-agent-sisteminin-yener-gdaya-uyarlanmas">14 Callypso uyarlaması</a><a href="#15-teknik-ve-ticari-gereksinimler">15 Gereksinimler</a><a href="#16-ilk-toplantda-sorulacak-sorular-8">16 Sorular</a><a href="#17-30-gunluk-pilot-calsma-onerisi-oneri">17 Pilot</a><a href="#18-sonuc-ve-onerilen-sonraki-admlar">18 Sonraki adımlar</a><a href="#19-kaynakca-ve-arastrma-tarihleri">19 Kaynaklar</a></div></nav>
+<main class="wrap"><h1 id="yener-gda-callypso-hs-33029090-ihracat-musteri-bulma-on-analizi">Yener Gıda × Callypso — HS 33029090 İhracat Müşteri Bulma Ön Analizi</h1>
+<p><strong>Hazırlayan:</strong> Callypso · <strong>Muhatap:</strong> Serhan Şen, Yener Gıda ve Endüstriyel Kimya San. ve Tic. A.Ş.
+<strong>Araştırma tarihi:</strong> 9 Aralık 2026 · <strong>Durum:</strong> Ön çalışma. Hedef pazarlar ve firma listesi Yener Gıda'nın onayını bekleyen önerilerdir.</p>
+<blockquote>
+<p><strong>Etiketler:</strong> <strong><span class="tag t-ver">Doğrulandı</span></strong> kaynakta açıkça yazan bilgi · <strong><span class="tag t-asm">Çıkarım</span></strong> kaynaktan yapılan yorum, teyit edilmeli · <strong><span class="tag t-rec">Öneri</span></strong> Callypso'nun önerisi · <strong><span class="tag t-gap">Teyit</span></strong> Yener Gıda'dan öğrenilmesi gereken bilgi</p>
+</blockquote>
+<hr />
+<h2 id="1-yonetici-ozeti">1. Yönetici özeti</h2>
+<ul>
+<li><strong>Ürün eşleşmesi:</strong> Yener Gıda'nın sitesinde 33029090 kapsamına girebilecek ürün grubu, <strong>Firmenich esansları</strong> (parfüm, kişisel bakım, ev bakım ve deterjan için koku verici karışımlar) olarak görünüyor <span class="tag t-ver">Doğrulandı</span>. Yener bu ürünleri üretmiyor, tedarik ediyor ve teknik destek veriyor <span class="tag t-ver">Doğrulandı</span>. Gıda aromaları ayrı bir koddadır (3302.10) ve bu çalışmanın dışındadır.</li>
+<li><strong>En kritik konu ticari yetki:</strong> Firmenich esanslarını Türkiye dışında satma yetkisinin olup olmadığı tüm çalışmanın ön koşuludur <span class="tag t-gap">Teyit</span>. Firmenich (2023'ten beri dsm-firmenich) Orta Doğu'da kendi yapısıyla da çalışıyor olabilir. Pilotu başlatmadan önce yetkili ülkeler netleşmelidir.</li>
+<li><strong>Pazar:</strong> 330290 dünya ithalatı büyüyor. Türkiye'nin bu alt başlıktaki ihracatı <strong>172,7 milyon $ (2023) → 304,6 milyon $ (2025)</strong>. Türk ihracatı en çok BAE, İran, Mısır, Rusya, Ürdün, Cezayir ve Irak'a gidiyor (UN Comtrade).</li>
+<li><strong>Önerilen üç hedef pazar <span class="tag t-rec">Öneri</span>:</strong> <strong>Irak</strong> (Kürdistan Bölgesi öncelikli), <strong>Mısır</strong>, <strong>Suudi Arabistan</strong>. Gerekçe: Türk tedarikçilerin zaten güçlü olduğu (Mısır'da 2., Irak'ta 2. tedarikçi) veya hızla büyüyen (Suudi Arabistan, 2023–2025 +%71) pazarlar. Yerel deterjan ve kişisel bakım üreticisi sayısı yüksek. Yener'in Gaziantep deposu ve Tuzla Serbest Bölge deposu da bu pazarlara erişimi kolaylaştırıyor.</li>
+<li><strong>Potansiyel müşteriler:</strong> Resmi siteleri kontrol edilmiş <strong>16 üretici veya distribütör</strong> listelendi (Irak 3, Suudi Arabistan 7, Mısır 6). Bunlar <strong>doğrulanmış ithalatçı değil</strong>, ürün uyumuna göre belirlenmiş potansiyel alıcılardır. Firma bazlı gümrük kaydına erişilmedi.</li>
+<li><strong>Öncelikli 5 firma:</strong> Kachlan Group (Mısır, 85), Al Marmara / Madar Group Irak (Irak, 83), SIDCO (Suudi Arabistan, 80), Vernal Cosmetics &amp; Detergents (Mısır, 76), Kazan for Detergents &amp; Cosmetics (Mısır, 74).</li>
+<li><strong>Callypso'nun rolü:</strong> HS kodu ile başlayan araştırmayı firma, karar verici ve satın alma sinyaline indirmek, kişiselleştirilmiş ilk temas taslağı hazırlamak, numune, teknik föy ve teklif takibini insan onayıyla yürütmek. Demo uygulamasında hazır olan ve geliştirme gerektiren özellikler 14. bölümde ayrı ayrı gösterildi.</li>
+</ul>
+<hr />
+<h2 id="2-yener-gda-sirket-ve-urun-analizi">2. Yener Gıda şirket ve ürün analizi</h2>
+<h3 id="21-dogrulanms-bilgiler">2.1 Doğrulanmış bilgiler</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Başlık</th>
+<th>Bilgi</th>
+<th>Kaynak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kuruluş ve yapı</td>
+<td><span class="tag t-ver">Doğrulandı</span> 2003'te kurulmuş aile şirketi. Gıda, ilaç ve kozmetik endüstrilerinde kullanılan aroma, esans, renklendirici, maya ekstraktı, tatlandırıcı, vitamin-mineral karışımı, çay-kahve ekstraktı, laktoz ve stabilizör sistemleri "yurt içi ve yurt dışında bulunan üretici firmalara" tedarik ediyor ve teknik destek veriyor.</td>
+<td><a href="https://www.yenergida.com/tr-TR/Kurumsal/2/0" target="_blank" rel="noopener">Kurumsal</a></td>
+</tr>
+<tr>
+<td>İş modeli</td>
+<td><span class="tag t-ver">Doğrulandı</span> "Hammaddelerin satış, pazarlama ve dağıtımını yapan bir şirket". Üretici değil, tedarikçi ve teknik destek sağlayıcı.</td>
+<td><a href="https://www.yenergida.com/tr-TR/Servisler/3/0" target="_blank" rel="noopener">Servisler</a></td>
+</tr>
+<tr>
+<td>Kozmetik portföyü</td>
+<td><span class="tag t-ver">Doğrulandı</span> Parfüm, kişisel bakım, ev bakım ve deterjan için esans ve yardımcı hammaddeler. "Uzun süreli koku ömrü, sürekli koku yayılım etkisi ve kötü koku giderimi" sağlayan ürünler ve "özel kapsül esans teknolojileri". Esanslarda <strong>Firmenich</strong> desteği. Gliserin ve Omya kalsiyum karbonat.</td>
+<td><a href="https://www.yenergida.com/tr-TR/Kozmetik/9/0" target="_blank" rel="noopener">Kozmetik</a></td>
+</tr>
+<tr>
+<td>Temsil edilen markalar</td>
+<td><span class="tag t-ver">Doğrulandı</span> İngilizce ana sayfada: Firmenich, yenCol (Yener'in 2017'de oluşturduğu gıda boyası markası), Lallemand, HSWT, Omya, Glanbia, Finlays, Alpha Nutrition. Gıda sayfasında ayrıca Biospringer.</td>
+<td><a href="https://www.yenergida.com/en-US/HomePage" target="_blank" rel="noopener">EN ana sayfa</a> · <a href="https://www.yenergida.com/tr-TR/Gida/7/0" target="_blank" rel="noopener">Gıda</a></td>
+</tr>
+<tr>
+<td>Laboratuvar</td>
+<td><span class="tag t-ver">Doğrulandı</span> Gıda-ilaç ve kozmetik için <strong>birbirinden bağımsız iki uygulama laboratuvarı</strong>. Kozmetik uygulamaları: parfüm, kişisel bakım, ev bakımı ve deterjan. Numune ve son ürün taleplerini hazırlıyor, müşterilerin Ar-Ge çalışmalarına destek veriyor.</td>
+<td><a href="https://www.yenergida.com/tr-TR/uygulama-ve-formul-gelistirme-laboratuvari/3/28/0" target="_blank" rel="noopener">Uygulama ve Formül Geliştirme Laboratuvarı</a></td>
+</tr>
+<tr>
+<td>Lojistik</td>
+<td><span class="tag t-ver">Doğrulandı</span> Pendik (İstanbul), Şehitkamil (Gaziantep), Karaman ve <strong>Tuzla Serbest Bölge</strong> depoları. Serbest Bölge deposu "yurt dışında bulunan müşterilerimiz için daha uygun bir tedarik imkânı" olarak tanımlanmış. Kendi sevkiyat araçları var.</td>
+<td><a href="https://www.yenergida.com/tr-TR/lojistik/58/0" target="_blank" rel="noopener">Lojistik</a></td>
+</tr>
+<tr>
+<td>Kalite</td>
+<td><span class="tag t-ver">Doğrulandı</span> ISO 9001:2015 çerçevesinde çalıştığı belirtiliyor.</td>
+<td><a href="https://www.yenergida.com/tr-TR/Kurumsal/2/0" target="_blank" rel="noopener">Kurumsal</a></td>
+</tr>
+<tr>
+<td>Göstergeler</td>
+<td><span class="tag t-ver">Doğrulandı</span> Kurumsal sayfadaki sayaçlar: kuruluş 2003, %10 yıllık büyüme, 28 çalışan, 550+ aktif müşteri. Sayaçların güncelleme tarihi yok.</td>
+<td>Kurumsal sayfa HTML'indeki sayaç değerleri</td>
+</tr>
+<tr>
+<td>İletişim</td>
+<td><span class="tag t-ver">Doğrulandı</span> Merkez: Mesa Koz, Atatürk Cd. No:69, Erenköy/İstanbul · +90 216 355 09 50 · info@yenergida.com · LinkedIn şirket sayfası mevcut.</td>
+<td><a href="https://www.yenergida.com/tr-TR/merkez-ofis/5/31" target="_blank" rel="noopener">Merkez ofis</a> · <a href="https://tr.linkedin.com/company/yener-gida-ve-endistriyel-kimya-san-ve-tic-a-s" target="_blank" rel="noopener">LinkedIn</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="22-ckarmlar">2.2 Çıkarımlar</h3>
+<ul>
+<li><strong><span class="tag t-asm">Çıkarım</span></strong> Yener Gıda, Firmenich'in Türkiye'deki dağıtım kanallarından biri gibi görünüyor. Sözleşmenin kapsamı (ülke, müşteri segmenti, ürün listesi) sitede yazmıyor ve ihracat için belirleyici.</li>
+<li><strong><span class="tag t-asm">Çıkarım</span></strong> Tuzla Serbest Bölge deposu, yurt dışı müşterilere zaten satış yapıldığını gösteriyor. Hangi ülkelere ve hangi ürün gruplarında satış yapıldığı yayımlanmamış.</li>
+<li><strong><span class="tag t-asm">Çıkarım</span></strong> Kozmetik uygulama laboratuvarı, rakip distribütörlerden ayrışmak için en güçlü argüman: alıcı, sadece esans değil, kendi ürün tabanında (şampuan, deterjan, oda kokusu) test edilmiş öneri alabilir.</li>
+<li><strong><span class="tag t-asm">Çıkarım</span></strong> Gaziantep deposu, Kuzey Irak ve Orta Doğu sevkiyatları için coğrafi bir avantaj sağlıyor.</li>
+<li><strong><span class="tag t-rec">Not</span></strong> Üçüncü taraf bir profil sitesi (RocketReach) 16 çalışan gösteriyor. Yener'in sayacı ise 28 diyor. Resmi kaynak olarak Yener'in sitesi esas alındı.</li>
+</ul>
+<h3 id="23-yener-gdadan-teyit-edilecek-bilgiler">2.3 Yener Gıda'dan teyit edilecek bilgiler</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Konu</th>
+<th>Neden önemli</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tag t-gap">Teyit</span> Firmenich ürünlerinde ihracat yetkisi ve izinli ülkeler</td>
+<td>Hedef pazar listesi tamamen buna bağlı.</td>
+</tr>
+<tr>
+<td><span class="tag t-gap">Teyit</span> 33029090 kapsamında hangi ürünlerin ihraç edileceği (Firmenich hazır esansları, Yener'in kendi karışımları, başka tedarikçiler)</td>
+<td>Başka tedarikçi ya da Yener'in kendi karışımları varsa yetki sorunu azalır.</td>
+</tr>
+<tr>
+<td><span class="tag t-gap">Teyit</span> Mevcut ihracat ülkeleri ve müşteriler</td>
+<td>Mevcut müşterilere soğuk temas atılmasını önler. Hariç tutma listesi gerekir.</td>
+</tr>
+<tr>
+<td><span class="tag t-gap">Teyit</span> MOQ, ambalaj (kg/varil), numune politikası, termin</td>
+<td>Alıcının ilk yanıttan sonra soracağı bilgiler.</td>
+</tr>
+<tr>
+<td><span class="tag t-gap">Teyit</span> Her ürün için IFRA sertifikası, SDS (GHS), alerjen beyanı, COA hazır mı ve hangi dillerde</td>
+<td>Teknik föy ve numune akışının temeli.</td>
+</tr>
+<tr>
+<td><span class="tag t-gap">Teyit</span> Fiyat listesi, Incoterms, ödeme koşulları</td>
+<td>Teklif taslağı ancak onaylı verilerle hazırlanır.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="3-33029090-hs-kodu-kapsam">3. 33029090 HS kodu kapsamı</h2>
+<h3 id="31-kod-hiyerarsisi">3.1 Kod hiyerarşisi</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Seviye</th>
+<th>Kod</th>
+<th>Tanım</th>
+<th>Kaynak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pozisyon (HS 4)</td>
+<td>3302</td>
+<td>Koku verici maddelerin karışımları ve bu maddelerden birinin veya birkaçının esasını teşkil ettiği karışımlar (alkollü solüsyonlar dahil); sanayide hammadde olarak kullanılan bu tür karışımlar; içeceklerin imalatında kullanılan diğer müstahzarlar</td>
+<td><a href="https://www.trade-tariff.service.gov.uk/headings/3302" target="_blank" rel="noopener">UK Trade Tariff 3302</a></td>
+</tr>
+<tr>
+<td>Alt pozisyon (HS 6, uluslararası)</td>
+<td>3302.10</td>
+<td>Gıda veya içecek sanayiinde kullanılan türden</td>
+<td>aynı</td>
+</tr>
+<tr>
+<td>Alt pozisyon (HS 6, uluslararası)</td>
+<td><strong>3302.90</strong></td>
+<td><strong>Diğerleri</strong> (gıda ve içecek dışı kullanım). UN Comtrade tanımı: "Odoriferous substances and mixtures; used as raw materials in industries other than the food or drink industries"</td>
+<td>aynı · <a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&amp;partnerCode=0&amp;cmdCode=330290&amp;flowCode=M" target="_blank" rel="noopener">UN Comtrade API</a></td>
+</tr>
+<tr>
+<td>AB CN (8 hane)</td>
+<td>3302 90 10</td>
+<td>Alkollü solüsyonlar</td>
+<td><a href="https://www.trade-tariff.service.gov.uk/headings/3302" target="_blank" rel="noopener">UK Trade Tariff</a> (UK tarifesi CN yapısını izliyor) · <a href="https://tullikoodit.fi/en/3302909000/mixtures-of-odoriferous-substances-and-other" target="_blank" rel="noopener">Tullikoodit (AB TARIC)</a></td>
+</tr>
+<tr>
+<td>AB CN (8 hane)</td>
+<td><strong>3302 90 90</strong></td>
+<td><strong>Diğerleri</strong> (alkollü solüsyon olmayanlar)</td>
+<td>aynı</td>
+</tr>
+<tr>
+<td>Türkiye GTİP (12 hane)</td>
+<td><strong>3302.90.90.00.00</strong></td>
+<td>"Diğerleri"</td>
+<td><a href="https://www.ithalatihracat.biz/?pnum=4466" target="_blank" rel="noopener">Türk 12 haneli tarife cetveli, Fasıl 33</a> — resmi Türk Gümrük Tarife Cetveli'nden teyit edilmeli</td>
+</tr>
+<tr>
+<td>ABD HTS</td>
+<td>3302.90.10 / 3302.90.20</td>
+<td>Alkol içermeyen veya ağırlıkça %10'dan az alkol içeren / %10'dan fazla alkol içeren. Her ikisinin altında "parfüm bazı olarak kullanıma hazır parfüm yağı karışımları" ayrımı var. <strong>ABD'de 3302.90.90 kodu yoktur.</strong> Genel gümrük vergisi: Free.</td>
+<td><a href="https://hts.usitc.gov/" target="_blank" rel="noopener">USITC HTS</a></td>
+</tr>
+<tr>
+<td>Birleşik Krallık</td>
+<td>3302 90 90 00</td>
+<td>Üçüncü ülke gümrük vergisi %0,00</td>
+<td><a href="https://www.trade-tariff.service.gov.uk/commodities/3302909000" target="_blank" rel="noopener">UK Trade Tariff 3302909000</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Not:</strong> 33029090 kodu AB ve Türkiye tarifesindeki 8 haneli karşılıktır. Uluslararası karşılaştırmalar yalnızca 6 haneli <strong>330290</strong> ile yapılabilir. Bu dokümandaki ticaret istatistikleri 330290 düzeyindedir ve <strong>33029090'ın kesin hacmi olarak okunmamalıdır</strong>. 330290, alkollü solüsyonları (3302.90.10) da içerir.</p>
+<h3 id="32-kapsama-giren-ve-girmeyen-urunler">3.2 Kapsama giren ve girmeyen ürünler</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Kapsamda (330290 / 33029090)</th>
+<th>Kapsam dışında</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kozmetik, kişisel bakım, sabun, deterjan, ev bakım, oda kokusu, mum ve endüstriyel uygulamalar için koku verici karışımlar (fragrance compounds, parfüm bazları)</td>
+<td><strong>3302.10:</strong> Gıda ve içecek aromaları (Yener'in Firmenich aromaları, Durarome, TasteGEM vb. → bu kodda)</td>
+</tr>
+<tr>
+<td>Alkollü olmayan, hammadde olarak satılan esans karışımları (33029090)</td>
+<td><strong>3301:</strong> Uçucu yağlar (tek bir bitkiden elde edilen esansiyel yağlar), rezinoidler</td>
+</tr>
+<tr>
+<td>Kapsüllü koku teknolojileri, koku verici karışım olarak sınıflanıyorsa [Teyit: ürün bazında]</td>
+<td><strong>3303:</strong> Parfüm ve tuvalet suları (son tüketici ürünü)</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>3307.41 / 3307.49:</strong> Oda kokusu ve buhur gibi hazır ürünler</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>2905–2932:</strong> Tek bir kimyasal yapıda koku verici madde (aroma kimyasalı)</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>3302.90.10:</strong> Alkollü solüsyonlar (AB/TR'de ayrı 8 haneli kod)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong><span class="tag t-gap">Teyit</span></strong> Kesin sınıflandırma ürün bileşimine (alkol oranı, tek madde veya karışım, kullanım amacı) bağlıdır. Ağız bakım ürünlerinde kullanılan nane aromaları gibi sınırdaki ürünler için Yener'in gümrük müşavirinin görüşü alınmalıdır.</p>
+<h3 id="33-yener-gda-portfoyundeki-olas-33029090-urunleri">3.3 Yener Gıda portföyündeki olası 33029090 ürünleri</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Ürün grubu</th>
+<th>Kaynak</th>
+<th>Durum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parfüm uygulamaları için Firmenich esansları</td>
+<td><a href="https://www.yenergida.com/tr-TR/Kozmetik/9/0" target="_blank" rel="noopener">Kozmetik</a></td>
+<td><span class="tag t-ver">Doğrulandı</span> portföyde. <span class="tag t-gap">Teyit</span> alkol içeriği ve ihracat yetkisi</td>
+</tr>
+<tr>
+<td>Kişisel bakım (şampuan, duş jeli, sabun) esansları</td>
+<td>aynı</td>
+<td><span class="tag t-ver">Doğrulandı</span> portföyde</td>
+</tr>
+<tr>
+<td>Ev bakım ve deterjan esansları (kötü koku giderici, uzun süreli koku)</td>
+<td>aynı</td>
+<td><span class="tag t-ver">Doğrulandı</span> portföyde</td>
+</tr>
+<tr>
+<td>Kapsül esans teknolojileri</td>
+<td>aynı</td>
+<td><span class="tag t-ver">Doğrulandı</span> portföyde. <span class="tag t-gap">Teyit</span> HS sınıflandırması</td>
+</tr>
+<tr>
+<td>Gliserin, kalsiyum karbonat</td>
+<td>aynı</td>
+<td><strong>Kapsam dışı</strong> (Fasıl 15/29 ve 28/25)</td>
+</tr>
+<tr>
+<td>Firmenich gıda aromaları</td>
+<td><a href="https://www.yenergida.com/tr-TR/Gida/7/0" target="_blank" rel="noopener">Gıda</a></td>
+<td><strong>Kapsam dışı</strong> (3302.10)</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="4-uluslararas-ithalat-ve-pazar-analizi">4. Uluslararası ithalat ve pazar analizi</h2>
+<p><strong>Kaynak:</strong> UN Comtrade (genel önizleme API'si), HS 330290, yıllık, ABD doları, CIF ithalat değerleri. Veriler 9 Aralık 2026'da çekildi. 2025 yılı, raporlayan ülkeler için tamamlanmış son yıldır.</p>
+<h3 id="41-dunyann-en-buyuk-15-ithalatcs-hs-330290">4.1 Dünyanın en büyük 15 ithalatçısı (HS 330290)</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: right;">#</th>
+<th>Ülke</th>
+<th style="text-align: right;">2023 (mn $)</th>
+<th style="text-align: right;">2024 (mn $)</th>
+<th style="text-align: right;">2025 (mn $)</th>
+<th style="text-align: right;">Büyüme 2023→2025</th>
+<th style="text-align: right;">Miktar 2025 (ton)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>Fransa</td>
+<td style="text-align: right;">1.782,6</td>
+<td style="text-align: right;">1.843,3</td>
+<td style="text-align: right;">1.967,7</td>
+<td style="text-align: right;">+10,4%</td>
+<td style="text-align: right;">64.841</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>İspanya</td>
+<td style="text-align: right;">465,0</td>
+<td style="text-align: right;">509,9</td>
+<td style="text-align: right;">584,0</td>
+<td style="text-align: right;">+25,6%</td>
+<td style="text-align: right;">23.240</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>İtalya</td>
+<td style="text-align: right;">459,0</td>
+<td style="text-align: right;">487,8</td>
+<td style="text-align: right;">497,5</td>
+<td style="text-align: right;">+8,4%</td>
+<td style="text-align: right;">25.049</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>Almanya</td>
+<td style="text-align: right;">439,1</td>
+<td style="text-align: right;">449,8</td>
+<td style="text-align: right;">456,3</td>
+<td style="text-align: right;">+3,9%</td>
+<td style="text-align: right;">21.902</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>Endonezya</td>
+<td style="text-align: right;">317,6</td>
+<td style="text-align: right;">390,5</td>
+<td style="text-align: right;">422,9</td>
+<td style="text-align: right;">+33,2%</td>
+<td style="text-align: right;">raporlanmamış</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>Tayland</td>
+<td style="text-align: right;">354,8</td>
+<td style="text-align: right;">406,5</td>
+<td style="text-align: right;">405,2</td>
+<td style="text-align: right;">+14,2%</td>
+<td style="text-align: right;">21.172</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td><strong>Suudi Arabistan</strong></td>
+<td style="text-align: right;">230,6</td>
+<td style="text-align: right;">348,7</td>
+<td style="text-align: right;">394,9</td>
+<td style="text-align: right;"><strong>+71,3%</strong></td>
+<td style="text-align: right;">9.906</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>Meksika</td>
+<td style="text-align: right;">405,7</td>
+<td style="text-align: right;">396,5</td>
+<td style="text-align: right;">382,9</td>
+<td style="text-align: right;">−5,6%</td>
+<td style="text-align: right;">20.502</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td>Polonya</td>
+<td style="text-align: right;">263,1</td>
+<td style="text-align: right;">279,6</td>
+<td style="text-align: right;">302,0</td>
+<td style="text-align: right;">+14,8%</td>
+<td style="text-align: right;">14.388</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>Türkiye</td>
+<td style="text-align: right;">252,9</td>
+<td style="text-align: right;">223,5</td>
+<td style="text-align: right;">265,4</td>
+<td style="text-align: right;">+4,9%</td>
+<td style="text-align: right;">15.172</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td>Birleşik Krallık</td>
+<td style="text-align: right;">225,9</td>
+<td style="text-align: right;">248,7</td>
+<td style="text-align: right;">256,0</td>
+<td style="text-align: right;">+13,3%</td>
+<td style="text-align: right;">15.581</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td>Filipinler</td>
+<td style="text-align: right;">204,4</td>
+<td style="text-align: right;">219,8</td>
+<td style="text-align: right;">217,4</td>
+<td style="text-align: right;">+6,4%</td>
+<td style="text-align: right;">15.114</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td>Japonya</td>
+<td style="text-align: right;">184,0</td>
+<td style="text-align: right;">192,1</td>
+<td style="text-align: right;">201,0</td>
+<td style="text-align: right;">+9,3%</td>
+<td style="text-align: right;">10.197</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td>Çin</td>
+<td style="text-align: right;">175,5</td>
+<td style="text-align: right;">195,0</td>
+<td style="text-align: right;">193,8</td>
+<td style="text-align: right;">+10,5%</td>
+<td style="text-align: right;">10.703</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td>ABD</td>
+<td style="text-align: right;">148,4</td>
+<td style="text-align: right;">187,2</td>
+<td style="text-align: right;">192,2</td>
+<td style="text-align: right;">+29,5%</td>
+<td style="text-align: right;">8.297</td>
+</tr>
+</tbody>
+</table></div>
+<p>Kaynak sorgusu: <a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&amp;partnerCode=0&amp;cmdCode=330290&amp;flowCode=M" target="_blank" rel="noopener">UN Comtrade 330290 ithalat, 2025</a> (2023 ve 2024 için <code>period</code> değiştirilerek).</p>
+<p><strong>Önemli notlar:</strong>
+- <strong>BAE</strong> 2023'te 562,4 milyon $ ile ilk üçe girecek büyüklükteydi, ancak 2024 ve 2025 verisini raporlamadı. <strong>Irak</strong> bu kodda ithalat raporlamıyor. Bu iki pazar için ihracatçı ülkelerin beyanları (ayna veri) kullanıldı.
+- Fransa, İsviçre, Almanya ve İspanya'nın yüksek ithalatı, büyük esans evlerinin kendi üretim ve dağıtım ağlarındaki şirket içi ticareti de yansıtır. Bu pazarlarda bir Türk distribütörünün erişimi sınırlıdır.</p>
+<h3 id="42-turkiyenin-330290-ihracat-ve-baslca-alclar">4.2 Türkiye'nin 330290 ihracatı ve başlıca alıcıları</h3>
+<p>Türkiye'nin beyanı (UN Comtrade, ihracat, milyon $):</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Pazar</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">2024</th>
+<th style="text-align: right;">2025</th>
+<th>Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dünya toplamı</strong></td>
+<td style="text-align: right;"><strong>172,7</strong></td>
+<td style="text-align: right;"><strong>206,6</strong></td>
+<td style="text-align: right;"><strong>304,6</strong></td>
+<td>2025'te 13.429 ton</td>
+</tr>
+<tr>
+<td>BAE</td>
+<td style="text-align: right;">42,0</td>
+<td style="text-align: right;">57,6</td>
+<td style="text-align: right;">78,1</td>
+<td>Bölgesel dağıtım merkezi, yeniden ihracat</td>
+</tr>
+<tr>
+<td>İran</td>
+<td style="text-align: right;">17,5</td>
+<td style="text-align: right;">23,8</td>
+<td style="text-align: right;">32,2</td>
+<td>Yaptırım riski, hedef dışı</td>
+</tr>
+<tr>
+<td><strong>Mısır</strong></td>
+<td style="text-align: right;">3,0</td>
+<td style="text-align: right;">5,7</td>
+<td style="text-align: right;"><strong>21,2</strong></td>
+<td>2 yılda ~7 kat</td>
+</tr>
+<tr>
+<td>Rusya</td>
+<td style="text-align: right;">8,6</td>
+<td style="text-align: right;">8,5</td>
+<td style="text-align: right;">17,9</td>
+<td>Yaptırım ve ödeme riski, hedef dışı</td>
+</tr>
+<tr>
+<td>Ürdün</td>
+<td style="text-align: right;">0,8</td>
+<td style="text-align: right;">3,6</td>
+<td style="text-align: right;">17,2</td>
+<td></td>
+</tr>
+<tr>
+<td>Cezayir</td>
+<td style="text-align: right;">7,3</td>
+<td style="text-align: right;">9,7</td>
+<td style="text-align: right;">15,5</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Irak</strong></td>
+<td style="text-align: right;">4,9</td>
+<td style="text-align: right;">9,6</td>
+<td style="text-align: right;"><strong>10,3</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Suudi Arabistan</strong></td>
+<td style="text-align: right;">2,1</td>
+<td style="text-align: right;">3,1</td>
+<td style="text-align: right;"><strong>7,5</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>Azerbaycan</td>
+<td style="text-align: right;">3,9</td>
+<td style="text-align: right;">4,7</td>
+<td style="text-align: right;">5,1</td>
+<td></td>
+</tr>
+<tr>
+<td>Özbekistan</td>
+<td style="text-align: right;">3,1</td>
+<td style="text-align: right;">4,3</td>
+<td style="text-align: right;">5,8</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Kaynak: <a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=792&amp;period=2025&amp;cmdCode=330290&amp;flowCode=X" target="_blank" rel="noopener">UN Comtrade, raporlayan Türkiye, 330290 ihracat, 2025</a>.</p>
+<h3 id="43-hedef-pazarlarda-tedarikci-yaps-2025">4.3 Hedef pazarlarda tedarikçi yapısı (2025)</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Pazar</th>
+<th style="text-align: right;">Toplam ithalat</th>
+<th>Başlıca tedarikçiler</th>
+<th>Türkiye'nin payı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Suudi Arabistan (ülke beyanı)</td>
+<td style="text-align: right;">394,9 mn $</td>
+<td>İsviçre %35,3 · İspanya %13,4 · Almanya %9,5 · Hindistan %9,0 · Fransa %8,2 · Hollanda %6,6 · İtalya %4,7 · Çin %2,8</td>
+<td>İlk 8'de yok. Türkiye'nin kendi beyanına göre 7,5 mn $ (~%2)</td>
+</tr>
+<tr>
+<td>Mısır (ülke beyanı)</td>
+<td style="text-align: right;">144,2 mn $</td>
+<td>İsviçre %32,8 · <strong>Türkiye %15,1</strong> · Almanya %11,0 · Hollanda %8,4 · Birleşik Krallık %8,0 · Fransa %6,9 · İspanya %6,0</td>
+<td><strong>2. tedarikçi</strong></td>
+</tr>
+<tr>
+<td>Irak (ayna veri, ihracatçı beyanları)</td>
+<td style="text-align: right;">56,6 mn $</td>
+<td>Fransa %24,2 · <strong>Türkiye %18,2</strong> · Birleşik Krallık %16,3 · İsviçre %11,7 · Almanya %11,3 · İspanya %11,1</td>
+<td><strong>2. tedarikçi</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Kaynaklar: <a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=682&amp;period=2025&amp;cmdCode=330290&amp;flowCode=M" target="_blank" rel="noopener">Suudi Arabistan</a> · <a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=818&amp;period=2025&amp;cmdCode=330290&amp;flowCode=M" target="_blank" rel="noopener">Mısır</a> · <a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&amp;partnerCode=368&amp;cmdCode=330290&amp;flowCode=X" target="_blank" rel="noopener">Irak ayna veri</a>.</p>
+<p><strong><span class="tag t-asm">Çıkarım</span></strong> İsviçre'nin her pazardaki yüksek payı, büyük esans evlerinin (Firmenich ve Givaudan İsviçre merkezlidir) doğrudan satışını gösterir. Firmenich ürünü satan bir distribütör için bu durum, aynı müşteride üreticinin kendisiyle karşılaşma riski anlamına gelir. Bu yüzden orta ölçekli, yerel üreticiler daha uygun hedeftir.</p>
+<h3 id="44-bolgesel-karslastrma">4.4 Bölgesel karşılaştırma</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Bölge</th>
+<th>330290 ithalatı</th>
+<th>Türkiye'nin konumu</th>
+<th>Yener için erişilebilirlik</th>
+<th>Değerlendirme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Batı Avrupa (FR, ES, IT, DE)</td>
+<td>Çok yüksek (her biri 450 mn $ üzeri)</td>
+<td>Zayıf (ör. Fransa'ya 2025'te 1,4 mn $)</td>
+<td>Düşük: alıcılar esans evleriyle doğrudan çalışır. REACH/CLP yükü yüksek. Firmenich'in kendi kanalı güçlü.</td>
+<td>Uygun değil</td>
+</tr>
+<tr>
+<td>Birleşik Krallık</td>
+<td>256,0 mn $</td>
+<td>Zayıf (~1,1 mn $ ayna)</td>
+<td>Düşük-orta: UK REACH gerekir</td>
+<td>Uygun değil</td>
+</tr>
+<tr>
+<td>Kuzey Amerika</td>
+<td>ABD 192,2 · Kanada 133,4 mn $ (2025)</td>
+<td>Çok zayıf</td>
+<td>Düşük: uzak, TSCA/IFRA beklentisi</td>
+<td>Uygun değil</td>
+</tr>
+<tr>
+<td>Balkanlar</td>
+<td>Romanya 86,8 · Yunanistan 79,8 · Bulgaristan 62,7 · Sırbistan 54,5 mn $</td>
+<td>Küçük (her biri 1,9–2,5 mn $)</td>
+<td>Orta: AB üyelerinde REACH gerekir. Sırbistan ve Bosna-Hersek daha esnek</td>
+<td>İkinci dalga</td>
+</tr>
+<tr>
+<td>Körfez (S. Arabistan, BAE)</td>
+<td>S. Arabistan 394,9 (+%71) · BAE 562,4 (2023)</td>
+<td>S. Arabistan'da küçük, BAE'de 78,1 mn $ ile güçlü</td>
+<td>Orta: büyük yerel üretim yatırımları. Esans evleri bölgede doğrudan var</td>
+<td><strong>Hedef</strong></td>
+</tr>
+<tr>
+<td>Kuzey Afrika (Mısır, Cezayir, Fas)</td>
+<td>Mısır 144,2 · Fas 56,9 mn $</td>
+<td>Mısır'da 2., hızla büyüyor</td>
+<td>Yüksek: fiyat odaklı yerel üretici sayısı çok</td>
+<td><strong>Hedef (Mısır)</strong></td>
+</tr>
+<tr>
+<td>Irak ve Levant</td>
+<td>Irak ~56,6 (ayna) · Ürdün 108,8 (2024)</td>
+<td>Irak'ta 2.</td>
+<td>Yüksek: Türk ürünlerine aşinalık, kara yolu, Gaziantep deposu</td>
+<td><strong>Hedef (Irak)</strong></td>
+</tr>
+<tr>
+<td>Orta Asya ve Kafkasya</td>
+<td>Kazakistan 33,2 · Özbekistan 18,8 · Azerbaycan 5,4 mn $</td>
+<td>Orta</td>
+<td>Orta-yüksek</td>
+<td>Yedek pazar</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Lojistik ve gümrük notları:</strong>
+- UK'de üçüncü ülke vergisi %0 (<a href="https://www.trade-tariff.service.gov.uk/commodities/3302909000" target="_blank" rel="noopener">UK Trade Tariff</a>). Hedef pazarlardaki gümrük vergileri (KİK ortak tarifesi, Mısır ve Irak) resmi tarifelerden ürün bazında teyit edilmelidir <span class="tag t-gap">Teyit</span>.
+- Esans karışımları çoğunlukla parlama noktası ve çevreye zarar nedeniyle tehlikeli madde (ADR/IMDG/IATA) kapsamına girebilir. Sınıf, her ürünün SDS'sindeki 14. bölüme göre belirlenmelidir.
+- Federal Irak'a gönderilen kozmetik, parfüm ve şampuan sevkiyatları için uygunluk sertifikası istendiği belirtiliyor (<a href="https://civginglobal.com/en/insights/import-turkish-cosmetics-into-iraq-kurdistan" target="_blank" rel="noopener">Civgin Global</a>). Hammadde (esans) için gereklilikler ayrıca teyit edilmelidir.</p>
+<hr />
+<h2 id="5-en-uygun-uc-hedef-pazar-oneri">5. En uygun üç hedef pazar <span class="tag t-rec">Öneri</span></h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Sıra</th>
+<th>Pazar</th>
+<th>Neden</th>
+<th>Risk ve koşul</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Irak (önce Kürdistan Bölgesi: Erbil, Duhok, Süleymaniye; sonra Bağdat)</strong></td>
+<td>Türkiye 2. tedarikçi (%18,2). Türk ihracatı 2 yılda 2 katına çıktı (4,9 → 10,3 mn $). Erbil'de deterjan ve kişisel bakım üreticileri var (bölüm 8). Gaziantep deposu ve kara yolu ile kısa teslim. Türkçe konuşan ekiplere sık rastlanıyor <span class="tag t-asm">Çıkarım</span>.</td>
+<td>Ödeme güvenliği, sertifikasyon, ülke resmi veri raporlamıyor. Firmenich'in Irak'ta başka distribütörü olup olmadığı <span class="tag t-gap">Teyit</span>.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Mısır</strong></td>
+<td>2025'te 144,2 mn $ ithalat. Türkiye 2. tedarikçi (%15,1) ve Türk ihracatı 3,0 → 21,2 mn $. Çok sayıda orta ölçekli sabun, deterjan ve fason kozmetik üreticisi var. Bazıları Körfez ve Afrika'ya ihracat yapıyor.</td>
+<td>Döviz ve ödeme koşulları, fiyat hassasiyeti. Büyük çok uluslu üreticiler (Henkel, Unilever, P&amp;G) merkezden alım yapar, hedef dışı.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Suudi Arabistan</strong></td>
+<td>Hızlı büyüme: 230,6 → 394,9 mn $ (2023–2025, +%71). Yerel deterjan ve private label üretimi var. Türkiye'nin payı küçük (~%2), yani büyüme alanı var.</td>
+<td>Esans evlerinin doğrudan varlığı güçlü (İsviçre %35). SFDA/SASO uyumluluğu. Fiyat rekabeti.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Yedek pazarlar:</strong> Azerbaycan ve Özbekistan (küçük ama büyüyen, Türk tedarikçilere açık), Cezayir ve Ürdün (Türk ihracatı hızla artıyor).</p>
+<p><strong>Hariç tutulanlar:</strong> İran, Rusya, Belarus ve Suriye. Neden: yaptırım, ödeme ve uyum riski. Ayrıca esans evlerinin sözleşmeleri bu ülkeleri genellikle kısıtlar.</p>
+<hr />
+<h2 id="6-ideal-musteri-profilleri">6. İdeal müşteri profilleri</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Satın alınabilecek ürün</th>
+<th>Kullanım amacı</th>
+<th>Yener uyumu</th>
+<th>Karar süreci ve karar vericiler</th>
+<th>Potansiyel</th>
+<th>Engeller</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Deterjan ve ev bakım üreticileri</strong> (çamaşır jeli/tozu, bulaşık, yüzey temizleyici)</td>
+<td>Deterjan esansları, kötü koku giderici, uzun süreli koku</td>
+<td>Marka imzası olan koku, baz kokusunu maskeleme</td>
+<td>Yüksek. Ev bakım esansları ve kapsül teknolojileri portföyde</td>
+<td>Ar-Ge kokuyu bazda test eder. Satın alma fiyat ve tedarik güvenliğine bakar. Karar 1–3 ay. Ar-Ge Müdürü, Satın Alma Müdürü, Genel Müdür</td>
+<td>Yüksek hacim</td>
+<td>Fiyat, stabilite testi süresi</td>
+</tr>
+<tr>
+<td><strong>Kişisel bakım üreticileri</strong> (şampuan, duş jeli, sabun)</td>
+<td>Şampuan, sabun ve duş jeli esansları</td>
+<td>Ürün kokusu, sabunda stabilite</td>
+<td>Yüksek</td>
+<td>Formülasyon ekibi ve satın alma. IFRA ve alerjen belgesi istenir</td>
+<td>Orta-yüksek</td>
+<td>Stabilite ve renk değişimi testleri</td>
+</tr>
+<tr>
+<td><strong>Sabun üreticileri</strong> (katı sabun, otel sabunu)</td>
+<td>Sabun bazında stabil esanslar</td>
+<td>Koku ve renk stabilitesi</td>
+<td>Yüksek</td>
+<td>Üretim ve Ar-Ge</td>
+<td>Orta-yüksek</td>
+<td>Yüksek pH'ta koku stabilitesi</td>
+</tr>
+<tr>
+<td><strong>Private label ve fason üreticiler</strong></td>
+<td>Çok sayıda koku, küçük-orta parti</td>
+<td>Müşterilerinin markaları için hızlı koku seçimi</td>
+<td><strong>Çok yüksek.</strong> Uygulama laboratuvarı hızlı numune sağlayabilir</td>
+<td>Ar-Ge veya teknik müdür, satın alma. Kararı son müşteri onaylar</td>
+<td>Yüksek (çoklu proje)</td>
+<td>Çok sayıda küçük sipariş</td>
+</tr>
+<tr>
+<td><strong>Oda kokusu ve hava ferahlatıcı üreticileri</strong></td>
+<td>Yüksek konsantrasyonlu esanslar</td>
+<td>Sprey, difüzör, mum</td>
+<td>Yüksek</td>
+<td>Kurucu veya ürün müdürü</td>
+<td>Orta</td>
+<td>Etanol bazlı ürünlerde 3302.90.10 sınıflandırması</td>
+</tr>
+<tr>
+<td><strong>Parfüm ve "body splash" markaları</strong></td>
+<td>Parfüm esansları</td>
+<td>Son ürün parfüm</td>
+<td>Orta-yüksek</td>
+<td>Parfüm sahibi markalar, genelde esans evleriyle doğrudan çalışır</td>
+<td>Orta</td>
+<td>Esans evlerinin doğrudan rekabeti</td>
+</tr>
+<tr>
+<td><strong>Esans ve kozmetik hammaddesi distribütörleri</strong></td>
+<td>Esans karışımları (yeniden satış)</td>
+<td>Yerel üreticilere dağıtım</td>
+<td>Orta. Kanal ortağı olabilir ama Firmenich yetki çatışması riski var</td>
+<td>Genel Müdür, ürün müdürü</td>
+<td>Orta</td>
+<td>Yetki çakışması, rakip olabilir</td>
+</tr>
+<tr>
+<td><strong>Endüstriyel kimya distribütörleri</strong></td>
+<td>Deterjan hammaddeleri + esans</td>
+<td>Paket tedarik</td>
+<td>Orta</td>
+<td>Satın alma</td>
+<td>Orta</td>
+<td>Rakip olabilir</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ayrım:</strong> Liste yalnızca <strong>hammadde satın alan üreticileri</strong> ve hammadde distribütörlerini içerir. Perakendeciler ve hazır ürün ithalatçıları (ör. Irak'ta uluslararası markaların dağıtıcısı Cristal Iraq) esans satın almadığı için listeye alınmadı.</p>
+<hr />
+<h2 id="7-apollo-ve-apify-arastrma-metodolojisi">7. Apollo ve Apify araştırma metodolojisi</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Araç</th>
+<th>Durum</th>
+<th>Ne yapıldı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Apollo</strong></td>
+<td><strong>Kullanılamadı.</strong> Bu çalışma ortamında Apollo bağlantısı yoktu.</td>
+<td>Apollo'dan veri alınmış gibi gösterilmedi. E-posta ve doğrudan telefon bilgisi bu yüzden eksik. Pilotta Apollo ile karar verici ve e-posta doğrulaması yapılması önerilir.</td>
+</tr>
+<tr>
+<td><strong>Apify</strong> (<code>apify/google-search-scraper</code>)</td>
+<td>Kullanıldı. 3 çalıştırma, 52 arama sorgusu. Toplam maliyet yaklaşık <strong>0,24 $</strong>.</td>
+<td>İngilizce ve Arapça anahtar kelimelerle Irak, Suudi Arabistan ve Mısır'da deterjan, kişisel bakım, sabun, fason, oda kokusu üreticisi aramaları. LinkedIn'deki herkese açık profillerin Google sonuçlarında görünen başlık ve görev bilgisi (<code>site:linkedin.com/in "Firma"</code>).</td>
+</tr>
+<tr>
+<td><strong>Resmi web siteleri</strong></td>
+<td>Doğrudan kontrol edildi (9 Aralık 2026)</td>
+<td>Her firmanın faaliyet alanı, ürünleri, konumu ve sinyalleri kendi sitesinden doğrulandı. Sitesi doğrulanamayan veya üretici olmayan firmalar elendi.</td>
+</tr>
+<tr>
+<td><strong>UN Comtrade</strong></td>
+<td>Kullanıldı (genel önizleme API'si)</td>
+<td>Ülke bazlı ithalat ve ihracat, tedarikçi kırılımı, ayna veri</td>
+</tr>
+<tr>
+<td><strong>UK Trade Tariff, USITC HTS</strong></td>
+<td>Kullanıldı</td>
+<td>Kod tanımları ve gümrük vergisi</td>
+</tr>
+<tr>
+<td>ITC Trade Map, Eurostat</td>
+<td>Kullanılmadı</td>
+<td>Comtrade verisi yeterliydi. Trade Map giriş gerektiriyor.</td>
+</tr>
+<tr>
+<td>Fuar katılımcı listeleri</td>
+<td>Kısmen</td>
+<td>Beautyworld Middle East'te 2025'te yaklaşık 100 esans evinin katıldığı bilgisi bulundu (<a href="https://www.bwconfidential.com/beautyworld-middle-east-kicks-off/" target="_blank" rel="noopener">BW Confidential</a>). Tam katılımcı listesi indirilemedi.</td>
+</tr>
+<tr>
+<td>Konşimento ve firma bazlı gümrük verisi</td>
+<td><strong>Erişilmedi</strong></td>
+<td>Hiçbir firma "doğrulanmış 33029090 ithalatçısı" olarak tanımlanmadı.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Eleme kuralları:</strong>
+1. Üretici olduğu resmi sitesinde yazmayan firmalar elendi.
+2. İran merkezli firmalar elendi (ör. Erbil'de ofisi olan Dana Holding).
+3. LAB gibi baz kimyasal üreten firmalar elendi (ör. Aradet, Baiji).
+4. Konumu doğrulanamayan firmalar elendi (ör. Amoun / Easy Way).
+5. Çok uluslu merkezi alımlı firmalar elendi (Henkel, Unilever, P&amp;G, L'Oréal).</p>
+<p><strong>Karar verici kuralı:</strong> Yalnızca LinkedIn arama sonucunda o firmadaki görevi <strong>güncel</strong> görünen kişiler alındı (başlıkta firma adı veya "halen" ibaresi). Eski çalışanlar alınmadı. Kişisel e-posta tahmin edilmedi. Yalnızca firmanın kendi sitesinde yayımlanan genel iletişim adresleri yazıldı.</p>
+<hr />
+<h2 id="8-potansiyel-musteri-listesi-16-firma">8. Potansiyel müşteri listesi (16 firma)</h2>
+<blockquote>
+<p>Bu firmalar <strong>doğrulanmış ithalatçı veya müşteri değildir</strong>. Resmi sitelerindeki ürün yelpazesine göre koku verici hammadde kullanması beklenen <strong>potansiyel alıcılardır</strong>. Tam alan listesi: <code>Yener_Gida_HS33029090_Potansiyel_Musteriler.csv</code>.</p>
+</blockquote>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: right;">#</th>
+<th>Firma</th>
+<th>Ülke / şehir</th>
+<th>Rol</th>
+<th>Ürünler</th>
+<th style="text-align: right;">Puan</th>
+<th style="text-align: center;">Sınıf</th>
+<th style="text-align: center;">Güven</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td><a href="https://kachlan-group.com/" target="_blank" rel="noopener">Kachlan Group</a></td>
+<td>Mısır</td>
+<td>Üretici + private label</td>
+<td>Katı sabun, sıvı deterjan, losyon/krem, ev bakım, hava bakım</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">Yüksek</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td><a href="https://almarmara.com/about/" target="_blank" rel="noopener">Al Marmara</a> / <a href="https://madarbrands.com/iraq-branch/" target="_blank" rel="noopener">Madar Group – Irak</a></td>
+<td>Irak / Erbil</td>
+<td>Üretici</td>
+<td>Bulaşık, çamaşır tozu/jeli, yüzey temizleyici, oda kokusu, şampuan, sabun, kozmetik (Madar, Can, Noura, Get, Renzo, Clesto)</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">Yüksek</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td><a href="https://sidco.com.sa/" target="_blank" rel="noopener">Saudi Industrial Detergent Co. (SIDCO)</a></td>
+<td>Suudi Arabistan / Dammam</td>
+<td>Üretici</td>
+<td>Sıvı ve toz deterjan, abaya şampuanı (PROUD)</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">Yüksek</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td><a href="https://eng.vernalegypt.com/?page_id=8503" target="_blank" rel="noopener">Vernal Cosmetics &amp; Detergents</a></td>
+<td>Mısır</td>
+<td>Fason üretici + kendi markası (Veroza)</td>
+<td>Şampuan, duş jeli, saç bakım, bulaşık deterjanı; body splash ve oda kokusu müşterileri için üretim</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td><a href="https://www.kazaneg.com/about-us/" target="_blank" rel="noopener">Kazan for Detergents &amp; Cosmetics</a></td>
+<td>Mısır / 6 Ekim Şehri, Giza</td>
+<td>Üretici</td>
+<td>Tuvalet sabunu, otel sabunu, sıvı deterjan, dezenfektan, kozmetik</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Yüksek</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td><a href="https://madaraltawrid.com/en/" target="_blank" rel="noopener">Madar Al-Tawrid</a></td>
+<td>Suudi Arabistan / Riyad, Al Kharj</td>
+<td>Üretici + private label</td>
+<td>Çamaşır tozu DANDY, DANDY Flash, O2 CLEAN</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Yüksek</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td><a href="https://www.evyap.com.eg/about" target="_blank" rel="noopener">Evyap Egypt</a></td>
+<td>Mısır / Borg El Arab, İskenderiye</td>
+<td>Üretici (Evyap grubu)</td>
+<td>Katı sabun (45.000 t/yıl), sıvı sabun, duş jeli, şampuan (3.000 t/yıl)</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Yüksek</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td><a href="https://united-detergent.com/" target="_blank" rel="noopener">United Detergent Company (UDC)</a></td>
+<td>Irak / Anbar, Bağdat Uluslararası Otoyolu</td>
+<td>Üretici</td>
+<td>Toz/sıvı deterjan, yumuşatıcı, sabun, şampuan, dezenfektan</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td><a href="https://hfcda.com/" target="_blank" rel="noopener">Al Humaidan Detergent Factory (HFCDA)</a></td>
+<td>Suudi Arabistan / Riyad</td>
+<td>Üretici + private label</td>
+<td>Ev ve ticari kullanım deterjanları</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td><a href="https://britexksa.com/" target="_blank" rel="noopener">Britex</a></td>
+<td>Suudi Arabistan / Doğu Bölgesi</td>
+<td>Üretici</td>
+<td>Çamaşır jeli, kokulu yüzey dezenfektanları</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td><a href="https://www.banagroup-erbil.com/brightfactory/" target="_blank" rel="noopener">Bright Factory (Bana Group)</a></td>
+<td>Irak / Erbil</td>
+<td>Üretici</td>
+<td>Deterjan, toz deterjan dolumu</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td><a href="https://gulfcarefactory.com/" target="_blank" rel="noopener">Gulf Care Factory</a></td>
+<td>Suudi Arabistan / Hamis Müşeyt</td>
+<td>Üretici</td>
+<td>Sağlık ve kozmetik bakım ürünleri (ör. Oradent ağız gargarası)</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td><a href="http://romiansoap.com/" target="_blank" rel="noopener">Romian Soap Industries</a></td>
+<td>Mısır / Sadat City</td>
+<td>Üretici + özel üretim</td>
+<td>Şeffaf ve el yapımı sabun, özel koku ve renk geliştirme</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td><a href="https://cleanwayegypt.com/" target="_blank" rel="noopener">Clean Way (Arabian Co. for Chemicals &amp; Detergents)</a></td>
+<td>Mısır / İskenderiye</td>
+<td>Üretici</td>
+<td>Bulaşık deterjanı, oda kokusu (Majestic)</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">Düşük</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td><a href="https://maysarah-ksa.com/en" target="_blank" rel="noopener">Maysarah Detergent Factory</a></td>
+<td>Suudi Arabistan</td>
+<td>Küçük üretici</td>
+<td>Temizleyiciler, dezenfektan, çamaşır ve bulaşık ürünleri</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td><a href="https://www.apcoksa.net/" target="_blank" rel="noopener">Arabian Company for Chemical Products (APCO)</a></td>
+<td>Suudi Arabistan / Riyad, Cidde</td>
+<td>Hammadde distribütörü + üretici</td>
+<td>LABSA, SLES gibi deterjan hammaddeleri ve bitmiş ürün</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">Orta</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="9-karar-verici-ve-iletisim-bilgileri">9. Karar verici ve iletişim bilgileri</h2>
+<blockquote>
+<p>Kaynak: Apify Google araması ile bulunan herkese açık LinkedIn profilleri (9 Aralık 2026). Görevler arama sonucundaki başlığa göredir ve ilk temastan önce LinkedIn veya Apollo üzerinden yeniden kontrol edilmelidir. <strong>Kişisel e-posta adresi tahmin edilmedi.</strong> Apollo erişimi olmadığı için doğrulanmış kişisel e-posta yok.</p>
+</blockquote>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Firma</th>
+<th>Satın alma tarafı</th>
+<th>Teknik taraf</th>
+<th>Genel iletişim (resmi site)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kachlan Group</td>
+<td><strong>Othman Kachlan</strong> — Founder &amp; CEO (<a href="https://eg.linkedin.com/in/othman-kachlan-baaa03283" target="_blank" rel="noopener">LinkedIn</a>) · <strong>Ali Kachlan</strong> — Managing Director, Kachlan group for manufacturing soap and chemicals (<a href="https://ae.linkedin.com/in/ali-kachlan-2906592ba" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td>Bulunamadı</td>
+<td>Site iletişim formu</td>
+</tr>
+<tr>
+<td>Al Marmara / Madar Group Irak</td>
+<td><strong>Hamza Otabachi</strong> — Procurement and Logistics Manager, Madar Group – Iraq (Eylül 2021'den beri, halen) (<a href="https://iq.linkedin.com/in/hamza-otabachi-676106176" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td>Bulunamadı</td>
+<td>Site iletişim sayfası</td>
+</tr>
+<tr>
+<td>SIDCO</td>
+<td><strong>Mohamed Badr</strong> — Purchasing Supervisor (2006'dan beri) (<a href="https://sa.linkedin.com/in/mohamed-badr-53860610b" target="_blank" rel="noopener">LinkedIn</a>) · Abdul Razak — Procurement Coordinator (<a href="https://sa.linkedin.com/in/abdul-razak-95785630a" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td><strong>Jordan B. Damian, PhD</strong> — R&amp;D Director (<a href="https://sa.linkedin.com/in/jordan-b-damian-phd-a870a0209" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td>sscs@sidco.com.sa · 920022250 (<a href="https://sidco.com.sa/" target="_blank" rel="noopener">site</a>)</td>
+</tr>
+<tr>
+<td>Vernal</td>
+<td>Bulunamadı</td>
+<td>Bulunamadı</td>
+<td>Site</td>
+</tr>
+<tr>
+<td>Kazan</td>
+<td>Güncel karar verici doğrulanamadı (bulunan profiller eski çalışanlar)</td>
+<td>Bulunamadı</td>
+<td>Site</td>
+</tr>
+<tr>
+<td>Madar Al-Tawrid</td>
+<td>Bulunamadı</td>
+<td>Bulunamadı</td>
+<td>Site iletişim formu</td>
+</tr>
+<tr>
+<td>Evyap Egypt</td>
+<td><strong>Fatma Ibrahim</strong> — Procurement and Contract Manufacturing (<a href="https://eg.linkedin.com/in/fatma-ibrahim-8aab121b3" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td><strong>Ramy Hamdy</strong> — Quality Control and R&amp;D Executive (<a href="https://eg.linkedin.com/in/ramy-hamdy-03327512a" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td>Site</td>
+</tr>
+<tr>
+<td>UDC</td>
+<td>Bulunamadı</td>
+<td>Bulunamadı</td>
+<td>+964 771 122 8838 (site)</td>
+</tr>
+<tr>
+<td>HFCDA</td>
+<td>Bulunamadı</td>
+<td>Bulunamadı</td>
+<td>Site</td>
+</tr>
+<tr>
+<td>Britex</td>
+<td>Bulunamadı. Ibrahim Al-Sheikh'in profilinde Britex (Jovae) geçiyor ama Britex'teki görevi net değil (<a href="https://sa.linkedin.com/in/ibrahim-al-sheikh" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td>Bulunamadı</td>
+<td>Site</td>
+</tr>
+<tr>
+<td>Bright (Bana Group)</td>
+<td>Bulunamadı. Bana Group'un Çin'de tedarik ofisi olduğu görülüyor (Aram Tahir, "Manager at Bana Group Company for Trading in China", <a href="https://cn.linkedin.com/in/aram-tahir-840bb3145" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td>Bulunamadı</td>
+<td>Site</td>
+</tr>
+<tr>
+<td>Gulf Care Factory</td>
+<td><strong>Gulambhai Patel</strong> — Principal CEO (<a href="https://sa.linkedin.com/in/gulambhai-patel-99b8732a" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td><strong>Hanif Mohammed</strong> — Production Manager (<a href="https://sa.linkedin.com/in/hanif-mohammed-110ba634" target="_blank" rel="noopener">LinkedIn</a>)</td>
+<td>info@gulfcarefactory.com (dizin kaydı)</td>
+</tr>
+<tr>
+<td>Romian</td>
+<td>Bulunamadı</td>
+<td>Bulunamadı</td>
+<td>Site</td>
+</tr>
+<tr>
+<td>Clean Way</td>
+<td>Bulunamadı</td>
+<td>Bulunamadı</td>
+<td>Site</td>
+</tr>
+<tr>
+<td>Maysarah</td>
+<td>Bulunamadı</td>
+<td>Bulunamadı</td>
+<td>maysarah.factory@gmail.com · +966 53 599 9268 (site)</td>
+</tr>
+<tr>
+<td>APCO</td>
+<td>Bulunamadı</td>
+<td>Bulunamadı</td>
+<td>Site</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Özet:</strong> 16 firmanın 6'sında en az bir güncel karar verici bulundu. Toplam 10 kişi: 6 satın alma veya yönetim, 4 teknik ya da üretim.</p>
+<p><strong>Veri koruma notu:</strong> Mısır'ın Kişisel Verilerin Korunması Kanunu (No. 151/2020) ve Suudi Arabistan'ın PDPL'i kişisel verinin işlenmesini düzenler. İlk temas yalnızca iş rolüyle ilgili, kısa ve ret seçeneği sunan B2B mesajlarla yapılmalıdır. Apollo verisi iletişim izni anlamına gelmez.</p>
+<hr />
+<h2 id="10-satn-alma-sinyalleri">10. Satın alma sinyalleri</h2>
+<blockquote>
+<p>Sinyaller, firmanın kendi sitesinde veya kamuya açık profillerde görülen bilgilerdir. <strong>Hiçbiri kesin satın alma niyeti değildir.</strong> Sitelerin çoğunda sayfa tarihi yok. Tarih yoksa "kontrol tarihi" yazıldı.</p>
+</blockquote>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Firma</th>
+<th>Sinyal</th>
+<th>Tarih</th>
+<th>Kaynak</th>
+<th>Yener için önemi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kachlan Group</td>
+<td>Private label ve fason üretim. Özel formülasyon, ambalaj ve ihracat belgelerini uçtan uca üstleniyor. Kapasite çift vardiyada aylık 240 ton'a çıkarılabilir. ISO 9001 ve ISO 22716. Ürünlerini Afrika, Orta Doğu ve Avrupa'ya ihraç ediyor.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://kachlan-group.com/" target="_blank" rel="noopener">kachlan-group.com</a></td>
+<td>Her yeni private label projesi yeni koku demek. İhracat yapan bir üretici IFRA belgeli esans ister.</td>
+</tr>
+<tr>
+<td>Al Marmara / Madar Irak</td>
+<td>Ev bakım, kişisel bakım ve kozmetik genelinde çok sayıda marka ve yeni ürün sayfaları (ör. Super Noura Gel, Get Tol kolonya, Clesto şampuan). Grubun genel merkez çalışanlarının LinkedIn'de Türkiye'de görünmesi.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://almarmara.com/about/" target="_blank" rel="noopener">almarmara.com</a> · <a href="https://madarbrands.com/category/blog/featured/" target="_blank" rel="noopener">madarbrands.com</a></td>
+<td>Geniş koku ihtiyacı. Türkiye bağlantısı iletişimi kolaylaştırabilir <span class="tag t-asm">Çıkarım</span>.</td>
+</tr>
+<tr>
+<td>SIDCO</td>
+<td>Ürünlerini kendi Ar-Ge laboratuvarında formüle ediyor. KSA, Körfez ve 10'dan fazla ülkede satış. Abaya şampuanı gibi niş ürünler. Satın alma ve Ar-Ge ekibi LinkedIn'de görünür.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://sidco.com.sa/" target="_blank" rel="noopener">sidco.com.sa</a> · <a href="https://sidco.com.sa/proud/" target="_blank" rel="noopener">PROUD</a></td>
+<td>Ar-Ge kendi formülünü yapıyor, yani uygulama laboratuvarı desteğine açık olabilir.</td>
+</tr>
+<tr>
+<td>Vernal</td>
+<td>Fason üretim müşterileri arasında body splash, parfüm ve oda kokusu markaları (ODOUR &amp; MORE, Breathe Fragrances, BODY CRAVINGS) ve deterjan firmaları var. Kendi private label markası Craina.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://eng.vernalegypt.com/?page_id=8503" target="_blank" rel="noopener">Vernal başarı ortakları</a></td>
+<td>Kokuya en çok bağımlı segment. Çoklu proje potansiyeli.</td>
+</tr>
+<tr>
+<td>Kazan</td>
+<td>Kuruluşunun ilk yıllarında Yemen, Suudi Arabistan ve Bahreyn'e ihracat. Libya ve Sudan'a açılma planı. Otel sabunu üretimi.</td>
+<td>Site telif yılı 2023, güncel durum <span class="tag t-gap">Teyit</span></td>
+<td><a href="https://www.kazaneg.com/about-us/" target="_blank" rel="noopener">kazaneg.com</a></td>
+<td>Yeni pazara açılma, yeni koku ve kayıt dosyası ihtiyacı yaratabilir.</td>
+</tr>
+<tr>
+<td>Madar Al-Tawrid</td>
+<td>DANDY ailesine O2 CLEAN markasının eklendiği belirtiliyor. Private label deterjan üretimi sunuyor.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://madaraltawrid.com/en/" target="_blank" rel="noopener">madaraltawrid.com</a></td>
+<td>Yeni marka, yeni koku ihtiyacı demek.</td>
+</tr>
+<tr>
+<td>Evyap Egypt</td>
+<td>Orta Doğu ve Afrika ihracat ekibi. IFS HPC, ISO 22716, RSPO belgeleri. Fason üretim ve satın alma rolü olan çalışan var.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://www.evyap.com.eg/about" target="_blank" rel="noopener">evyap.com.eg</a></td>
+<td>Türk grubu. Esans alımı merkezden yapılıyor olabilir <span class="tag t-gap">Teyit</span>.</td>
+</tr>
+<tr>
+<td>Romian</td>
+<td>Özel koku ve renk geliştirme hizmeti. Yatırımcılara fason sabun üretimi.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="http://romiansoap.com/" target="_blank" rel="noopener">romiansoap.com</a></td>
+<td>Her müşteri projesi için farklı koku.</td>
+</tr>
+<tr>
+<td>HFCDA</td>
+<td>Private label deterjan üretimi.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://hfcda.com/" target="_blank" rel="noopener">hfcda.com</a></td>
+<td>Çoklu koku ihtiyacı.</td>
+</tr>
+<tr>
+<td>Britex</td>
+<td>Kokulu yüzey dezenfektanları ve çamaşır jeli ağırlıklı ürün yelpazesi, e-ticaret satışı.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://britexksa.com/" target="_blank" rel="noopener">britexksa.com</a></td>
+<td>Kokunun ürün farklılaştırıcısı olduğu segment.</td>
+</tr>
+<tr>
+<td>UDC</td>
+<td>Sitede kokunun ürün vaadi olarak öne çıkarılması ("filled with the most beautiful scents and last for long periods").</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://united-detergent.com/" target="_blank" rel="noopener">united-detergent.com</a></td>
+<td>Uzun süreli koku teknolojileriyle eşleşiyor.</td>
+</tr>
+<tr>
+<td>Bright (Bana)</td>
+<td>Kürdistan'ın en büyük deterjan üreticilerinden biri olduğunu belirtiyor.</td>
+<td>Kontrol: 9.12.2026</td>
+<td><a href="https://www.banagroup-erbil.com/brightfactory/" target="_blank" rel="noopener">banagroup-erbil.com</a></td>
+<td>Güçlü sinyal yok. Hacim potansiyeli.</td>
+</tr>
+<tr>
+<td>Gulf Care</td>
+<td>Belirgin bir satın alma sinyali bulunamadı.</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Clean Way</td>
+<td>Belirgin bir satın alma sinyali bulunamadı.</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Maysarah</td>
+<td>Belirgin bir satın alma sinyali bulunamadı.</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>APCO</td>
+<td>Belirgin bir satın alma sinyali bulunamadı. Deterjan hammaddesi dağıtımı yapıyor, kanal ortağı veya rakip olabilir.</td>
+<td>—</td>
+<td><a href="https://www.apcoksa.net/" target="_blank" rel="noopener">apcoksa.net</a></td>
+<td>Kanal değerlendirmesi</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="11-potansiyel-musteri-puanlama-tablosu">11. Potansiyel müşteri puanlama tablosu</h2>
+<p>Ağırlıklar: Ürün ve hammadde uyumu 30 · Alıcı profili ve ticari rol 20 · Satın alma sinyalleri 20 · Karar vericiye erişim 15 · Hedef pazar uygunluğu 10 · Teknik ve ticari uygunluk 5. <strong>Puanlar satış olasılığı değildir.</strong> Araştırma önceliğini gösterir.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Firma</th>
+<th style="text-align: right;">Ürün (30)</th>
+<th style="text-align: right;">Rol (20)</th>
+<th style="text-align: right;">Sinyal (20)</th>
+<th style="text-align: right;">Erişim (15)</th>
+<th style="text-align: right;">Pazar (10)</th>
+<th style="text-align: right;">Teknik (5)</th>
+<th style="text-align: right;"><strong>Toplam</strong></th>
+<th style="text-align: center;">Sınıf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kachlan Group</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>85</strong></td>
+<td style="text-align: center;">A</td>
+</tr>
+<tr>
+<td>Al Marmara / Madar Irak</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>83</strong></td>
+<td style="text-align: center;">A</td>
+</tr>
+<tr>
+<td>SIDCO</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>80</strong></td>
+<td style="text-align: center;">A</td>
+</tr>
+<tr>
+<td>Vernal</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>76</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>Kazan</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>74</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>Madar Al-Tawrid</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>71</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>Evyap Egypt</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>71</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>UDC</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>68</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>HFCDA</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>68</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>Britex</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>65</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>Bright (Bana)</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>64</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>Gulf Care Factory</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>64</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>Romian</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>63</strong></td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td>Clean Way</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>59</strong></td>
+<td style="text-align: center;">C</td>
+</tr>
+<tr>
+<td>Maysarah</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>55</strong></td>
+<td style="text-align: center;">C</td>
+</tr>
+<tr>
+<td>APCO</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>52</strong></td>
+<td style="text-align: center;">C</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Puanlama gerekçeleri (özet):</strong>
+- <strong>Ürün uyumu:</strong> Deterjan, sabun ve kişisel bakım ürünlerinin ikisini birden yapanlar ve oda kokusu üretenler yüksek puan aldı. Gulf Care (sağlık ürünü ağırlıklı) ve APCO (kokuyu kendisi kullanmıyor) düşük.
+- <strong>Rol:</strong> Fason ve private label üreticiler en yüksek puanı aldı. Evyap Egypt, grup içi merkezi alım ihtimali nedeniyle düşürüldü.
+- <strong>Sinyal:</strong> Yeni marka, ihracat genişlemesi, private label ve fason müşteri portföyü gibi kaynaklı sinyaller puanlandı.
+- <strong>Erişim:</strong> Güncel satın alma ve teknik karar vericisi bulunanlar 12–14 puan, hiç bulunamayanlar 3–5 puan aldı.
+- <strong>Pazar:</strong> Irak 9 (en yüksek Türk erişimi), Suudi Arabistan 8, Mısır 7 (ödeme ve döviz riski).</p>
+<hr />
+<h2 id="12-en-uygun-bes-firmann-detayl-analizi">12. En uygun beş firmanın detaylı analizi</h2>
+<h3 id="121-kachlan-group-msr-85-a">12.1 Kachlan Group (Mısır) — 85 / A</h3>
+<ul>
+<li><strong>Ne yapıyor <span class="tag t-ver">Doğrulandı</span>:</strong> Katı sabun, ev temizlik ürünleri ve kişisel bakım ürünleri üretiyor. Private label, toptan ve ihracat. Afrika, Orta Doğu ve Avrupa'ya satış. İki katı sabun hattı, sıvı deterjan hattı, küçük losyon ve krem hattı, küçük sabunlaştırma hattı. Çift vardiyada aylık 240 ton'a ölçeklenebilir kapasite. ISO 9001:2015 ve ISO 22716. Hava bakım (air care) ürünleri olan bir ev markası var. (<a href="https://kachlan-group.com/" target="_blank" rel="noopener">kachlan-group.com</a>)</li>
+<li><strong>Karar vericiler:</strong> Othman Kachlan (Founder &amp; CEO). LinkedIn özetinde ailesinin Suriye'deki sabun ve kişisel bakım işinden gelen deneyimle Kachlan Group'u kurduğunu yazıyor. Ali Kachlan (Managing Director).</li>
+<li><strong>Neden uygun <span class="tag t-asm">Çıkarım</span>:</strong> Sabun ve deterjan bazlarında stabil esans, private label müşterileri için hızlı koku seçimi ve ihracat için IFRA ve alerjen belgeleri gerekecek. Yener'in kozmetik uygulama laboratuvarı burada doğrudan değer üretir.</li>
+<li><strong>Riskler:</strong> Firma yeni ve büyüyor. Hacim ve ödeme koşulları teyit edilmeli. Mısır'da döviz erişimi.</li>
+<li><strong>İlk temas açısı <span class="tag t-rec">Öneri</span>:</strong> Sabun bazında stabil 3–5 koku önerisi ve IFRA ve alerjen belge seti ile numune.</li>
+</ul>
+<h3 id="122-al-marmara-madar-group-irak-erbil-83-a">12.2 Al Marmara / Madar Group – Irak (Erbil) — 83 / A</h3>
+<ul>
+<li><strong>Ne yapıyor <span class="tag t-ver">Doğrulandı</span>:</strong> Erbil merkezli kimya ve deterjan üreticisi. Ev bakım (bulaşık, çamaşır tozu ve jeli, çok amaçlı temizleyici), kişisel bakım (şampuan, sabun) ve kozmetik. Markalar: Madar, Can, Noura, Get, Renzo, Clesto. Aynı markalar Madar Group'un Irak şubesi sayfasında da geçiyor; bu nedenle Al Marmara'nın grubun Irak üretim kolu olduğu düşünülüyor <span class="tag t-asm">Çıkarım</span>. Grup ferahlatıcı ve oda kokusu da üretiyor. (<a href="https://almarmara.com/about/" target="_blank" rel="noopener">almarmara.com</a> · <a href="https://madarbrands.com/iraq-branch/" target="_blank" rel="noopener">madarbrands.com</a>)</li>
+<li><strong>Karar verici:</strong> Hamza Otabachi, Procurement and Logistics Manager, Madar Group – Iraq (Eylül 2021'den beri, halen).</li>
+<li><strong>Neden uygun <span class="tag t-asm">Çıkarım</span>:</strong> Çok kategorili üretim, tek tedarikçiden geniş koku paleti ihtiyacı demek. Erbil, Gaziantep deposundan kara yoluyla erişilebilir. Grup yönetiminin bir kısmının LinkedIn'de Türkiye'de görünmesi Türkçe iletişim imkânı sunabilir.</li>
+<li><strong>Riskler:</strong> Grup alımları merkezden yapılıyor olabilir. Mevcut Türk tedarikçileri olabilir. Firmenich'in Irak'taki kanal durumu <span class="tag t-gap">Teyit</span>.</li>
+<li><strong>İlk temas açısı <span class="tag t-rec">Öneri</span>:</strong> Çamaşır jeli ve bulaşık deterjanında uzun süreli koku ve kötü koku giderimi. Gaziantep çıkışlı numune.</li>
+</ul>
+<h3 id="123-saudi-industrial-detergent-company-sidco-dammam-80-a">12.3 Saudi Industrial Detergent Company (SIDCO, Dammam) — 80 / A</h3>
+<ul>
+<li><strong>Ne yapıyor <span class="tag t-ver">Doğrulandı</span>:</strong> 1982'de kuruldu. Dammam 2. Sanayi Bölgesi'nde kendi fabrikasında sıvı ve toz deterjan üretiyor. 2006'dan beri ISO 9001. Krallık genelinde, Körfez ülkelerinde ve 10'dan fazla ülkede satıyor. Ürünlerini kendi Ar-Ge laboratuvarında formüle ediyor. Hammaddeleri "itibarlı ve güvenilir tedarikçilerden" aldığını vurguluyor. Saeed Raddad Group üyesi. (<a href="https://sidco.com.sa/" target="_blank" rel="noopener">sidco.com.sa</a>)</li>
+<li><strong>Karar vericiler:</strong> Jordan B. Damian, PhD (R&amp;D Director), Mohamed Badr (Purchasing Supervisor), Abdul Razak (Procurement Coordinator).</li>
+<li><strong>Neden uygun <span class="tag t-asm">Çıkarım</span>:</strong> Ar-Ge kendi formülasyonunu yapıyor. Alternatif koku kaynağı ve uygulama desteği değerli olabilir. Abaya şampuanı gibi bölgeye özel ürünler, bölgesel koku tercihleriyle (oud, misk, gül) çalışmayı gerektirir.</li>
+<li><strong>Riskler:</strong> Büyük esans evleriyle mevcut ilişki. SFDA/SASO belgeleri.</li>
+<li><strong>İlk temas açısı <span class="tag t-rec">Öneri</span>:</strong> Ar-Ge direktörüne abaya ve çamaşır uygulamaları için 3 koku ve teknik föy önerisi. Satın almaya paralel olarak belge seti.</li>
+</ul>
+<h3 id="124-vernal-cosmetics-detergents-msr-76-b">12.4 Vernal Cosmetics &amp; Detergents (Mısır) — 76 / B</h3>
+<ul>
+<li><strong>Ne yapıyor <span class="tag t-ver">Doğrulandı</span>:</strong> Üretim, dolum ve ambalajlama alanında çalışıyor. Fason üretim müşterileri arasında body splash, parfüm ve oda kokusu markaları (ODOUR &amp; MORE, Breathe Fragrances, BODY CRAVINGS, OMA – NOJE body splash), saç bakım firmaları ve deterjan firmaları var. Kendi markası Veroza (şampuan, duş jeli, saç bakım) ve Last Point (bulaşık deterjanı). (<a href="https://eng.vernalegypt.com/?page_id=8503" target="_blank" rel="noopener">Başarı ortakları</a> · <a href="https://eng.vernalegypt.com/" target="_blank" rel="noopener">mağaza</a>)</li>
+<li><strong>Karar verici:</strong> Bulunamadı. Apollo ile araştırılmalı.</li>
+<li><strong>Neden uygun <span class="tag t-asm">Çıkarım</span>:</strong> Esansa en çok bağımlı müşteri tipi. Her yeni fason proje yeni koku demek. Yener'in hızlı numune kabiliyeti doğrudan değer sağlar.</li>
+<li><strong>Riskler:</strong> Koku seçimini son marka sahibi yapabilir. Küçük parti siparişler.</li>
+<li><strong>İlk temas açısı <span class="tag t-rec">Öneri</span>:</strong> Body splash ve oda kokusu müşterileri için hazır koku kütüphanesi ve numune kiti.</li>
+</ul>
+<h3 id="125-kazan-for-detergents-cosmetics-msr-6-ekim-sehri-74-b">12.5 Kazan for Detergents &amp; Cosmetics (Mısır, 6 Ekim Şehri) — 74 / B</h3>
+<ul>
+<li><strong>Ne yapıyor <span class="tag t-ver">Doğrulandı</span>:</strong> 2020'de anonim şirket olarak kuruldu. Ekip plastik, kimya, boya ve deterjan sektörlerinde 41 yıllık deneyim belirtiyor. Tuvalet sabunu hatları (Mazony, İtalyan, 2 t/saat; Sela, Alman, 1 t/saat), otel sabunu, iki tam otomatik sıvı deterjan hattı (her biri 2 t/saat). Markalar: So Touch, Purna, Yadoom, Jiro, Snowfi, Vivo, KAZAN Clean. Yemen, Suudi Arabistan ve Bahreyn'e ihracat. Libya ve Sudan planı. (<a href="https://www.kazaneg.com/about-us/" target="_blank" rel="noopener">kazaneg.com</a>)</li>
+<li><strong>Karar verici:</strong> Güncel kişi doğrulanamadı.</li>
+<li><strong>Neden uygun <span class="tag t-asm">Çıkarım</span>:</strong> Sabun ve deterjanda yüksek hacim. İhracat pazarları için IFRA belgeli koku ihtiyacı. Otel sabunu segmentinde farklı koku setleri.</li>
+<li><strong>Riskler:</strong> Site 2023 tarihli. İhracat planlarının güncelliği bilinmiyor.</li>
+<li><strong>İlk temas açısı <span class="tag t-rec">Öneri</span>:</strong> Sabun bazında stabil, Körfez tercihlerine uygun koku seti.</li>
+</ul>
+<hr />
+<h2 id="13-kisisellestirilmis-ilk-temas-ve-takip-e-postalar">13. Kişiselleştirilmiş ilk temas ve takip e-postaları</h2>
+<blockquote>
+<p><strong>Taslaktır, gönderilmedi.</strong> Yener Gıda'nın onayı olmadan kullanılmamalı. "Firmenich" adı, yalnızca Yener'in o ülke için yazılı yetkisi teyit edilirse kullanılmalıdır; aksi halde "global fragrance house partner" ifadesi kullanılmalı. Hiçbir e-postada fiyat, kapasite, sertifika veya teslim taahhüdü yoktur.</p>
+</blockquote>
+<h3 id="131-kachlan-group-othman-kachlan-founder-ceo">13.1 Kachlan Group — Othman Kachlan (Founder &amp; CEO)</h3>
+<p><strong>İlk temas — Subject:</strong> Fragrances for your private label soap lines</p>
+<blockquote>
+<p>Dear Mr. Kachlan,</p>
+<p>I saw that Kachlan Group develops private label soap, home care and air care products for export to Africa, the Middle East and Europe. Each new label usually needs a fragrance that stays stable in a high-pH soap base.</p>
+<p>Yener Gıda is an Istanbul-based supplier of fragrances for personal care, home care and detergents. Our cosmetics application lab tests fragrances in the customer's own base before samples are sent.</p>
+<p>Would you be open to receiving a short fragrance selection for your bar soap range, with the technical documents?</p>
+<p>Best regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<p><strong>Takip 1 (5 iş günü sonra) — Subject:</strong> Re: Fragrances for your private label soap lines</p>
+<blockquote>
+<p>Dear Mr. Kachlan,</p>
+<p>Following up on my previous note. To keep it simple, we can start with three fragrance directions for your bar soap range, for example a fresh, a floral and a laurel-friendly herbal profile.</p>
+<p>If you share the soap base type you use most, our application lab can suggest options that suit it. Samples and technical documents would follow after your confirmation.</p>
+<p>Is there a colleague in R&amp;D or purchasing who handles fragrance selection?</p>
+<p>Best regards,
+Serhan Şen</p>
+</blockquote>
+<p><strong>Takip 2 (10 iş günü sonra) — Subject:</strong> Closing the loop</p>
+<blockquote>
+<p>Dear Mr. Kachlan,</p>
+<p>I will not take more of your time after this message. If fragrance sourcing for your private label projects becomes a topic later this year, Yener Gıda can send a short catalogue and arrange samples tested in your soap and detergent bases.</p>
+<p>A one-line reply with the right contact person is also very welcome. If this is not relevant, just let me know and I will not write again.</p>
+<p>Thank you and best regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<h3 id="132-al-marmara-madar-group-irak-hamza-otabachi-procurement-logistics-manager">13.2 Al Marmara / Madar Group – Irak — Hamza Otabachi (Procurement &amp; Logistics Manager)</h3>
+<p><strong>İlk temas — Subject:</strong> Long-lasting fragrances for laundry and dishwashing lines</p>
+<blockquote>
+<p>Dear Mr. Otabachi,</p>
+<p>Al Marmara produces a wide home and personal care range in Erbil, from Noura dishwashing liquids to laundry gels and Renzo shampoos. Lines like these depend on fragrances that last and cover base odours.</p>
+<p>Yener Gıda supplies fragrances for home care, detergents and personal care, supported by our own cosmetics application lab. Our Gaziantep warehouse is close to Northern Iraq.</p>
+<p>Could we send a short fragrance proposal for your laundry gel or dishwashing range, with technical documents?</p>
+<p>Best regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<p><strong>Takip 1 — Subject:</strong> Re: Long-lasting fragrances for laundry and dishwashing lines</p>
+<blockquote>
+<p>Dear Mr. Otabachi,</p>
+<p>A short follow-up. Detergent producers usually look for two things in a fragrance: scent that remains on laundry after drying, and malodour coverage in dishwashing liquids.</p>
+<p>If you tell us which product line you would like to review first, our application lab can prepare matching fragrance options. Samples can be shipped from Türkiye after your approval.</p>
+<p>Would a short call with your R&amp;D colleague be useful?</p>
+<p>Best regards,
+Serhan Şen</p>
+</blockquote>
+<p><strong>Takip 2 — Subject:</strong> Fragrance samples for Erbil — last note</p>
+<blockquote>
+<p>Dear Mr. Otabachi,</p>
+<p>This is my last message on this topic. If Al Marmara or Madar Group reviews fragrance suppliers in the coming months, we would be glad to send a short catalogue and samples for your laundry, dishwashing or shampoo lines.</p>
+<p>If someone else handles fragrance purchasing, I would appreciate their name. If it is not relevant now, a short reply is enough and I will not follow up again.</p>
+<p>Best regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<h3 id="133-sidco-dr-jordan-b-damian-rd-director">13.3 SIDCO — Dr. Jordan B. Damian (R&amp;D Director)</h3>
+<p><strong>İlk temas — Subject:</strong> Fragrance options for abaya and laundry formulations</p>
+<blockquote>
+<p>Dear Dr. Damian,</p>
+<p>I noticed that SIDCO formulates its detergents in its own R&amp;D laboratory in Dammam, including specialised products such as the PROUD abaya shampoo. Fragrance choice is critical in such products, both for scent on dark fabrics and for stability in the base.</p>
+<p>Yener Gıda is a Türkiye-based fragrance supplier for detergents and personal care, with an in-house cosmetics application lab.</p>
+<p>Would you be interested in evaluating a few fragrance options with technical documents for your laundry range?</p>
+<p>Kind regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<p><strong>Takip 1 — Subject:</strong> Re: Fragrance options for abaya and laundry formulations</p>
+<blockquote>
+<p>Dear Dr. Damian,</p>
+<p>Following up briefly. We could prepare a small set of fragrance directions suited to regional preferences, such as oud, musk or floral notes, for testing in your liquid detergent base.</p>
+<p>If you can share the base type and the dosage range you usually work with, our application lab can narrow the options before any sample is sent.</p>
+<p>Would this be helpful for an upcoming project?</p>
+<p>Kind regards,
+Serhan Şen</p>
+</blockquote>
+<p><strong>Takip 2 — Subject:</strong> Closing the loop on fragrance samples</p>
+<blockquote>
+<p>Dear Dr. Damian,</p>
+<p>I will close this thread after this message. If SIDCO reviews fragrance options for new or reformulated detergents later, Yener Gıda can send a catalogue, technical data and lab-tested samples.</p>
+<p>If purchasing handles the first step, I would also be glad to contact the right colleague. If this is not relevant, a short reply is enough and I will not write again.</p>
+<p>Kind regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<h3 id="134-vernal-cosmetics-detergents-genel-iletisim-ar-ge-veya-fason-uretim-sorumlusu">13.4 Vernal Cosmetics &amp; Detergents — Genel iletişim (Ar-Ge veya fason üretim sorumlusu)</h3>
+<p><strong>İlk temas — Subject:</strong> Fragrance library for your body splash and air care clients</p>
+<blockquote>
+<p>Dear Vernal team,</p>
+<p>Your success partners page lists body splash, perfume and air freshener brands as well as detergent companies that you manufacture for. Each of these projects needs a fragrance that suits both the brand and the base.</p>
+<p>Yener Gıda supplies fragrances for perfumery, personal care and home care, and runs a cosmetics application lab that prepares samples in the customer's base.</p>
+<p>Could you share the right contact for fragrance selection? We would be glad to send a short catalogue and sample kit.</p>
+<p>Best regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<p><strong>Takip 1 — Subject:</strong> Re: Fragrance library for your contract manufacturing clients</p>
+<blockquote>
+<p>Dear Vernal team,</p>
+<p>A short follow-up. For contract manufacturers, speed matters: a client asks for a scent and expects samples quickly.</p>
+<p>We can prepare a small starter kit covering body splash, shampoo and air freshener directions, with technical documents for each fragrance. After that, new requests could be matched by our application lab.</p>
+<p>Who in your R&amp;D or production team would be the best person to receive it?</p>
+<p>Best regards,
+Serhan Şen</p>
+</blockquote>
+<p><strong>Takip 2 — Subject:</strong> Last note on fragrance samples</p>
+<blockquote>
+<p>Dear Vernal team,</p>
+<p>This is my last message on this topic. If a new private label or contract project needs a fragrance, Yener Gıda can send several options, tested in your base by our application lab, together with technical documents for evaluation.</p>
+<p>We would be glad to keep your team on our list for new fragrance directions. If this is not of interest, just reply and I will not contact you again.</p>
+<p>Best regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<h3 id="135-kazan-for-detergents-cosmetics-genel-iletisim-satn-alma-veya-ar-ge">13.5 Kazan for Detergents &amp; Cosmetics — Genel iletişim (satın alma veya Ar-Ge)</h3>
+<p><strong>İlk temas — Subject:</strong> Fragrances for toilet soap and hotel soap lines</p>
+<blockquote>
+<p>Dear Kazan team,</p>
+<p>Kazan produces toilet soap, hotel soap and liquid detergents in 6th of October City and exports to markets such as Saudi Arabia, Bahrain and Yemen. For export markets, buyers often expect fragrances with complete documentation.</p>
+<p>Yener Gıda supplies fragrances for soaps, detergents and personal care, supported by our cosmetics application lab in Istanbul.</p>
+<p>Would your R&amp;D or purchasing team be open to reviewing a short fragrance proposal for your soap range?</p>
+<p>Best regards,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<p><strong>Takip 1 — Subject:</strong> Re: Fragrances for toilet soap and hotel soap lines</p>
+<blockquote>
+<p>Dear Kazan team,</p>
+<p>Following up on my earlier message. We could start with a few fragrance directions suitable for bar soap and hotel amenities, where stability and a clean first impression matter most.</p>
+<p>If you share which brand or market you are working on next, for example Libya or Sudan, our lab can suggest options that match regional preferences.</p>
+<p>Could you point me to the right person for fragrance purchasing?</p>
+<p>Best regards,
+Serhan Şen</p>
+</blockquote>
+<p><strong>Takip 2 — Subject:</strong> Closing the loop</p>
+<blockquote>
+<p>Dear Kazan team,</p>
+<p>I will not follow up again after this message. If fragrance sourcing for your soap or detergent brands becomes a priority, Yener Gıda can share a catalogue, technical documents and samples tested in your base.</p>
+<p>A short reply with the right contact person would help us a lot. If this is not relevant for now, please let me know and I will close the topic.</p>
+<p>Thank you,
+Serhan Şen, Yener Gıda</p>
+</blockquote>
+<hr />
+<h2 id="14-callypso-export-agent-sisteminin-yener-gdaya-uyarlanmas">14. Callypso Export Agent sisteminin Yener Gıda'ya uyarlanması</h2>
+<h3 id="141-demo-uygulamasnda-gorulenler-9-aralk-2026-kontrolu">14.1 Demo uygulamasında görülenler (9 Aralık 2026 kontrolü)</h3>
+<p>Demo (<a href="https://callypsoagent-callypso-export-agent.vercel.app/" target="_blank" rel="noopener">callypsoagent-callypso-export-agent.vercel.app</a>) kurgusal bir ihracatçı (Atlas Office Furniture, İnegöl) üzerinden kurgusal verilerle çalışıyor. Ekranda "Demo modu" yazıyor ve "Gerçek yapay zekâ bağlı değildir; yanıtlar demo senaryosuna göre önceden tanımlıdır" uyarısı var. <strong>Demo verileri gerçek müşteri ya da satış verisi değildir.</strong></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Ekran</th>
+<th>İçerik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Genel Bakış</td>
+<td>Yeni talepler, açık teklifler (potansiyel tutar), bekleyen onaylar ve takip görevleri için KPI kartları. Öncelikli görev, son talepler, son işlemler.</td>
+</tr>
+<tr>
+<td>Ajan</td>
+<td>Sohbet tabanlı akış: "Yeni talepleri incele", "Teklif hazırla", "Yanıtsız teklifleri bul", "Takip mesajı hazırla", "Hedef pazarda müşteri araştır". 7 adımlı talep işleme akışı: talep geldi → incelendi ve eksikler belirlendi → İngilizce yanıt taslağı → müşteri yanıtı eklendi → katalog fiyatıyla teklif hesaplandı → taslak düzenlendi ve onaylandı → teklif güncellendi ve takip görevi oluştu.</td>
+</tr>
+<tr>
+<td>Onaylar</td>
+<td>Taslak e-postalar için "Onayla ve demo gönder", "Düzenle", "Reddet". Demoda gerçek e-posta gönderilmiyor.</td>
+</tr>
+<tr>
+<td>Teklifler</td>
+<td>Teklif, müşteri, ürün, miktar, birim fiyat, toplam, durum (yanıt yok, gönderildi, kabul, red), takip tarihi. Ajanın oluşturduğu takip görevleri.</td>
+</tr>
+<tr>
+<td>Ürünler</td>
+<td>Örnek katalog: kod, ürün, kategori, EXW fiyat, MOQ, üretim süresi. Katalog düzenleme ve ERP senkronizasyonu demonun kapsamı dışında.</td>
+</tr>
+<tr>
+<td>Talepler, Müşteri Bulma, Müşteriler</td>
+<td>Menüde var. Sayfa içeriği bu incelemede görüntülenemedi. HS koduna dayalı bir araştırma ekranı görülmedi.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="142-senaryo-baznda-durum">14.2 Senaryo bazında durum</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Senaryo</th>
+<th>Demoda mevcut</th>
+<th>Yener'e özel uyarlanabilir</th>
+<th>Ek geliştirme gerekir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. HS kodu bazlı müşteri araştırması</strong></td>
+<td>"Hedef pazarda müşteri araştır" komutu ve Müşteri Bulma menüsü</td>
+<td>Bu dokümandaki akış (HS 330290 → Comtrade pazar seçimi → segment → Apify ile firma → resmi site doğrulama → LinkedIn karar verici → sinyal → puan) Callypso ekibi tarafından hizmet olarak yürütülebilir</td>
+<td>Uygulama içinde HS kodu ile başlayan araştırma ekranı, Apollo/Apify entegrasyonu, puanlama alanları</td>
+</tr>
+<tr>
+<td><strong>2. Kişiselleştirilmiş müşteri kazanımı</strong></td>
+<td>İngilizce taslak, insan onayı (Onayla, Düzenle, Reddet), takip görevi</td>
+<td>Yener'in esans uygulamalarına göre e-posta şablonları (bölüm 13). "Firmenich adı kullanılsın mı" ülke kuralı</td>
+<td>Gerçek e-posta gönderimi ve yanıt alma, yanıt sınıflandırma (olumlu, numune talebi, ret), ekibe aktarma, toplantı planlama</td>
+</tr>
+<tr>
+<td><strong>3. Numune ve teknik bilgi talepleri</strong></td>
+<td>Talep inceleme ve eksik bilgi belirleme adımı. Numune sevkiyatı takip görevi örneği</td>
+<td>Esans talepleri için kontrol listesi: uygulama (şampuan, sabun, deterjan, oda kokusu), baz tipi, pH, dozaj, hedef koku yönü, istenen belgeler (IFRA, SDS, alerjen, COA), yıllık hacim</td>
+<td>Teknik föy kütüphanesi bağlantısı, numune kaydı ve numune sonrası otomatik takip</td>
+</tr>
+<tr>
+<td><strong>4. Fiyat ve teklif süreçleri</strong></td>
+<td>Katalog fiyatı (EXW, MOQ, süre) ile teklif hesaplama, teklif durumları, yanıtsız teklif takibi</td>
+<td>Ürün kartlarının esans kodu, ambalaj (kg), MOQ ve stok bilgisiyle doldurulması. Fiyat yalnızca Yener'in onayladığı listeden</td>
+<td>ERP veya stok entegrasyonu, döviz ve Incoterms seçimi, teklif onay kuralı</td>
+</tr>
+<tr>
+<td><strong>5. İhracat satış performansı</strong></td>
+<td>Genel Bakış'taki KPI kartları (talepler, açık teklifler, onaylar, takipler)</td>
+<td>Pilot KPI'larının (bölüm 17) haftalık rapor olarak tutulması</td>
+<td>Uçtan uca huni raporu (araştırılan → temas → yanıt → numune → teklif → fırsat), ayrı analitik ekranı</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="143-somut-deger-ornekleri">14.3 Somut değer örnekleri</h3>
+<ul>
+<li><strong>Örnek 1 — Araştırma:</strong> "330290, Irak" girdisi ile bu çalışmadaki gibi Erbil'de 3 doğrulanmış deterjan ve kişisel bakım üreticisi ve 1 güncel satın alma yöneticisi bulunur. Callypso her firmaya kaynak bağlantılı bir kart oluşturur.</li>
+<li><strong>Örnek 2 — Numune talebi:</strong> Mısır'dan "need fragrance for bar soap, send samples" e-postası gelir. Ajan eksikleri belirler (baz tipi, pH, renk, dozaj, hedef koku, yıllık hacim, belge ihtiyacı). Teknik ekip onaylayınca yanıt taslağı gönderilir ve numune sevkinden 10 gün sonra geri bildirim takibi açılır.</li>
+<li><strong>Örnek 3 — Teklif:</strong> Numune onayı sonrası ajan, onaylı fiyat listesinden 25 kg ambalajlı teklif taslağı hazırlar. Yener'in satış yöneticisi onaylamadan gönderilmez. 7 gün yanıt gelmezse takip görevi oluşur.</li>
+</ul>
+<p><strong>İnsan onayı her zaman gerekli olan adımlar:</strong> Teknik uygunluk beyanı, fiyat, numune gönderimi, stok, termin ve lojistik taahhüdü.</p>
+<hr />
+<h2 id="15-teknik-ve-ticari-gereksinimler">15. Teknik ve ticari gereksinimler</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Belge veya gereksinim</th>
+<th>Ne zaman gerekir</th>
+<th>Yener için durum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IFRA Uygunluk Sertifikası</strong></td>
+<td>Kozmetik ve ev bakım üreticileri esans alırken neredeyse her zaman ister. Ürün kategorisine göre izin verilen maksimum dozajı gösterir (IFRA Standartları, güncel değişiklik setine göre).</td>
+<td><span class="tag t-gap">Teyit</span> Firmenich ürünleri için tedarikçiden sağlanıyor mu?</td>
+</tr>
+<tr>
+<td><strong>SDS / MSDS</strong></td>
+<td>Tehlikeli madde içeren karışımlarda zorunlu (GHS; AB'de REACH Ek II). Hedef ülke diline çeviri istenebilir.</td>
+<td><span class="tag t-gap">Teyit</span> Arapça ve İngilizce SDS mevcut mu?</td>
+</tr>
+<tr>
+<td><strong>Teknik Veri Föyü (TDS)</strong></td>
+<td>Ticari standart. Görünüm, yoğunluk, kırılma indisi, parlama noktası, önerilen uygulamalar.</td>
+<td><span class="tag t-gap">Teyit</span></td>
+</tr>
+<tr>
+<td><strong>Analiz Sertifikası (COA)</strong></td>
+<td>Her parti sevkiyatında.</td>
+<td><span class="tag t-gap">Teyit</span></td>
+</tr>
+<tr>
+<td><strong>Alerjen beyanı</strong></td>
+<td>Kozmetikte etiket zorunluluğu olan koku alerjenleri için. AB'de liste 2023/1545 sayılı Tüzük ile genişledi. Körfez ve Mısır üreticileri AB'ye ihracat yapıyorsa ister.</td>
+<td><span class="tag t-gap">Teyit</span></td>
+</tr>
+<tr>
+<td><strong>REACH / CLP</strong></td>
+<td>Yalnızca AB'ye sevkiyatta (ithalatçı veya Yener adına tek temsilci). <strong>Önerilen üç hedef pazarda zorunlu değil.</strong></td>
+<td>Bu pilotta gerekmez</td>
+</tr>
+<tr>
+<td><strong>Hedef ülke kuralları</strong></td>
+<td>Suudi Arabistan: SFDA (kozmetik) ve SASO (deterjan) kuralları son ürünü kapsar, hammadde gereklilikleri ithalatçıyla teyit edilmeli. Irak: uygunluk belgesi uygulaması. Mısır: EDA (kozmetik) ve GOEIC.</td>
+<td><span class="tag t-gap">Teyit</span> her müşteride</td>
+</tr>
+<tr>
+<td><strong>Helal beyanı</strong></td>
+<td>Körfez ve Irak'taki bazı üreticiler isteyebilir (alkol içeriği).</td>
+<td><span class="tag t-gap">Teyit</span></td>
+</tr>
+<tr>
+<td><strong>Taşıma ve depolama</strong></td>
+<td>Parlama noktasına göre tehlikeli madde taşıma kuralları (ADR, IMDG, IATA). Serin ve kapalı depolama.</td>
+<td>SDS 14. bölüm</td>
+</tr>
+<tr>
+<td><strong>Distribütörlük yetkisi</strong></td>
+<td>Firmenich ürünlerinde ülke ve müşteri kısıtlamaları.</td>
+<td><span class="tag t-gap">Teyit</span> <strong>ön koşul</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Yener'in sahip olduğu doğrulanmış belge:</strong> Sitede yalnızca ISO 9001:2015 çerçevesinde çalıştığı belirtiliyor. Başka sertifika varsayılmadı.</p>
+<hr />
+<h2 id="16-ilk-toplantda-sorulacak-sorular-8">16. İlk toplantıda sorulacak sorular (8)</h2>
+<ol>
+<li><strong>Firmenich ürünlerini Türkiye dışında satma yetkiniz var mı? Varsa hangi ülkeler için?</strong> Kendi karışımlarınız veya başka tedarikçileriniz de var mı? (Pazar seçimi tamamen buna bağlı.)</li>
+<li>33029090 kapsamında öncelikle hangi uygulamaları ihraç etmek istiyorsunuz: deterjan ve ev bakım, kişisel bakım ve sabun, oda kokusu, parfüm?</li>
+<li>Tuzla Serbest Bölge deposundan bugün hangi ülkelere satış yapıyorsunuz ve hangi müşteriler hariç tutulmalı?</li>
+<li>Üreticilere doğrudan mı satmak istersiniz, yoksa distribütörlerle mi çalışmayı tercih edersiniz?</li>
+<li>Her ürün için IFRA sertifikası, SDS (İngilizce ve Arapça), TDS, alerjen beyanı ve COA hazır mı?</li>
+<li>İhracatta MOQ, ambalaj, numune politikası, termin, Incoterms ve ödeme koşullarınız nedir?</li>
+<li>Yeni müşteri araştırması, numune ve teklif takiplerini bugün nasıl yönetiyorsunuz (e-posta, Excel, CRM)? Kim onaylıyor?</li>
+<li>30 günlük bir pilotun başarılı sayılması için hangi sonuçları görmek istersiniz (ör. numune talebi sayısı, görüşme sayısı)?</li>
+</ol>
+<hr />
+<h2 id="17-30-gunluk-pilot-calsma-onerisi-oneri">17. 30 günlük pilot çalışma önerisi <span class="tag t-rec">Öneri</span></h2>
+<p><strong>Kapsam:</strong>
+- <strong>Ürün:</strong> Deterjan ve ev bakım esansları (33029090). Firmenich yetkisi olmayan ülkelerde yalnızca yetkili ürünler.
+- <strong>Pazar:</strong> Irak (Erbil, Duhok, Süleymaniye, Bağdat) + Mısır. Yetki durumuna göre Suudi Arabistan ile değiştirilebilir.
+- <strong>Başlangıç koşulu:</strong> Bölüm 16'daki 1., 3. ve 5. soruların yanıtlanması.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Hafta</th>
+<th>İş</th>
+<th>Çıktı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Hariç tutma listesi, mesaj ve belge onayı, firma araştırmasının genişletilmesi (Apify + Apollo)</td>
+<td>Onaylı ICP, mesaj şablonları, 40–60 firmalık aday havuzu</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Karar verici doğrulama, sinyal analizi, puanlama</td>
+<td>Puanlanmış liste, kişi bazlı ilk temas taslakları</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Yener onayıyla ilk temas (e-posta ve LinkedIn)</td>
+<td>Gönderim kaydı, yanıtların sınıflandırılması</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Takip mesajları, numune ve teknik bilgi taleplerinin işlenmesi, görüşme planlama</td>
+<td>Fırsat listesi, pilot sonu raporu</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ölçülecek KPI'lar:</strong> Kriterlere uygun firma sayısı · doğrulanmış karar verici sayısı · sinyal bulunan firma sayısı · ilk temas yanıt oranı · olumlu yanıt oranı · numune talebi sayısı · fiyat ve teklif talebi sayısı · planlanan görüşme sayısı · oluşan satış fırsatları.</p>
+<p><strong>Hedef verilmiyor:</strong> Başlangıç verisi olmadan satış, gelir, yanıt oranı veya toplantı garantisi verilmez. Pilot, bu oranların Yener'in ürün grubu için ilk ölçümünü sağlar.</p>
+<hr />
+<h2 id="18-sonuc-ve-onerilen-sonraki-admlar">18. Sonuç ve önerilen sonraki adımlar</h2>
+<ol>
+<li><strong>Yetki teyidi:</strong> Firmenich esanslarının ihraç edilebileceği ülkeler ve Yener'in kendi veya diğer tedarikçi ürünleri netleştirilmeli.</li>
+<li><strong>Pazar onayı:</strong> Irak + Mısır (veya Suudi Arabistan) ile pilot kapsamı onaylanmalı.</li>
+<li><strong>Belge seti:</strong> Seçilen 5–10 esans için IFRA, SDS, TDS ve alerjen dosyaları hazırlanmalı.</li>
+<li><strong>Hariç tutma listesi:</strong> Mevcut yurt dışı müşteriler ve bölgesel kanal ortakları paylaşılmalı.</li>
+<li><strong>Pilot başlangıcı:</strong> Bu dokümandaki 16 firma, 3 öncelikli firmadan (Kachlan, Al Marmara, SIDCO) başlayarak ilk dalga olarak kullanılabilir.</li>
+</ol>
+<p><strong>Callypso'nun Yener için somut katkısı:</strong> Bu çalışma tek bir HS kodundan yola çıkarak resmi kaynaklarla doğrulanmış 16 potansiyel alıcıya, bunların 6'sında 10 güncel karar vericiye ve 5 öncelikli firma için hazır temas taslaklarına ulaştı. Pilotta bu akış, Yener'in onayıyla temas, numune ve teklif takibine bağlanır.</p>
+<hr />
+<h2 id="19-kaynakca-ve-arastrma-tarihleri">19. Kaynakça ve araştırma tarihleri</h2>
+<p>Tüm kaynaklar <strong>9 Aralık 2026</strong> tarihinde erişildi.</p>
+<p><strong>Yener Gıda</strong>
+- Ana sayfa (TR): https://www.yenergida.com/tr-TR/AnaSayfa · (EN): https://www.yenergida.com/en-US/HomePage
+- Kurumsal: https://www.yenergida.com/tr-TR/Kurumsal/2/0
+- Servisler: https://www.yenergida.com/tr-TR/Servisler/3/0
+- Uygulama ve Formül Geliştirme Laboratuvarı: https://www.yenergida.com/tr-TR/uygulama-ve-formul-gelistirme-laboratuvari/3/28/0
+- Kozmetik: https://www.yenergida.com/tr-TR/Kozmetik/9/0
+- Gıda: https://www.yenergida.com/tr-TR/Gida/7/0
+- Lojistik: https://www.yenergida.com/tr-TR/lojistik/58/0
+- LinkedIn: https://tr.linkedin.com/company/yener-gida-ve-endistriyel-kimya-san-ve-tic-a-s
+- MTEC profili: https://mtec-sc.org/life-sciences/yener-gida-ve-endustriyel-kimya-san-ve-tic-a-s</p>
+<p><strong>Tarife</strong>
+- UK Trade Tariff, pozisyon 3302: https://www.trade-tariff.service.gov.uk/headings/3302
+- UK Trade Tariff, 3302909000: https://www.trade-tariff.service.gov.uk/commodities/3302909000
+- USITC HTS (3302.90): https://hts.usitc.gov/
+- AB TARIC karşılığı (Tullikoodit): https://tullikoodit.fi/en/3302909000/mixtures-of-odoriferous-substances-and-other
+- Türk 12 haneli tarife, Fasıl 33: https://www.ithalatihracat.biz/?pnum=4466</p>
+<p><strong>Ticaret verisi (UN Comtrade genel önizleme API'si, HS 330290)</strong>
+- Dünya ithalatı: https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&amp;partnerCode=0&amp;cmdCode=330290&amp;flowCode=M (2023 ve 2024 için <code>period</code> değiştirildi)
+- Türkiye ihracatı: https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=792&amp;period=2025&amp;cmdCode=330290&amp;flowCode=X
+- Suudi Arabistan ithalatı (tedarikçiler): https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=682&amp;period=2025&amp;cmdCode=330290&amp;flowCode=M
+- Mısır ithalatı (tedarikçiler): https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=818&amp;period=2025&amp;cmdCode=330290&amp;flowCode=M
+- Irak ayna verisi: https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&amp;partnerCode=368&amp;cmdCode=330290&amp;flowCode=X</p>
+<p><strong>Potansiyel müşteriler (resmi siteler)</strong> — bağlantılar bölüm 8'de ve CSV dosyasında.</p>
+<p><strong>Diğer</strong>
+- Civgin Global, Irak'a Türk kozmetiği ithalatı: https://civginglobal.com/en/insights/import-turkish-cosmetics-into-iraq-kurdistan
+- BW Confidential, Beautyworld Middle East: https://www.bwconfidential.com/beautyworld-middle-east-kicks-off/
+- Callypso Export Agent demo: https://callypsoagent-callypso-export-agent.vercel.app/</p>
+<p><strong>Araçlar:</strong> Apify Google Search Scraper (3 çalıştırma, 52 sorgu, ~0,24 $), UN Comtrade API, doğrudan web sitesi kontrolü. Apollo bu çalışmada kullanılamadı.</p></main>
+<footer class="wrap">Callypso · Bu sayfa Yener Gıda ile paylaşılmak üzere hazırlanmış ön çalışmadır. Firmalar doğrulanmış müşteri veya ithalatçı değildir. E-posta taslakları gönderilmemiştir.</footer>
+</body></html>
