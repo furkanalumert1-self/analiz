@@ -40,6 +40,7 @@ add(f"""
     <h1>PechoM için uluslararası müşteri bulma: örnek pazar ve aday analizi</h1>
     <p class="lead">Bu doküman, PechoM'un resmî web sitesinde sunduğu hizmet ve çözümlere dayanarak hazırlanmış bir <b>örnek ön analizdir</b>.
     Hedef ülkeler, öncelikli hizmetler ve kapasite bilgisi henüz PechoM'dan alınmadığı için pazar ve aday önerileri <b>doğrulanacak hipotez</b> olarak sunulmuştur.</p>
+    <p><a href="PechoM_Callypso_Ornek_Analiz.pdf" style="color:#fff;font-weight:600">⬇ 6 sayfalık PDF özetini indir</a></p>
     <div class="legend">{tag('D')} {tag('B')} {tag('H')} {tag('T')}</div>
   </div>
 </header>
