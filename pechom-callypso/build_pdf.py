@@ -23,13 +23,19 @@ P.append(page(1, "", f"""
 <div class="cover"><p class="eye">Örnek çalışma · Aralık 2026</p>
 <h1>PechoM için uluslararası müşteri bulma:<br>örnek pazar ve aday analizi</h1>
 <p class="lead">PechoM'un resmî web sitesinde sunduğu hizmet ve çözümlere dayanan örnek ön analizdir. Hedef ülke, öncelikli hizmet ve kapasite bilgisi henüz PechoM'dan alınmadığından pazar ve aday önerileri <b>doğrulanacak hipotez</b>dir.</p></div>
-<h3>Yönetici özeti · resmî kaynaklardan beş gözlem</h3><ol class="obs">{obs}</ol>
+<h3>Yönetici özeti · PechoM hakkında 5 tespit</h3><ol class="obs">{obs}</ol>
 <div class="g3">
 <div class="box"><h4>Örnek kapsam</h4><p>① Enerji: trafo/reaktör mantolama, kabin, bariyer + transformatör test odası<br>② Üretim hatları: pres atölyesi haritalandırma ve kabin</p></div>
 <div class="box"><h4>Pazar hipotezleri</h4><p>1 Suudi Arabistan<br>2 Katar<br>3 İspanya<br><small>Kaynaklı sinyal yoğunluğuna göre; PechoM'un ticari önceliği değildir.</small></p></div>
-<div class="box"><h4>Çıktılar</h4><p>15 kaynaklı şirket (12 alıcı, 3 kanal/partner), sinyal değerlendirme yöntemi, lead sonrası adımlar ve yanıt yönetimi tabloları, ilk görüşme soruları, pilot önerisi.</p></div></div>
-<p class="note"><b>Yöntem:</b> resmî siteler, sektör yayınları ve kamuya açık kurumsal kaynaklar; Apify ile ~54 hedefli web araması. <b>Konşimento / Bill of Lading, gümrük veya sevkiyat kaydı kullanılmadı.</b> Apollo bu örnek turda sorgulanmadı; bu nedenle kişi adı/e-posta yok, yalnızca karar verici fonksiyonları verildi. Kamuya açık profil veya Apollo kaydı iletişim izni anlamına gelmez.</p>
-<h3>İlk görüşmede netleştirmek istediklerimiz</h3><ol class="qs two s"><li>Öncelikli çözüm alanı (enerji/trafo, üretim hatları, test odaları)?</li><li>Katar, İspanya, İtalya, Danimarka, Kore dışında hedef veya kapsam dışı ülkeler?</li><li>Öncelikli kanal: son kullanıcı, OEM, EPC, yerel partner?</li><li>Yurt dışında sunulabilen adımlar: uzaktan mühendislik, ölçüm, üretim, montaj, süpervizörlük, servis?</li><li>Dış pazarda paylaşılabilecek referans, vaka ve teknik dokümanlar?</li><li>Omterra, Schuler, Hitachi Energy ilişkilerinin hesap sahibi; diğer birimlere temas uygun mu?</li><li>Fırsat, teklif ve takipler bugün nasıl yönetiliyor?</li><li>Bu çalışmanın faydalı olduğunu gösterecek çıktı ne olur?</li></ol>
+<div class="box"><h4>Çıktılar</h4><p>15 aday şirket (12 alıcı, 3 kanal/partner), sinyal değerlendirme yöntemi, lead sonrası adımlar ve yanıt yönetimi, pilot önerisi.</p></div></div>
+<h3>Öne çıkan 3 fırsat</h3>
+<table class="t sm"><thead><tr><th style="width:28%">Şirket</th><th>Neden şimdi?</th><th style="width:24%">PechoM çözümü</th></tr></thead><tbody>
+<tr><td><b>Omterra (eski Siemens Energy)</b><br><span class="s">Suudi Arabistan · trafo üreticisi</span></td><td>Kasım 2026'da Saudi Energy ile 7 yıllık trafo tedarik anlaşması imzaladı; Dammam fabrikasını büyütüyor.</td><td>Fabrikada uygulanan mantolama, test odası</td></tr>
+<tr><td><b>Elsewedy Cables Qatar</b><br><span class="s">Katar · trafo merkezi yüklenicisi</span></td><td>Konut alanları büyüyen Semaisma'da 400 kV trafo merkezi işine Aralık 2026'da başlıyor.</td><td>Trafo kabini / gürültü bariyeri, ölçüm</td></tr>
+<tr><td><b>CEER Motors</b><br><span class="s">Suudi Arabistan · otomotiv</span></td><td>Yeni fabrikasına Schuler tam otomatik pres atölyesi kuruluyor; ilk araçların tanıtımı Eylül 2026 için duyurulmuştu.</td><td>Pres kabini, gürültü haritalandırma</td></tr>
+</tbody></table>
+<p class="s">Bunlar satın alma niyeti değil, tarihli ve kaynaklı yatırım sinyalleridir; ihtiyaç ilk temasta doğrulanır.</p>
+<p class="note"><b>Yöntem:</b> Resmî siteler, sektör yayınları ve açık kaynaklar taranarak hazırlandı. Konşimento veya gümrük verisi kullanılmadı. Bu örnekte kişi adı/e-posta yer almıyor; yalnızca hangi rollere ulaşılması gerektiği belirtildi.</p>
 """))
 
 # ---------- 2

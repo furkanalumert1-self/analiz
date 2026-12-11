@@ -88,11 +88,11 @@ PROFILE = [
 ]
 
 OBS = [
-    ("Proje bazlı mühendislik + kendi üretimi birlikte sunuluyor.", "Ölçüm → analiz/tasarım → mekanik tasarım → üretim → montaj/süpervizörlük zinciri sitede ve Doha/Fagor haberlerinde aynı sırayla anlatılıyor; üretim beyanı akustik panel, cam ve kabin/ses kontrol sistemleriyle sınırlı.", ["mt", "n_hitachi_qa", "n_fagor"]),
-    ("Yurt dışı izi en güçlü olarak trafo OEM'leri ve pres üreticileri etrafında.", "Haberler: Hitachi Energy için Doha'da 2×275 MVA trafo kabini (Nisan 2025), Fagor Arrasate için İspanya'da ~460 m² pres kabini (Ağustos 2026), İtalya'da pres kabini (2021), Energinet ölçümleri (2019), SGB-SMIT ve GE görüşmeleri. Transformer Magazine (Mayıs 2026) GE Vernova ile ~10 yıllık ortaklık ve Hitachi Energy, Hyundai Electric, BEST ile çalışmayı aktarıyor.", ["n_hitachi_qa", "n_fagor", "n_italya", "n_energinet", "tm_pechom"]),
-    ("Enerji sektörüne güncel ve görünür bir pazarlama yatırımı var.", "Industry Navigator Dubai (Nisan 2025) ve Viyana (Ekim 2026) konferansları, Hitachi Energy Channel Partner Days (Şubat 2026), CIGRE (Kasım 2025). Bu, trafo OEM'lerine yönelik ilişki kurma kanalının zaten çalıştığını gösteriyor.", ["n_dubai", "n_vienna", "n_cpd"]),
-    ("Garanti ve performans dili güçlü, ancak kapsamı projeye bağlı.", "Site ve haberlerde 'ses düşüm garantisi', 10–12 dB(A) (mantolama), 20–40 dB(A) (kabin) ifadeleri şirket beyanı olarak yer alıyor; bu analiz bunları bağımsız doğrulanmış performans olarak kullanmıyor.", ["sv", "mant", "kabin"]),
-    ("Kore'de temsilcilik anlaşması var; diğer ülkelerde partner yapısı sitede görünmüyor.", "Mart 2024 haberi Kore için ilk temsilcilik anlaşmasından söz ediyor. Diğer pazarlarda yerel montaj/servis ortağı bilgisi kaynaklarda yok → teyit sorusu.", ["n_kore"]),
+    ("Ne yapıyor:", "Endüstriyel gürültü sorununu uçtan uca çözüyor: ölçüm, tasarım, üretim ve montaj tek elden. Kendi üretimi akustik panel, cam ve kabinlerle sınırlı.", ["mt", "n_hitachi_qa"]),
+    ("Yurt dışı deneyimi:", "Katar (Hitachi Energy için trafo kabini, 2025), İspanya (Fagor Arrasate için pres kabini, 2026), İtalya (pres kabini, 2021), Danimarka (gürültü ölçümü, 2019).", ["n_hitachi_qa", "n_fagor", "n_italya", "n_energinet"]),
+    ("En güçlü alan enerji:", "Büyük trafo üreticileriyle çalışıyor (GE Vernova, Hitachi Energy, Hyundai Electric) ve trafo sektörü konferanslarında düzenli yer alıyor.", ["tm_pechom", "n_vienna", "n_cpd"]),
+    ("Performans iddiaları şirket beyanı:", "Ses düşüm garantisi ve dB değerleri sitede yer alıyor; bu analizde bağımsız doğrulanmış kabul edilmedi.", ["sv", "mant", "kabin"]),
+    ("Yurt dışı partner yapısı belirsiz:", "Kore'de temsilci var (2024); diğer ülkelerde yerel montaj/servis ortağı bilgisi yok, PechoM'a sorulacak.", ["n_kore"]),
 ]
 
 # ---------------------------------------------------------------- 4. segment eşleşmesi

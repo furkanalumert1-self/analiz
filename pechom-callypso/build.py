@@ -56,7 +56,7 @@ add(f"""
 obs = "".join(f"<li><b>{esc(a)}</b> {b} {cite(k)}</li>" for a, b, k in OBS)
 add(f"""
 <section id="s1"><h2><span>1</span> Yönetici özeti</h2>
-<p>PechoM, gürültü problemini ölçümden kuruluma kadar uçtan uca ele alan, Bursa merkezli bir endüstriyel akustik mühendislik ve çözüm şirketi olarak kendini tanımlıyor {cite(['kurumsal'])}. Resmî kaynaklardan çıkan beş gözlem:</p>
+<p>PechoM, gürültü problemini ölçümden kuruluma kadar uçtan uca ele alan, Bursa merkezli bir endüstriyel akustik mühendislik ve çözüm şirketi olarak kendini tanımlıyor {cite(['kurumsal'])}. PechoM hakkında 5 tespit:</p>
 <ol class="obs">{obs}</ol>
 <div class="grid3">
   <div class="card"><h4>Seçilen örnek kapsam</h4><p>① Enerji: trafo/reaktör mantolama, kabin ve bariyer (+ transformatör test odası)<br>② Üretim hatları: pres atölyesi gürültü haritalandırma ve kabin</p></div>
