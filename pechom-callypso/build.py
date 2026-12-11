@@ -36,7 +36,7 @@ add = S.append
 add(f"""
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow">Örnek çalışma · PechoM × Callypso · Kontrol tarihi {CHECK}</p>
+    <p class="eyebrow">Örnek çalışma · PechoM × CallypsoTech · Kontrol tarihi {CHECK}</p>
     <h1>PechoM için uluslararası müşteri bulma: örnek pazar ve aday analizi</h1>
     <p class="lead">Bu doküman, PechoM'un resmî web sitesinde sunduğu hizmet ve çözümlere dayanarak hazırlanmış bir <b>örnek ön analizdir</b>.
     Hedef ülkeler, öncelikli hizmetler ve kapasite bilgisi henüz PechoM'dan alınmadığı için pazar ve aday önerileri <b>doğrulanacak hipotez</b> olarak sunulmuştur.</p>
@@ -46,8 +46,8 @@ add(f"""
 </header>
 <nav class="toc wrap">
   <a href="#s1">1 Özet</a><a href="#s2">2 Profil</a><a href="#s3">3 Ayrım</a><a href="#s4">4 Segmentler</a><a href="#s5">5 Kapsam</a>
-  <a href="#s6">6 Pazarlar</a><a href="#s7">7 Yöntem</a><a href="#s8">8 Adaylar</a><a href="#s9">9 Sinyaller</a><a href="#s10">10 İlk temas</a>
-  <a href="#s11">11 Callypso</a><a href="#s12">12 Sorular</a><a href="#s13">13 Pilot</a><a href="#s14">14 Kaynakça</a>
+  <a href="#s6">6 Pazarlar</a><a href="#s7">7 Yöntem</a><a href="#s8">8 Adaylar</a><a href="#s9">9 Sinyaller</a><a href="#s10">10 Lead sonrası</a>
+  <a href="#s11">11 CallypsoTech akışı</a><a href="#s12">12 Sorular</a><a href="#s13">13 Pilot</a><a href="#s14">14 Kaynakça</a>
 </nav>
 <main class="wrap">
 """)
@@ -61,7 +61,7 @@ add(f"""
 <div class="grid3">
   <div class="card"><h4>Seçilen örnek kapsam</h4><p>① Enerji: trafo/reaktör mantolama, kabin ve bariyer (+ transformatör test odası)<br>② Üretim hatları: pres atölyesi gürültü haritalandırma ve kabin</p></div>
   <div class="card"><h4>Pazar hipotezleri</h4><p>1. Suudi Arabistan · 2. Katar · 3. İspanya<br><small>Sıralama kaynaklı sinyal yoğunluğuna göre; PechoM'un ticari önceliği değildir.</small></p></div>
-  <div class="card"><h4>Örnek çıktı</h4><p>15 kaynaklı şirket (12 alıcı adayı, 3 kanal/partner/mevcut ilişki), tarihli sinyaller, 2 ilk temas taslağı, Callypso akış eşlemesi, 8 soru, ölçülebilir pilot önerisi.</p></div>
+  <div class="card"><h4>Örnek çıktı</h4><p>15 kaynaklı şirket (12 alıcı adayı, 3 kanal/partner/mevcut ilişki), tarihli sinyaller, lead sonrası adım ve yanıt yönetimi tabloları, CallypsoTech akış eşlemesi, 8 soru, ölçülebilir pilot önerisi.</p></div>
 </div>
 <p class="note">Bu çalışmada <b>konşimento / Bill of Lading, gümrük veya sevkiyat kaydı kullanılmamıştır</b>. Araştırma resmî web siteleri, sektör yayınları ve kamuya açık kurumsal kaynaklarla yapılmıştır; Apollo bu örnek turda sorgulanmadı (ayrıntı: <a href="#s7">Bölüm 7</a>).</p>
 </section>
@@ -222,38 +222,36 @@ sig = [
     ("12.05.2026 / 13.05.2026", "Renault İspanya projeleri durdurdu; Gestamp İspanya dışı büyümeye odaklı", "Olumsuz sinyal", "yüksek", ["renault_es", "gestamp26"]),
 ]
 rows = "".join(f"<tr><td>{a}</td><td>{esc(b)}</td><td>{c}</td><td>{d}</td><td>{cite(k)}</td></tr>" for a, b, c, d, k in sig)
+crit = "".join(f"<tr><td><b>{esc(a)}</b></td><td>{esc(b)}</td><td>{esc(c)}</td></tr>" for a, b, c in SIG_CRITERIA)
+lvl = "".join(f"<tr><td><b>{esc(a)}</b></td><td>{esc(b)}</td><td>{esc(c)}</td></tr>" for a, b, c in CONF_LEVELS)
+card = "".join(f"<dt>{esc(a)}</dt><dd>{esc(b)}</dd>" for a, b in SIG_CARD)
+dlv = "".join(f"<li>{esc(x)}</li>" for x in SIG_DELIVERY)
 add(f"""
-<section id="s9"><h2><span>9</span> Satın alma / proje sinyalleri ve güven düzeyleri</h2>
-<p>Sinyaller yatırım veya proje varlığını gösterir; <b>akustik çözüm satın alma niyetinin kanıtı değildir</b>. Güncel sinyal bulunamayan adaylarda (VW Navarra, Audiotec) bu açıkça yazılmıştır.</p>
+<section id="s9"><h2><span>9</span> Satın alma / proje sinyalleri: nasıl değerlendiriyor ve iletiyoruz</h2>
+<p>Sinyaller yatırım veya proje varlığını gösterir; <b>akustik çözüm satın alma niyetinin kanıtı değildir</b>. CallypsoTech her sinyali aşağıdaki kriterlerle değerlendirir, güven düzeyini belirler ve PechoM'a standart bir kart formatında iletir.</p>
+<h3>Değerlendirme kriterleri</h3>
+<div class="tw"><table><thead><tr><th>Kriter</th><th>Sorulan soru</th><th>Nasıl derecelendirilir</th></tr></thead><tbody>{crit}</tbody></table></div>
+<div class="grid2">
+<div><h3>Güven düzeyleri</h3><div class="tw"><table><thead><tr><th>Düzey</th><th>Koşul</th><th>Bu çalışmadan örnek</th></tr></thead><tbody>{lvl}</tbody></table></div>
+<h3>PechoM'a nasıl iletiyoruz</h3><ul>{dlv}</ul></div>
+<div class="card"><h4>Örnek sinyal kartı</h4><dl>{card}</dl></div>
+</div>
+<h3>Bu çalışmada bulunan sinyaller</h3>
 <div class="tw"><table><thead><tr><th>Tarih</th><th>Sinyal</th><th>Tür</th><th>Güven</th><th>Kaynak</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="small">Güncel sinyal bulunamayan adaylarda (VW Navarra, Audiotec) bu açıkça yazılmıştır.</p>
 </section>
 """)
 
-# ---------------------------------------------------------------- 10 ilk temas
+# ---------------------------------------------------------------- 10 lead sonrası süreç
+st = "".join(f"<tr><td>{a}</td><td><b>{esc(b)}</b></td><td>{esc(c)}</td><td>{esc(d)}</td><td>{esc(e)}</td></tr>" for a, b, c, d, e in LEAD_STEPS)
+rs = "".join(f"<tr><td><b>{esc(a)}</b></td><td>{esc(b)}</td><td>{esc(c)}</td><td>{esc(d)}</td><td>{esc(e)}</td></tr>" for a, b, c, d, e in RESPONSES)
 add(f"""
-<section id="s10"><h2><span>10</span> İlk temas örnekleri (taslak – gönderilmez)</h2>
-<p class="note">Bu taslaklar müşteriye gönderilmeden önce PechoM'un onayından geçmelidir. Referans, vaka, görsel ve teknik beyanların (ör. Doha projesi, Fagor) kullanım izni ayrıca alınmalıdır. Taslaklarda kaynaksız ses düşümü, maliyet, garanti, termin veya fiyat iddiası yoktur.</p>
-<div class="grid2">
-<div class="mail"><h4>Taslak A · Omterra Dammam (trafo OEM) · İngilizce</h4>
-<p><b>Subject:</b> Low-noise transformers for the Saudi Energy framework – factory-applied acoustic jacketing</p>
-<p>Dear [Name],</p>
-<p>I read that Omterra signed a seven-year framework with Saudi Energy and is expanding the Dammam factory. Where specifications call for low-noise power transformers or reactors, noise treatment often has to be decided before manufacturing starts.</p>
-<p>PechoM is an acoustic engineering company in Bursa, Türkiye. One of our approaches is acoustic jacketing: project-specific material combinations fixed to the tank surface, which can be applied at the factory where the transformer is built. We also design transformer test rooms and enclosures.</p>
-<p>Would a short technical note comparing jacketing and enclosure options for your typical ratings be useful? If so, I would be glad to send it, or to arrange a 20-minute call with our engineering team.</p>
-<p>Best regards,<br>[Name] · PechoM</p>
-<p class="small">Bağlantı: {cite(['omterra','mant'])} — performans rakamı bilinçli olarak kullanılmadı; PechoM onayıyla teknik notta verilebilir.</p></div>
-<div class="mail"><h4>Taslak B · Elsewedy Cables Qatar (EPC) · İngilizce</h4>
-<p><b>Subject:</b> Semaisma-8 400 kV – noise assessment at design stage</p>
-<p>Dear [Name],</p>
-<p>Congratulations on the Semaisma-8 400 kV super substation award from KAHRAMAA. As new residential areas grow around Semaisma, noise at the site boundary may become a design topic.</p>
-<p>PechoM provides acoustic measurement, design and supervision for substations, including transformer enclosures and noise barriers, and has delivered transformer enclosure work in Doha [reference to be used only with permission].</p>
-<p>If noise criteria are part of the project specification, would a short needs-assessment call with your design team be helpful? We can also share our technical approach in writing first.</p>
-<p>Best regards,<br>[Name] · PechoM</p>
-<p class="small">Bağlantı: {cite(['elsewedy','kabin','bar'])} — Arapça versiyon PechoM tercihine göre eklenebilir.</p></div>
-</div>
-<h3>Olumlu yanıt sonrası gereken bilgiler</h3>
-<div class="chips">{''.join(f'<span>{x}</span>' for x in ['Saha / ekipman kapsamı (trafo gücü, adet, yerleşim)','Başlangıç ölçümü ve gürültü kriterleri','Hedef performans ve ölçüm noktası','Çizim / veri paylaşımı','Saha ziyareti ve erişim izinleri','Proje takvimi','Uygulanacak standartlar','Sorumluluk sınırları','Montaj / yerel partner','Kabul testi','Garanti kapsamı','Teklif ve sözleşme koşulları'])}</div>
-<p class="small">PechoM teyidi olmadan teknik çözüm veya ticari teklif üretilmez.</p>
+<section id="s10"><h2><span>10</span> Lead bulunduktan sonra: incelenen adımlar ve yanıt yönetimi</h2>
+<h3>Lead sonrası inceleme adımları</h3>
+<div class="tw"><table><thead><tr><th>#</th><th>Adım</th><th>Ne inceleniyor</th><th>Çıktı</th><th>Sorumlu / onay</th></tr></thead><tbody>{st}</tbody></table></div>
+<h3>Gelen yanıtlar nasıl ele alınıyor</h3>
+<div class="tw"><table><thead><tr><th>Yanıt türü</th><th>Örnek</th><th>Nasıl değerlendiriliyor</th><th>Sonraki adım</th><th>Karar / onay</th></tr></thead><tbody>{rs}</tbody></table></div>
+<p class="small">Müşteriye giden her mesaj, teknik cevap, fiyat, kapsam, termin ve garanti beyanı PechoM onayından geçer. Olumlu yanıt sonrası istenen bilgiler: saha/ekipman kapsamı, başlangıç ölçümü ve gürültü kriterleri, hedef performans, çizim/veri, saha ziyareti, takvim, standartlar, sorumluluk sınırları, montaj/yerel partner, kabul testi, garanti, teklif ve sözleşme koşulları.</p>
 </section>
 """)
 
@@ -264,14 +262,14 @@ flow = [
     ("3", "Sinyal ↔ PechoM çözümü eşleşmesinin kaydı", "Kısmi: aday durumları (Aday → Listede → Taslak → Temas → Yanıt → Fırsat)", "Çözüm etiketi (mantolama/kabin/bariyer/haritalama/test odası), güven düzeyi"),
     ("4", "İnsan onayına sunulan kişiselleştirilmiş ilk temas", "Var: taslaklar 'Onaylar' ekranında onay bekler", "PechoM'a özel şablon; referans izni kontrol kutusu"),
     ("5", "Teknik soru / proje talebi / saha incelemesi / partnerlik sınıflandırması", "Kısmi: gelen talep inceleme akışı (ürün siparişi örneği)", "Proje bazlı talep tipleri"),
-    ("6", "Eksik teknik/ticari bilgilerin belirlenmesi, uzman onayına yönlendirme", "Kısmi: eksik bilgi sorusu (model, teslimat şehri)", "Akustik veri kontrol listesi (Bölüm 10); mühendis onay adımı"),
+    ("6", "Eksik teknik/ticari bilgilerin belirlenmesi, uzman onayına yönlendirme", "Kısmi: eksik bilgi sorusu (model, teslimat şehri)", "Akustik veri kontrol listesi ve yanıt tipleri (Bölüm 10); mühendis onay adımı"),
     ("7", "Onaylı kapsamla teklif hazırlama desteği", "Demo katalog fiyatıyla teklif hesaplar", "Katalog fiyatı yerine proje kapsamı; fiyat/termin yalnızca PechoM girişiyle"),
     ("8", "Teklif, toplantı, saha ziyareti sonrası takip", "Var: yanıtsız teklif takibi ve takip taslağı", "Toplantı/saha ziyareti tetikleyicileri"),
     ("9", "Fırsat aşaması ve ölçülebilir sonuç takibi", "Kısmi: genel bakış sayaçları", "CRM entegrasyonu (PechoM'un kullandığı sistem teyit edilmeli)"),
 ]
 rows = "".join(f"<tr><td>{a}</td><td>{esc(b)}</td><td>{esc(c)}</td><td>{esc(d)}</td></tr>" for a, b, c, d in flow)
 add(f"""
-<section id="s11"><h2><span>11</span> Callypso Export Agent demo akışının PechoM'a uyumu</h2>
+<section id="s11"><h2><span>11</span> CallypsoTech ihracat satış akışı (Callypso Export Agent demosu) ve PechoM'a uyumu</h2>
 <p><b>Demo hakkında doğrulanan durum</b> ({CHECK}) {cite(['demo'])}: Demo, kurgusal bir şirket (<i>Atlas Office Furniture</i>, İnegöl) ve kurgusal müşteri/teklif verisiyle çalışıyor. Arayüzde ve kodda "Bu demo gerçek bir yapay zekâ modeline bağlı değil; yalnızca tanımlı demo komutlarını çalıştırabilirim" ve "Demo gönderimi tamamlandı; gerçek e-posta gönderilmedi" ifadeleri yer alıyor. Demo <b>gerçek müşteri araştırması, CRM entegrasyonu, teknik teklif, e-posta gönderimi veya otomatik takip yapmıyor</b>; akışı göstermek içindir. Demo verileri PechoM verisi değildir.</p>
 <div class="tw"><table><thead><tr><th>#</th><th>PechoM için gereken adım</th><th>Demoda bugün</th><th>PechoM uyarlaması / gereken entegrasyon</th></tr></thead><tbody>{rows}</tbody></table></div>
 <div class="card"><h4>İnsan onayı korunacak noktalar</h4><p>Müşteriye giden her mesaj · teknik çözüm önerisi · performans/garanti beyanı · fiyat · kapsam · termin · partner taahhüdü · sözleşme öncesi tüm adımlar. Ajan taslak hazırlar ve hatırlatır; karar ve gönderim PechoM ekibindedir.</p></div>
@@ -334,7 +332,7 @@ add(f"""
 <ol class="refs">{li}</ol>
 </section>
 </main>
-<footer class="wrap"><p>Hazırlayan: Callypso · PechoM için örnek analiz · {CHECK}. Bu doküman müşteri ile paylaşım amaçlı bir ön çalışmadır; satış, proje veya gelir sonucu garantisi vermez.</p></footer>
+<footer class="wrap"><p>Hazırlayan: CallypsoTech · PechoM için örnek analiz · {CHECK}. Bu doküman müşteri ile paylaşım amaçlı bir ön çalışmadır; satış, proje veya gelir sonucu garantisi vermez.</p></footer>
 """)
 
 CSS = """
@@ -384,7 +382,7 @@ JS = """document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{d
 page = f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>PechoM × Callypso – Uluslararası Müşteri Bulma Örnek Analizi</title>
+<title>PechoM × CallypsoTech – Uluslararası Müşteri Bulma Örnek Analizi</title>
 <style>{CSS}</style></head><body>
 {''.join(S)}
 <script>{JS}</script></body></html>"""

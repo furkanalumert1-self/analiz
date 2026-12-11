@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""PechoM × Callypso örnek analiz verisi. Kontrol tarihi: 11 Aralık 2026."""
+"""PechoM × CallypsoTech örnek analiz verisi. Kontrol tarihi: 11 Aralık 2026."""
 
 CHECK = "11.12.2026"
 P = "https://pechom.com.tr"
@@ -287,3 +287,63 @@ CANDS = [
 ]
 
 EXISTING = "Hitachi Energy (Katar/İspanya birimleri), GE Vernova, Hyundai Electric, BEST, SGB-SMIT ve sitede adı geçen diğer şirketler PechoM'un mevcut veya geçmiş ilişkileri olarak görünüyor; bu nedenle aday listesine 'yeni müşteri' olarak alınmadı. Bu gruplar içinde yeni birim/ülke genişlemesi ayrı bir hesap planı konusudur."
+
+# ---------------------------------------------------------------- lead sonrası süreç
+LEAD_STEPS = [
+    ("1", "Şirket doğrulama", "Resmî site, faaliyet alanı, tesis/lokasyon, şirket türü; PechoM referans ve haber listesiyle çakışma kontrolü (mevcut müşteri mi?)", "Doğrulanmış şirket kaydı + 'alıcı / kanal / mevcut ilişki' sınıfı", "CallypsoTech"),
+    ("2", "Çözüm uyumu", "Hangi PechoM çözümü neden uygun (trafo gücü, reaktör, pres hattı, test alanı, konut yakınlığı)", "Çözüm etiketi + kısa gerekçe (hipotez olarak)", "CallypsoTech"),
+    ("3", "Sinyal taraması", "Yatırım, ihale, sözleşme, yeni tesis/hat, kapasite artışı, kariyer ilanı, çevre/gürültü gündemi; tarih ve kaynak", "Sinyal kartı (bkz. değerlendirme tablosu)", "CallypsoTech"),
+    ("4", "Karar verici fonksiyonu", "Apollo + LinkedIn ile rol ve unvan doğrulama; firma yapısına göre (OEM / şebeke / EPC / tesis) farklı rol", "Fonksiyon + doğrulanmışsa kişi/unvan; bulunamazsa tahmin yok", "CallypsoTech"),
+    ("5", "Erişim yolu", "Doğrudan temas, OEM veya EPC üzerinden, tedarikçi kaydı/ihale, temsilci (ör. Kore)", "Önerilen giriş kanalı", "CallypsoTech → PechoM görüşü"),
+    ("6", "Uyum ve izin kontrolü", "Ülke/kanal veri kuralları (GDPR vb.), iletişim izni, referans ve vaka kullanım izni, mevcut hesap sahipliği", "'Temas uygun / beklet / temas etme' kararı", "PechoM onayı"),
+    ("7", "Puanlama ve önceliklendirme", "Uygunluk 1–5, güven düzeyi, zamanlama (proje fazı)", "Öncelik sırası (haftalık liste)", "CallypsoTech"),
+    ("8", "Kişiselleştirilmiş ilk temas taslağı", "Tek problem / tek çözüm; kaynaksız performans, fiyat, garanti iddiası yok", "Onaya sunulan taslak", "PechoM onayı (gönderim öncesi)"),
+    ("9", "Gönderim ve takip planı", "Onaylanan mesajın gönderimi, takip tarihleri, fırsat aşaması kaydı", "Takip görevi + CRM/aşama kaydı", "PechoM onayıyla"),
+]
+
+RESPONSES = [
+    ("Olumlu / görüşme kabulü", "\"Konuşalım\", toplantı önerisi", "İhtiyaç değerlendirme şablonu hazırlanır (saha, ekipman, kriter, takvim)", "Teknik toplantı planlanır; PechoM mühendisi katılır", "PechoM"),
+    ("Teknik soru", "dB hedefi, standart, malzeme, termal koşullar", "'Teknik soru' etiketi; eksik bilgiler listelenir", "Cevap taslağı PechoM mühendis onayına gider; onaysız teknik cevap verilmez", "PechoM mühendisi"),
+    ("Proje / teklif talebi (RFQ)", "Şartname, çizim, ekipman listesi gönderimi", "Kapsam kontrol listesi: saha, başlangıç ölçümü, hedef seviye, çizim, takvim, standartlar, kabul testi", "Eksik bilgi talebi taslağı; teklif ve fiyat yalnızca PechoM tarafından", "PechoM satış + mühendislik"),
+    ("Yönlendirme", "\"Doğru kişi X\" / \"satın almaya yazın\"", "Yeni kişi kaydı; ilk mesajın bağlamı korunur", "Yeni kişiye kısa, bağlama uygun taslak (onaylı)", "PechoM onayı"),
+    ("Tedarikçi kaydı / ihale yönlendirmesi", "\"Vendor registration yapın\", \"ihaleyi takip edin\"", "Kayıt koşulları ve belge listesi çıkarılır", "PechoM'a belge listesi + ihale takvimi", "PechoM"),
+    ("Partnerlik ilgisi", "Yerel firma / OEM ortak çalışma önerisi", "'Partner talebi' sınıfı; rakip olma riski not edilir", "PechoM ile partner modeli değerlendirmesi", "PechoM yönetimi"),
+    ("Şimdi değil / ileride", "\"Proje gelecek yıl\", \"bütçe yok\"", "Belirtilen tarih ve koşul kaydedilir; sinyal izlemeye alınır", "O tarihte takip taslağı hazırlanır", "CallypsoTech → PechoM onayı"),
+    ("Olumsuz / iletişim istemiyor", "\"İlgilenmiyoruz\", \"listeden çıkarın\"", "Kayıt kapatılır; tekrar temas edilmez", "Yok", "—"),
+    ("Yanıt yok", "—", "Takip sayısı ve aralığı PechoM ile belirlenir", "Takip taslağı (onaylı); sonra beklemeye alınır", "PechoM onayı"),
+]
+
+SIG_CRITERIA = [
+    ("Kaynak türü", "Sinyal nereden geliyor?", "A: şirketin/kurumun resmî duyurusu · B: sektör yayını, saygın haber · C: arama özeti, sosyal medya, üçüncü taraf liste"),
+    ("Tazelik", "Ne zaman yayımlandı?", "≤ 6 ay: güncel sinyal · 6–18 ay: destekleyici · > 18 ay: arka plan bilgisi (sinyal sayılmaz) · tarih yok: düşük güven"),
+    ("Şirkete özgülük", "Sinyal bu şirketi ve tesisi adıyla anıyor mu?", "Şirket + tesis/proje adı: tam · yalnızca grup/ülke: kısmi · genel sektör haberi: sinyal değil"),
+    ("PechoM çözüm bağlantısı", "Sinyal bir akustik ihtiyacı ima ediyor mu?", "Doğrudan (ör. konut yakını trafo merkezi, yeni pres hattı, trafo kapasite artışı) · dolaylı (genel yatırım) · yok"),
+    ("Zamanlama / proje fazı", "Proje hangi aşamada?", "İhale / tasarım öncesi en değerli · kurulum: süpervizörlük/ölçüm fırsatı · işletme: haritalandırma/iyileştirme"),
+    ("Erişim", "Karar verici ve satın alma yolu belirlenebilir mi?", "Kişi/fonksiyon + kanal net · yalnızca kurum · belirsiz"),
+    ("Karşı sinyal", "Yatırımı zayıflatan bilgi var mı?", "Proje durdurma, yatırım kesintisi, mevcut tedarikçi bağlılığı → güveni düşürür ve not edilir"),
+]
+
+CONF_LEVELS = [
+    ("Yüksek", "A veya B kaynak + ≤ 6 ay + şirkete özgü + çözümle doğrudan bağlantı", "Omterra Dammam (30.11.2026)"),
+    ("Orta", "B kaynak veya 6–18 ay veya dolaylı çözüm bağlantısı", "Elsewedy Semaisma-8, alfanar Expo 2030"),
+    ("Düşük", "C kaynak, tarih belirsiz veya şirkete özgü değil", "VW Navarra yatırım haberi"),
+]
+
+SIG_CARD = [
+    ("Şirket / tesis", "Omterra – Dammam trafo fabrikası (Suudi Arabistan)"),
+    ("Sinyal", "Saudi Energy ile 7 yıllık HV/EHV trafo ve reaktör çerçeve anlaşması; Dammam fabrikasına ~140 milyon € genişleme (60.000 m²)"),
+    ("Tarih · kaynak", "30.11.2026 · Transformer Magazine (B) · kontrol 11.12.2026"),
+    ("Sinyal türü", "Kapasite artışı + uzun vadeli tedarik sözleşmesi"),
+    ("Çözüm eşleşmesi (hipotez)", "Fabrikada uygulanabilir mantolama; genişleyen kapasite için transformatör test odası"),
+    ("Güven", "Sinyal: yüksek · akustik ihtiyaç: orta (şartnamede düşük gürültü kriteri doğrulanmadı)"),
+    ("Not / teyit", "Omterra logosu PechoM referanslarında — ilişki kapsamı ve hesap sahipliği PechoM'a sorulacak"),
+    ("Önerilen sonraki adım", "Teknik not paylaşımı ve kısa teknik tanışma (PechoM onayından sonra)"),
+]
+
+SIG_DELIVERY = [
+    "Her sinyal yukarıdaki kart formatında, kaynak bağlantısı ve kontrol tarihiyle iletilir.",
+    "Yüksek güvenli sinyaller ayrıca öne çıkarılır; diğerleri düzenli (ör. haftalık) özet listede toplanır — iletim sıklığı PechoM ile belirlenir.",
+    "Her kartta 'satın alma niyeti kanıtı değildir' ayrımı korunur: sinyal yatırım/proje varlığını, eşleşme ise CallypsoTech'in hipotezini gösterir.",
+    "Karşı sinyaller (ör. Renault İspanya, Gestamp) aynı listede gösterilir; olumsuz bilgi gizlenmez.",
+    "PechoM'un geri bildirimi (uygun / uygun değil / mevcut ilişki) kayda alınır ve sonraki taramalar buna göre daraltılır.",
+]

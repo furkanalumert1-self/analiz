@@ -11,7 +11,7 @@ URL = "https://pechom-callypso.vercel.app/"
 
 
 def page(n, title, body):
-    return f"""<section class="pg"><div class="top"><span>PechoM × Callypso · Uluslararası müşteri bulma örnek analizi</span><span>{n} / 6</span></div>
+    return f"""<section class="pg"><div class="top"><span>PechoM × CallypsoTech · Uluslararası müşteri bulma örnek analizi</span><span>{n} / 6</span></div>
 {('<h2>' + title + '</h2>') if title else ''}{body}
 <div class="foot">Kontrol tarihi {CHECK} · Etiketler: <b class="ok">D</b> doğrulanmış · <b class="cl">B</b> şirket beyanı · <b class="hy">H</b> hipotez · <b class="q">T</b> PechoM teyidi · Kaynaklı tam sürüm: {URL}</div></section>"""
 
@@ -27,8 +27,9 @@ P.append(page(1, "", f"""
 <div class="g3">
 <div class="box"><h4>Örnek kapsam</h4><p>① Enerji: trafo/reaktör mantolama, kabin, bariyer + transformatör test odası<br>② Üretim hatları: pres atölyesi haritalandırma ve kabin</p></div>
 <div class="box"><h4>Pazar hipotezleri</h4><p>1 Suudi Arabistan<br>2 Katar<br>3 İspanya<br><small>Kaynaklı sinyal yoğunluğuna göre; PechoM'un ticari önceliği değildir.</small></p></div>
-<div class="box"><h4>Çıktılar</h4><p>15 kaynaklı şirket (12 alıcı adayı, 3 kanal/partner), tarihli sinyaller, 2 ilk temas taslağı, Callypso akış eşlemesi, 8 soru, pilot önerisi.</p></div></div>
+<div class="box"><h4>Çıktılar</h4><p>15 kaynaklı şirket (12 alıcı, 3 kanal/partner), sinyal değerlendirme yöntemi, lead sonrası adımlar ve yanıt yönetimi tabloları, ilk görüşme soruları, pilot önerisi.</p></div></div>
 <p class="note"><b>Yöntem:</b> resmî siteler, sektör yayınları ve kamuya açık kurumsal kaynaklar; Apify ile ~54 hedefli web araması. <b>Konşimento / Bill of Lading, gümrük veya sevkiyat kaydı kullanılmadı.</b> Apollo bu örnek turda sorgulanmadı; bu nedenle kişi adı/e-posta yok, yalnızca karar verici fonksiyonları verildi. Kamuya açık profil veya Apollo kaydı iletişim izni anlamına gelmez.</p>
+<h3>İlk görüşmede netleştirmek istediklerimiz</h3><ol class="qs two s"><li>Öncelikli çözüm alanı (enerji/trafo, üretim hatları, test odaları)?</li><li>Katar, İspanya, İtalya, Danimarka, Kore dışında hedef veya kapsam dışı ülkeler?</li><li>Öncelikli kanal: son kullanıcı, OEM, EPC, yerel partner?</li><li>Yurt dışında sunulabilen adımlar: uzaktan mühendislik, ölçüm, üretim, montaj, süpervizörlük, servis?</li><li>Dış pazarda paylaşılabilecek referans, vaka ve teknik dokümanlar?</li><li>Omterra, Schuler, Hitachi Energy ilişkilerinin hesap sahibi; diğer birimlere temas uygun mu?</li><li>Fırsat, teklif ve takipler bugün nasıl yönetiliyor?</li><li>Bu çalışmanın faydalı olduğunu gösterecek çıktı ne olur?</li></ol>
 """))
 
 # ---------- 2
@@ -63,55 +64,37 @@ P.append(page(4, "Potansiyel müşteri ve partner örnekleri (15)", f"""
 """))
 
 # ---------- 5
-P.append(page(5, "İlk temas örnekleri (taslak – PechoM onayı olmadan gönderilmez)", """
-<div class="g2">
-<div class="mail"><h4>A · Omterra Dammam (trafo OEM)</h4>
-<p><b>Subject:</b> Low-noise transformers for the Saudi Energy framework – factory-applied acoustic jacketing</p>
-<p>Dear [Name],</p><p>I read that Omterra signed a seven-year framework with Saudi Energy and is expanding the Dammam factory. Where specifications call for low-noise power transformers or reactors, noise treatment often has to be decided before manufacturing starts.</p>
-<p>PechoM is an acoustic engineering company in Bursa, Türkiye. One of our approaches is acoustic jacketing: project-specific material combinations fixed to the tank surface, which can be applied at the factory where the transformer is built. We also design transformer test rooms and enclosures.</p>
-<p>Would a short technical note comparing jacketing and enclosure options for your typical ratings be useful? I would be glad to send it, or to arrange a 20-minute call with our engineering team.</p><p>Best regards,<br>[Name] · PechoM</p></div>
-<div class="mail"><h4>B · Elsewedy Cables Qatar (EPC)</h4>
-<p><b>Subject:</b> Semaisma-8 400 kV – noise assessment at design stage</p>
-<p>Dear [Name],</p><p>Congratulations on the Semaisma-8 400 kV super substation award from KAHRAMAA. As new residential areas grow around Semaisma, noise at the site boundary may become a design topic.</p>
-<p>PechoM provides acoustic measurement, design and supervision for substations, including transformer enclosures and noise barriers, and has delivered transformer enclosure work in Doha [reference to be used only with permission].</p>
-<p>If noise criteria are part of the project specification, would a short needs-assessment call with your design team be helpful? We can also share our technical approach in writing first.</p><p>Best regards,<br>[Name] · PechoM</p></div></div>
-<p class="note">Taslaklarda kaynaksız ses düşümü, maliyet, garanti, termin, sertifika veya fiyat iddiası yoktur. Doha, Fagor, Schuler gibi vakaların ve referans logolarının kullanımı için PechoM onayı gerekir. Hedef pazar dilinde (Arapça/İspanyolca) versiyon PechoM tercihine göre eklenebilir.</p>
-<h3>Olumlu yanıt sonrası gereken bilgiler</h3>
-<div class="chips"><span>Saha / ekipman kapsamı</span><span>Başlangıç ölçümü ve gürültü kriterleri</span><span>Hedef performans ve ölçüm noktası</span><span>Çizim / veri paylaşımı</span><span>Saha ziyareti ve erişim</span><span>Proje takvimi</span><span>Teknik standartlar</span><span>Sorumluluk sınırları</span><span>Montaj / yerel partner</span><span>Kabul testi</span><span>Garanti</span><span>Teklif ve sözleşme koşulları</span></div>
-<h3>Satın alma / proje sinyalleri – öne çıkanlar</h3>
-<table class="t xs"><tbody>
-<tr><td>30.11.2026</td><td>Omterra – Saudi Energy 7 yıllık ~1,4 milyar € çerçeve + Dammam fabrika genişlemesi (~140 milyon €)</td><td>yüksek</td></tr>
-<tr><td>26.11.2026</td><td>KAHRAMAA – 10 yükleniciyle >QAR 3 milyar şebeke sözleşmesi; 2026 planında 198 ihale</td><td>orta-yüksek</td></tr>
-<tr><td>Kas 2026</td><td>Elsewedy Cables Qatar – Semaisma-8 400 kV, işe başlama Aralık 2026</td><td>orta</td></tr>
-<tr><td>30.09.2026</td><td>Mercedes-Benz Vitoria – 181 milyon € esnek üretim dönüşümü (akustik kapsam belirsiz)</td><td>orta</td></tr>
-<tr><td>24.08.2026</td><td>alfanar – Expo 2030 Riyadh trafo merkezi sözleşmesi</td><td>orta</td></tr>
-<tr><td>Mayıs 2026</td><td>Olumsuz: Renault İspanya yeni projeleri durdurdu; Gestamp İspanya dışı büyümeye odaklı</td><td>yüksek</td></tr>
+crit = "".join(f"<tr><td><b>{esc(x)}</b></td><td>{esc(y)}</td><td>{esc(z)}</td></tr>" for x, y, z in SIG_CRITERIA)
+lvl = "".join(f"<tr><td><b>{esc(x)}</b></td><td>{esc(y)}</td><td>{esc(z)}</td></tr>" for x, y, z in CONF_LEVELS)
+card = "".join(f"<tr><td><b>{esc(x)}</b></td><td>{esc(y)}</td></tr>" for x, y in SIG_CARD)
+dlv = "".join(f"<li>{esc(x)}</li>" for x in SIG_DELIVERY)
+P.append(page(5, "Sinyalleri nasıl değerlendiriyor ve iletiyoruz", f"""
+<p class="s">Sinyal = şirkete özgü, tarihli ve kaynaklı yatırım/proje bilgisi. Yatırım veya proje varlığını gösterir; <b>akustik çözüm satın alma niyetinin kanıtı değildir</b>.</p>
+<table class="t xs"><thead><tr><th style="width:16%">Kriter</th><th style="width:24%">Sorulan soru</th><th>Nasıl derecelendirilir</th></tr></thead><tbody>{crit}</tbody></table>
+<div class="g2"><div><h3>Güven düzeyleri</h3><table class="t xs"><thead><tr><th>Düzey</th><th>Koşul</th><th>Örnek</th></tr></thead><tbody>{lvl}</tbody></table>
+<h3>PechoM'a iletim</h3><ul class="qs s">{dlv}</ul></div>
+<div><h3>Örnek sinyal kartı</h3><table class="t xs card">{card}</table></div></div>
+<h3>Bu çalışmada öne çıkan sinyaller</h3>
+<table class="t xs"><thead><tr><th>Tarih</th><th>Sinyal</th><th>Kaynak türü</th><th>Güven</th></tr></thead><tbody>
+<tr><td>30.11.2026</td><td>Omterra – Saudi Energy 7 yıllık ~1,4 milyar € çerçeve + Dammam fabrika genişlemesi (~140 milyon €)</td><td>B · sektör yayını</td><td>yüksek</td></tr>
+<tr><td>26.11.2026</td><td>KAHRAMAA – 10 yükleniciyle >QAR 3 milyar şebeke sözleşmesi; 2026 planında 198 ihale</td><td>B</td><td>orta-yüksek</td></tr>
+<tr><td>24.06.2026</td><td>KAHRAMAA – batı bölgesi QAR 2,2 milyar sözleşmeler (Voltage Eng., L&amp;T vb.)</td><td>A · resmî duyuru</td><td>yüksek</td></tr>
+<tr><td>Kas 2026</td><td>Elsewedy Cables Qatar – Semaisma-8 400 kV, işe başlama Aralık 2026</td><td>B</td><td>orta</td></tr>
+<tr><td>30.09.2026</td><td>Mercedes-Benz Vitoria – 181 milyon € esnek üretim dönüşümü (akustik kapsam belirsiz)</td><td>B</td><td>orta</td></tr>
+<tr><td>24.08.2026</td><td>alfanar – Expo 2030 Riyadh trafo merkezi sözleşmesi</td><td>B · yalnız başlık</td><td>orta</td></tr>
+<tr><td>Mayıs 2026</td><td>Karşı sinyal: Renault İspanya yeni projeleri durdurdu; Gestamp İspanya dışı büyümeye odaklı</td><td>B</td><td>yüksek</td></tr>
 </tbody></table>
-<p class="s">Sinyaller yatırım/proje varlığını gösterir; akustik çözüm satın alma niyetinin kanıtı değildir.</p>
 """))
 
 # ---------- 6
-flow = [("Şirket araştırması", "Önceden tanımlı kurgusal adayları filtreler", "Apollo + web araştırma; OEM/şebeke/EPC/tesis filtreleri"),
-        ("Kaynak ve sinyal kaydı", "Yok", "Kaynak URL, yayın ve kontrol tarihi alanları"),
-        ("İnsan onaylı ilk temas", "Var (Onaylar ekranı)", "PechoM şablonu + referans izni kontrolü"),
-        ("Talep sınıflandırma, eksik bilgi", "Kısmi (ürün siparişi örneği)", "Proje talebi tipleri, akustik veri kontrol listesi, mühendis onayı"),
-        ("Teklif desteği", "Katalog fiyatıyla hesap", "Proje kapsamı; fiyat/termin yalnızca PechoM girişiyle"),
-        ("Takip ve fırsat aşaması", "Yanıtsız teklif takibi (demo)", "Toplantı/saha ziyareti tetikleyicileri, CRM entegrasyonu")]
-fr = "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td></tr>" for a, b, c in flow)
-qs = ["Örnek çalışmada öncelik verilecek çözüm alanı hangisi?", "Haberlerdeki Katar, İspanya, İtalya, Danimarka, Kore dışında hedef veya kapsam dışı ülkeler?",
-      "Öncelikli kanal: son kullanıcı, OEM, EPC mi, yerel partner mi?", "Yurt dışında hangi adımlar sunulabilir: uzaktan mühendislik, yerinde ölçüm, üretim, montaj, süpervizörlük, servis?",
-      "Hangi referans/vaka ve teknik dokümanlar dış pazarda paylaşılabilir?", "Omterra, Schuler, Hitachi Energy ilişkilerinin hesap sahibi kim; başka birimlere temas uygun mu?",
-      "Fırsat, teklif ve takipler bugün nasıl yönetiliyor (CRM/e-posta/tablo)?", "Bu çalışmanın faydalı olduğunu gösterecek çıktı ne olur?"]
-ql = "".join(f"<li>{esc(q)}</li>" for q in qs)
-P.append(page(6, "Callypso akışı, ilk görüşme soruları ve pilot önerisi", f"""
-<p class="s"><b>Demo durumu</b> <b class="ok">D</b>: Callypso Export Agent demosu kurgusal bir şirket (Atlas Office Furniture) ve kurgusal verilerle çalışır; gerçek yapay zekâ modeline bağlı değildir, gerçek müşteri araştırması, CRM entegrasyonu, teknik teklif veya e-posta gönderimi yapmaz. Akışı göstermek içindir.</p>
-<table class="t xs"><thead><tr><th style="width:24%">PechoM için adım</th><th style="width:30%">Demoda bugün</th><th>Gereken uyarlama / entegrasyon</th></tr></thead><tbody>{fr}</tbody></table>
-<p class="s"><b>İnsan onayı korunur:</b> müşteriye giden her mesaj, teknik çözüm, performans/garanti beyanı, fiyat, kapsam, termin, partner taahhüdü ve sözleşme öncesi tüm adımlar.</p>
-<div class="g2"><div><h3>İlk görüşme için 8 soru</h3><ol class="qs">{ql}</ol></div>
-<div><h3>Sınırlı pilot önerisi <b class="hy">H</b></h3><p class="s">Kapsam: 1 pazar × 1 çözüm (ör. Suudi Arabistan × trafo OEM/EPC). Süre ve hedefler PechoM'un kapasitesi öğrenildikten sonra birlikte belirlenir; toplantı/gelir hedefi uydurulmamıştır.</p>
-<ul class="qs"><li>Kaynakları doğrulanmış aday şirket sayısı</li><li>Doğru karar verici fonksiyonunun bulunma oranı</li><li>Kaynakla doğrulanmış sinyali olan firma sayısı</li><li>İnsan onayından geçen taslak sayısı</li><li>Yanıt, teknik toplantı, saha ziyareti, proje talebi sayısı</li><li>Bilgi eksikliği nedeniyle bekleyen fırsatların görünürlüğü</li><li>Takiplerin zamanında yapılma oranı</li></ul></div></div>
-<p class="note"><b>Konşimento sorusu gündeme gelirse:</b> örnek analizde konşimento/sevkiyat kayıtları kullanılmıyor; şirketler, profesyonel karar vericiler ve kamuya açık proje sinyalleri Apollo ve açık kurumsal kaynaklarla araştırılıyor.</p>
-<p class="s"><b>Temel kaynaklar:</b> pechom.com.tr (yetenek, çözüm, referans ve haber sayfaları) · transformer-magazine.com (Omterra 30.11.2026; Pechom 18.05.2026) · km.qa (KAHRAMAA 24.06.2026) · ourfuturewaterintelligence.com (KAHRAMAA planı) · saudigulfprojects.com (Elsewedy, WESCOSA) · ceermotors.com · europapress.es (Mercedes Vitoria) · callypsoagent-callypso-export-agent.vercel.app. 61 kaynağın tam listesi, yayın ve kontrol tarihleriyle: {URL}#s14</p>
+st = "".join(f"<tr><td>{x}</td><td><b>{esc(y)}</b></td><td>{esc(z)}</td><td>{esc(w)}</td><td>{esc(v)}</td></tr>" for x, y, z, w, v in LEAD_STEPS)
+rs = "".join(f"<tr><td><b>{esc(x)}</b></td><td>{esc(z)}</td><td>{esc(w)}</td><td>{esc(v)}</td></tr>" for x, y, z, w, v in RESPONSES)
+P.append(page(6, "Lead bulunduktan sonra: incelenen adımlar ve yanıt yönetimi", f"""
+<table class="t xs"><thead><tr><th>#</th><th style="width:15%">Adım</th><th style="width:38%">Ne inceleniyor</th><th>Çıktı</th><th style="width:14%">Sorumlu / onay</th></tr></thead><tbody>{st}</tbody></table>
+<h3>Gelen yanıtlar nasıl ele alınıyor</h3>
+<table class="t xs"><thead><tr><th style="width:17%">Yanıt türü</th><th style="width:31%">Nasıl değerlendiriliyor</th><th>Sonraki adım</th><th style="width:14%">Karar / onay</th></tr></thead><tbody>{rs}</tbody></table>
+<p class="s"><b>Araç:</b> Bu akış CallypsoTech'in ihracat satış akışıdır; Callypso Export Agent demosu kurgusal veriyle (Atlas Office Furniture) çalışır, gerçek e-posta göndermez ve CRM'e bağlı değildir. PechoM için kaynak/sinyal kaydı, proje tipi talepler ve mühendis onay adımı uyarlanır. Müşteriye giden her mesaj, teknik cevap, fiyat, kapsam, termin ve garanti beyanı PechoM onayından geçer.</p>
+<p class="s"><b>Pilot önerisi <b class="hy">H</b>:</b> 1 pazar × 1 çözüm (ör. Suudi Arabistan × trafo OEM/EPC); hedefler PechoM ile belirlenir. Göstergeler: doğrulanmış aday sayısı, doğru karar verici oranı, sinyalli firma sayısı, onaylı taslak sayısı, yanıt / teknik toplantı / saha ziyareti / proje talebi sayısı, bekleyen fırsat görünürlüğü, zamanında takip oranı.</p>
 """))
 
 CSS = """
@@ -133,7 +116,7 @@ table.t{border-collapse:collapse;width:100%;margin:6px 0}.t th,.t td{border-bott
 .sc{font-weight:700;text-align:center}.s5,.s4{color:#17663a}.s3{color:#7a5a00}.s2{color:#8a2a2a}
 .mail{font-size:8.5pt}.mail p{margin:4px 0}
 .chips{display:flex;flex-wrap:wrap;gap:4px}.chips span{border:1px solid #dfe3e0;border-radius:10px;padding:1px 7px;font-size:8pt}
-.qs{padding-left:16px;margin:3px 0}.qs li{margin-bottom:3px}
+.qs{padding-left:16px;margin:3px 0}.qs.two{columns:2;column-gap:18px}.qs li{margin-bottom:3px}
 b.ok,b.cl,b.hy,b.q{font-size:7pt;padding:0 4px;border-radius:6px}.ok{background:#dff3e6;color:#17663a}.cl{background:#e6eefb;color:#234d91}.hy{background:#f3e9fb;color:#6b2f91}.q{background:#fdebd9;color:#924b0a}
 """
 H = f"<!DOCTYPE html><html lang='tr'><head><meta charset='utf-8'><style>{CSS}</style></head><body>{''.join(P)}</body></html>"
