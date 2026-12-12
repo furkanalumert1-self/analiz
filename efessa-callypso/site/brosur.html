@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>EFESSA × Callypso – Sunum</title>
+<style>
+@page{size:A4;margin:0}
+:root{--a:#0f4e90;--a2:#1b64b3;--soft:#e8eff8;--ink:#14202e;--ink2:#3d4b5c;--mut:#6b7889;--line:#dbe2ec;--bg:#f4f7fb;--ok:#1f7a3e;--bad:#a33a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Inter Display",system-ui,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#cfd6e0}
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;padding:17mm 16mm 20mm;page-break-after:always;margin:0 auto}
+.page:last-child{page-break-after:auto}
+@media screen{.page{margin:10mm auto;box-shadow:0 4px 24px rgba(0,0,0,.15)}}
+.foot{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--mut);border-top:1px solid var(--line);padding-top:3mm}
+.kicker{font-size:8.5pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--a);margin-bottom:2.5mm}
+h1{font-size:40pt;font-weight:800;letter-spacing:-.03em;line-height:1.02}
+h2{font-size:21pt;font-weight:750;letter-spacing:-.02em;line-height:1.15;margin-bottom:3mm}
+h3{font-size:11.5pt;font-weight:700;margin-bottom:1.5mm}
+p{font-size:10pt;line-height:1.5;color:var(--ink2)}
+.lead{font-size:11.5pt;line-height:1.5;color:var(--ink2);max-width:165mm;margin-bottom:6mm}
+.small{font-size:8.3pt;color:var(--mut);line-height:1.45}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.card{border:1px solid var(--line);border-radius:3.5mm;padding:4.5mm;background:#fff}
+.soft{background:var(--bg);border-color:var(--line)}
+.blue{background:var(--a);border-color:var(--a);color:#fff}
+.blue p,.blue .small{color:#dbe7f5}
+.tag{display:inline-block;font-size:7.5pt;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--a);background:var(--soft);border-radius:99px;padding:1mm 2.5mm;margin-bottom:2mm}
+.blue .tag{background:rgba(255,255,255,.16);color:#fff}
+ul.l{list-style:none}
+ul.l li{position:relative;padding:1.3mm 0 1.3mm 5mm;font-size:9.6pt;line-height:1.42;color:var(--ink2)}
+ul.l li::before{content:"";position:absolute;left:0;top:3.1mm;width:2mm;height:2mm;border-radius:50%;background:var(--a)}
+.mt{margin-top:6mm}.mt2{margin-top:4mm}
+
+/* cover */
+.cover{padding:0}
+.cover .top{background:var(--a);color:#fff;padding:22mm 16mm 16mm;height:150mm;position:relative}
+.cover .top .kicker{color:#bcd3ee}
+.cover .top h1{color:#fff}
+.cover .sub{font-size:15pt;font-weight:500;color:#dbe7f5;margin-top:4mm}
+.cover .one{margin-top:14mm;font-size:14pt;line-height:1.45;font-weight:600;color:#fff;max-width:160mm;border-left:1.4mm solid #7fb0e6;padding-left:6mm}
+.cover .for{position:absolute;bottom:12mm;left:16mm;font-size:9.5pt;color:#bcd3ee}
+.cover .body{padding:12mm 16mm}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.stat{border:1px solid var(--line);border-radius:3.5mm;padding:5mm}
+.stat b{display:block;font-size:24pt;font-weight:800;color:var(--a);letter-spacing:-.02em;line-height:1}
+.stat span{display:block;margin-top:2mm;font-size:9pt;color:var(--ink2)}
+
+/* products */
+.prod{display:grid;grid-template-columns:repeat(2,1fr);gap:3mm}
+.prod .card{padding:3.6mm 4mm}
+.prod b{font-size:10pt;display:block;margin-bottom:.8mm}
+.prod span{font-size:8.8pt;color:var(--ink2);line-height:1.4;display:block}
+
+/* bars */
+.bars{margin-top:2mm}
+.bar{display:grid;grid-template-columns:34mm 1fr 30mm;align-items:center;gap:3mm;margin:2.4mm 0}
+.bar .n{font-size:9.5pt;font-weight:600}
+.bar .t{height:6mm;background:var(--bg);border-radius:1.5mm;position:relative;overflow:hidden}
+.bar .t i{position:absolute;left:0;top:0;bottom:0;background:#9cbbe0;border-radius:1.5mm}
+.bar.hl .t i{background:var(--a)}
+.bar .v{font-size:9pt;color:var(--ink2)}
+.bar .v b{color:var(--ink)}
+.mk h3{display:flex;justify-content:space-between;align-items:baseline}
+.mk h3 em{font-style:normal;font-size:8.5pt;color:var(--a);background:var(--soft);border-radius:99px;padding:.6mm 2.4mm}
+.mk .kv{margin-top:2mm}
+.mk .kv div{font-size:8.9pt;line-height:1.42;padding:1.2mm 0;border-bottom:1px dashed var(--line);color:var(--ink2)}
+.mk .kv div:last-child{border:0}
+.mk .kv strong{display:block;font-size:7.6pt;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+
+/* compare */
+table{width:100%;border-collapse:collapse}
+.cmp th{font-size:9pt;text-align:left;padding:2.6mm 3mm;color:#fff}
+.cmp th.c1{background:#8a97a8;width:24%}
+.cmp th.c2{background:#8a97a8}
+.cmp th.c3{background:var(--a)}
+.cmp td{font-size:9pt;line-height:1.4;padding:2.4mm 3mm;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+.cmp td.k{font-weight:700;color:var(--ink)}
+.cmp td.us{background:#f3f7fc;color:var(--ink)}
+.funnel{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:2mm}
+.fs{position:relative;text-align:center;padding:4mm 2mm;color:#fff}
+.fs b{display:block;font-size:20pt;font-weight:800;line-height:1}
+.fs span{display:block;font-size:8pt;margin-top:1.5mm;line-height:1.3}
+.fs:nth-child(1){background:#8fb2dc}.fs:nth-child(2){background:#5f91cb}.fs:nth-child(3){background:#2e6fb3}.fs:nth-child(4){background:var(--a)}
+.fs:first-child{border-radius:3mm 0 0 3mm}.fs:last-child{border-radius:0 3mm 3mm 0}
+
+/* leads */
+.leads th{font-size:8pt;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);text-align:left;padding:2mm 2.2mm;border-bottom:1.5px solid var(--ink)}
+.leads td{font-size:8.7pt;line-height:1.38;padding:2.4mm 2.2mm;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+.leads td.co{font-weight:700;color:var(--ink);width:33mm}
+.leads td.co span{display:block;font-weight:500;color:var(--mut);font-size:7.8pt}
+.leads td.sc{text-align:center;width:13mm}
+.leads td.sc b{display:inline-block;background:#e3f2e8;color:var(--ok);border-radius:1.5mm;padding:.8mm 1.8mm;font-size:9pt}
+.pill{display:inline-block;font-size:7.4pt;background:var(--soft);color:var(--a);border-radius:99px;padding:.3mm 1.8mm;margin:0 .8mm .8mm 0;white-space:nowrap}
+
+/* pilot */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+.tl .card{border-top:1.2mm solid var(--a);padding:3.6mm}
+.tl .card b{font-size:8pt;color:var(--a);text-transform:uppercase;letter-spacing:.05em}
+.tl .card h4{font-size:9.6pt;margin:1mm 0 1.2mm}
+.tl .card p{font-size:8.4pt;line-height:1.4}
+.pk .card{padding:4mm}
+.pk .price{font-size:19pt;font-weight:800;color:var(--a);letter-spacing:-.02em;margin:.5mm 0 .5mm}
+.pk .price small{font-size:8.5pt;font-weight:500;color:var(--mut)}
+.pk ul.l li{font-size:8.6pt;padding:.8mm 0 .8mm 4mm}
+.pk ul.l li::before{top:2.3mm;width:1.6mm;height:1.6mm}
+.pk .feat{border:1.5px solid var(--a)}
+.next{display:flex;gap:5mm;align-items:center}
+.next ol{padding-left:5mm}
+.next li{font-size:9.4pt;line-height:1.5;color:#fff;margin:.6mm 0}
+
+.blue ul.l li::before{background:#fff}
+.lead{font-size:12pt}
+.prod .card{padding:4.6mm 4.8mm}.prod b{font-size:11pt}.prod span{font-size:9.6pt}
+.p2 ul.l li{font-size:10.2pt;padding:1.8mm 0 1.8mm 5mm}
+.bar{margin:3.4mm 0}.bar .t{height:7mm}.bar .n,.bar .v{font-size:10pt}
+.mk .kv div{font-size:9.6pt;padding:1.8mm 0}
+.cmp td{font-size:9.8pt;padding:3.1mm 3.2mm}.cmp th{font-size:9.8pt}
+.fs{padding:6mm 2mm}.fs b{font-size:24pt}.fs span{font-size:8.8pt}
+.tl .card p{font-size:9.2pt}.tl .card h4{font-size:10.4pt}
+.pk ul.l li{font-size:9.3pt;padding:1.1mm 0 1.1mm 4mm}
+.next li{font-size:10pt}
+</style>
+</head>
+<body>
+
+<!-- 1 · KAPAK -->
+<section class="page cover">
+  <div class="top">
+    <p class="kicker">CallypsoTech · İhracat büyüme çalışması</p>
+    <h1>EFESSA × Callypso</h1>
+    <p class="sub">Yurt Dışı B2B Müşteri Kazanımı ve İhracat Büyüme Analizi</p>
+    <p class="one">Ürünlerinize gerçekten ihtiyacı olan yurt dışı şirketleri buluyor, yatırım yaptıkları anı yakalıyor ve her birine, kendisine özel bir mesajla doğru kişiden ulaşıyoruz.</p>
+    <p class="for">Önder Sarıbaş için hazırlanmıştır · Aralık 2026</p>
+  </div>
+  <div class="body">
+    <p class="kicker">Bu çalışmada ne yaptık?</p>
+    <div class="stats">
+      <div class="stat"><b>206</b><span>EFESSA ürününü tek tek inceledik</span></div>
+      <div class="stat"><b>9</b><span>pazarı resmi ticaret verisiyle karşılaştırdık</span></div>
+      <div class="stat"><b>723</b><span>arama sonucunu 9 ülkede, yerel dillerde taradık</span></div>
+      <div class="stat"><b>90</b><span>şirketi tek tek inceledik</span></div>
+      <div class="stat"><b>67</b><span>şirketi EFESSA için uygun olarak doğruladık</span></div>
+      <div class="stat"><b>17</b><span>şirkette tarihli ve kaynaklı yatırım haberi bulduk</span></div>
+    </div>
+    <p class="small mt">Rakamlar bu çalışmanın araştırma kapsamıdır; satış veya performans göstergesi değildir. Tüm şirketler kamuya açık kaynaklardan bulunmuş ve kaynak bağlantısıyla kaydedilmiştir.</p>
+  </div>
+  <div class="foot"><span>EFESSA × Callypso</span><span>1 / 6</span></div>
+</section>
+
+<!-- 2 · EFESSA -->
+<section class="page p2">
+  <p class="kicker">01 · EFESSA'yı nasıl anladık?</p>
+  <h2>Yurt dışında en güçlü kartınız: kesimden paketlemeye tek kaynaktan komple hat</h2>
+  <p class="lead">2008'den beri Bandırma'da, 2.500 m² kapalı alanda üretim; makine satışı, imalat, montaj, devreye alma, servis ve proje danışmanlığı. Sitenizdeki 206 ürünü yedi grupta topladık.</p>
+  <div class="prod">
+    <div class="card soft"><b>Tavuk işleme <span style="display:inline;color:var(--a);font-size:8pt">· yaklaşık 95 ürün</span></b><span>Helal kesim, kesim, iç organ alma, soğutma, parçalama, göğüs ve but kemik sıyırma, tartım-sınıflandırma</span></div>
+    <div class="card"><b>İleri işlem</b><span>Kaplama/pane, form makineleri, fritöz, spiral fırın, spiral ve tünel dondurucu</span></div>
+    <div class="card"><b>Ön hazırlama</b><span>Vakum mikser, kıyma, kuter, tumbler, enjektör, separatör, dolum, klips, tütsü</span></div>
+    <div class="card"><b>Dilimleme ve porsiyonlama</b><span>Akıllı porsiyon kesici, yatay dilimleyici, doğrayıcı, şerit kesici</span></div>
+    <div class="card"><b>Balık işleme</b><span>Kafa kesme, iç alma, somon fileto, kılçık alma (EFPB-2), alabalık</span></div>
+    <div class="card"><b>Paketleme ve robotik</b><span>Termoform vakum, MAP, kombinasyon tartı, paletleme robotu, delta robot</span></div>
+  </div>
+  <div class="grid2 mt">
+    <div class="card blue">
+      <span class="tag">Alıcının gözünden</span>
+      <h3 style="color:#fff">Neden EFESSA?</h3>
+      <ul class="l" style="margin-top:1mm">
+        <li style="color:#eaf1fa">Yeni tesis kuran bir üretici, hattın tamamını tek tedarikçiden alabilir.</li>
+        <li style="color:#eaf1fa">Helal kesim sistemi portföyde: Körfez için doğrudan uyum.</li>
+        <li style="color:#eaf1fa">Kurulum, devreye alma ve teknik servis aynı çatı altında.</li>
+        <li style="color:#eaf1fa">Middle East Poultry Expo 2025, Riyad (stant D30): bölgede zaten görünürsünüz.</li>
+      </ul>
+    </div>
+    <div class="card soft">
+      <span class="tag">Birlikte netleştirelim</span>
+      <h3>Başlamadan önceki 4 soru</h3>
+      <ul class="l" style="margin-top:1mm">
+        <li>Hangi ürünler kendi üretiminiz, hangileri temsilcilik?</li>
+        <li>Temsil edilen markalarda ülke kısıtı var mı?</li>
+        <li>Bayi veya müşterinizin olduğu, dokunmamamız gereken ülkeler?</li>
+        <li>Ortalama proje değeriniz ve satış süreniz?</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>EFESSA × Callypso · Kaynak: efessa.com, mep-expo.com</span><span>2 / 6</span></div>
+</section>
+
+<!-- 3 · PAZARLAR -->
+<section class="page">
+  <p class="kicker">02 · Hedef pazarlar</p>
+  <h2>Üç pazar öne çıkıyor; pilot için Suudi Arabistan</h2>
+  <p class="lead">Dokuz ülkeyi BM ticaret verisi (UN Comtrade) ve dokuz kriterle puanladık: pazar büyüklüğü, ürün uyumu, makine ithalatı, alıcı sayısı, Türkiye'den alım, rekabet, karar vericiye erişim, lojistik ve servis.</p>
+
+  <div class="card soft">
+    <h3>Et ve kanatlı işleme makinesi ithalatı, 2024 <span class="small">(HS 8438.50, milyon USD · çubuk içinde Türkiye'nin payı)</span></h3>
+    <div class="bars">
+      <div class="bar"><span class="n">Hollanda</span><span class="t"><i style="width:95%"></i></span><span class="v"><b>95,0</b> · TR %4,2</span></div>
+      <div class="bar"><span class="n">Birleşik Krallık</span><span class="t"><i style="width:94%"></i></span><span class="v"><b>94,1</b> · TR %0,3</span></div>
+      <div class="bar"><span class="n">İspanya</span><span class="t"><i style="width:88.5%"></i></span><span class="v"><b>88,5</b> · TR %0,0</span></div>
+      <div class="bar hl"><span class="n">Suudi Arabistan</span><span class="t"><i style="width:78%"></i></span><span class="v"><b>78,0</b> · TR %7,8</span></div>
+      <div class="bar hl"><span class="n">Polonya</span><span class="t"><i style="width:73.9%"></i></span><span class="v"><b>73,9</b> · TR %0,8</span></div>
+      <div class="bar"><span class="n">Almanya</span><span class="t"><i style="width:59.4%"></i></span><span class="v"><b>59,4</b> · TR %3,1</span></div>
+      <div class="bar hl"><span class="n">Romanya</span><span class="t"><i style="width:29.5%"></i></span><span class="v"><b>29,5</b> · TR %0,9*</span></div>
+    </div>
+    <p class="small">Büyük pazarların hepsi uygun değil: Hollanda, BK, İspanya ve Almanya'da Türkiye'nin payı düşük, büyük Avrupalı üreticiler yerleşik. *Romanya'da diğer gıda makinelerinde (HS 8438.80) Türkiye payı %17,7.</p>
+  </div>
+
+  <div class="grid3 mt mk">
+    <div class="card" style="border:1.5px solid var(--a)">
+      <span class="tag">Pilot önerisi</span>
+      <h3>Suudi Arabistan <em>36/45</em></h3>
+      <div class="kv">
+        <div><strong>Neden</strong>Türkiye'nin bu makinelerdeki ihracatında 1. sıra; ithalat bir yılda 40 → 78 M USD</div>
+        <div><strong>Ürün</strong>Tavuk işleme hattı + helal kesim</div>
+        <div><strong>Sinyal</strong>Balady, Tanmiah, JBS yeni kapasite yatırımları</div>
+      </div>
+    </div>
+    <div class="card">
+      <span class="tag">2. pazar</span>
+      <h3>Polonya <em>36/45</em></h3>
+      <div class="kv">
+        <div><strong>Neden</strong>AB'nin en büyük kanatlı sektörü; karayoluyla 3–4 gün</div>
+        <div><strong>Ürün</strong>Parçalama, kemik sıyırma, tartım, paketleme, robotik</div>
+        <div><strong>Sinyal</strong>Cedrob 463 M PLN kompleks, Brado-2 otomasyon</div>
+      </div>
+    </div>
+    <div class="card">
+      <span class="tag">3. pazar</span>
+      <h3>Romanya <em>36/45</em></h3>
+      <div class="kv">
+        <div><strong>Neden</strong>Türkiye'den alım yüksek; kanatlı ihracatı rekor</div>
+        <div><strong>Ürün</strong>Tavuk işleme, salam-sosis hattı, paketleme</div>
+        <div><strong>Sinyal</strong>Agricola, Carmistin, Cris-Tim yatırımları</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>EFESSA × Callypso · Kaynak: UN Comtrade (ithalat beyanları, 2023–2024)</span><span>3 / 6</span></div>
+</section>
+
+<!-- 4 · YÖNTEM -->
+<section class="page">
+  <p class="kicker">03 · Yöntemimiz</p>
+  <h2>Klasik yöntemlerden farkımız: önce doğru şirket, sonra doğru an, sonra doğru mesaj</h2>
+  <p class="lead">Makine satışında sonuç, kaç kişiye ulaştığınızdan çok kime ve ne zaman ulaştığınıza bağlıdır.</p>
+  <table class="cmp">
+    <thead><tr><th class="c1">Konu</th><th class="c2">Klasik yöntem</th><th class="c3">Callypso yöntemi</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Pazar seçimi</td><td>Tanıdık ülkeler, fuar takvimi, sezgi</td><td class="us">Resmi ticaret verisi ve 9 kriterle puanlanmış pazarlar</td></tr>
+      <tr><td class="k">Firma listesi</td><td>Satın alınmış veya fuar listeleri; kimin ne yaptığı belirsiz</td><td class="us">Her şirketin sitesi ve faaliyeti tek tek doğrulanır; rakipler ve ilgisiz firmalar elenir</td></tr>
+      <tr><td class="k">Zamanlama</td><td>Firma ne zaman olursa o zaman</td><td class="us">Yeni tesis, kapasite artışı, otomasyon gibi <b>yatırım sinyali</b> olan firmalar öne alınır</td></tr>
+      <tr><td class="k">Ürün eşleşmesi</td><td>Herkese tüm katalog</td><td class="us">Her firmaya, işine uyan EFESSA ürün grubu</td></tr>
+      <tr><td class="k">Kime ulaşılır</td><td>info@ adresleri</td><td class="us">Rolüne göre karar verici: tesis, teknik, proje veya satın alma müdürü; bayide genel müdür</td></tr>
+      <tr><td class="k">Mesaj</td><td>Herkese aynı toplu e-posta</td><td class="us">Her firmaya, doğrulanmış bilgiye dayalı ayrı mesaj; hepsi sizin onayınızla gider</td></tr>
+      <tr><td class="k">Ölçüm</td><td>Gönderilen sayısı, açılma oranı</td><td class="us">Erişilen firma, olumlu yanıt, nitelikli fırsat; her kaydın kaynağı ve tarihi</td></tr>
+      <tr><td class="k">Marka güvenliği</td><td>Ana alan adından yoğun gönderim</td><td class="us">Ayrı ve ısıtılmış alan adları; bounce %2 altı hedefi, eşik aşılırsa durdurma</td></tr>
+    </tbody>
+  </table>
+  <h3 class="mt">Bu çalışmada süzgeç nasıl çalıştı?</h3>
+  <div class="funnel">
+    <div class="fs"><b>723</b><span>arama sonucu<br>9 ülke, yerel diller</span></div>
+    <div class="fs"><b>90</b><span>şirket<br>tek tek incelendi</span></div>
+    <div class="fs"><b>67</b><span>doğrulanmış<br>uygun şirket</span></div>
+    <div class="fs"><b>17</b><span>tarihli yatırım<br>sinyali olan şirket</span></div>
+  </div>
+  <p class="small mt2">18 kayıt elendi: rakip üreticiler, ilgisiz faaliyetler ve faaliyetini durdurmuş bir kesimhane. Yatırım sinyali satın alma niyeti demek değildir; firmanın yatırım yaptığının kaynaklı kanıtıdır.</p>
+  <div class="foot"><span>EFESSA × Callypso</span><span>4 / 6</span></div>
+</section>
+
+<!-- 5 · ŞİRKETLER -->
+<section class="page">
+  <p class="kicker">04 · Gerçek şirketler</p>
+  <h2>En güçlü 10 şirket</h2>
+  <p class="lead" style="margin-bottom:4mm">Her biri şirket sitesi ve tarihli bir haberle doğrulandı. Puan, EFESSA'ya uygunluğu gösterir (100 üzerinden); satın alma olasılığı değildir.</p>
+  <table class="leads">
+    <thead><tr><th>Şirket</th><th>Ülke</th><th>Ne oluyor? (tarih)</th><th>Eşleşen EFESSA ürünü</th><th>Puan</th></tr></thead>
+    <tbody>
+      <tr><td class="co">Balady Poultry<span>Entegre piliç üreticisi</span></td><td>Suudi Arabistan</td><td>98 M SAR yeni kesimhane; günde 500.000 kuş (Ağu 2025)</td><td><span class="pill">Tavuk işleme</span><span class="pill">Helal kesim</span><span class="pill">Paketleme</span></td><td class="sc"><b>94</b></td></tr>
+      <tr><td class="co">Tanmiah Food<span>Kanatlı + katma değerli ürün</span></td><td>Suudi Arabistan</td><td>Yeni işleme tesisi, saatte 13.500 kuş (Eyl 2025)</td><td><span class="pill">Tavuk işleme</span><span class="pill">İleri işlem</span></td><td class="sc"><b>94</b></td></tr>
+      <tr><td class="co">Cedrob<span>Polonya'nın en büyük kanatlı üreticisi</span></td><td>Polonya</td><td>463 M PLN kesim-parçalama-fileto-paketleme kompleksi (Mar 2025)</td><td><span class="pill">Tavuk işleme</span><span class="pill">Paketleme</span><span class="pill">Robotik</span></td><td class="sc"><b>94</b></td></tr>
+      <tr><td class="co">Agricola Bacău<span>Entegre kanatlı ve et grubu</span></td><td>Romanya</td><td>168 M lei yatırım; kesimhane genişletme, yeni hatlar (Haz 2025)</td><td><span class="pill">Tavuk işleme</span><span class="pill">Ön hazırlama</span></td><td class="sc"><b>93</b></td></tr>
+      <tr><td class="co">Brado-2<span>Kanatlı kesimhanesi</span></td><td>Polonya</td><td>Parçalama hattında tam otomasyon, tartım ve paketleme (Eyl 2025)</td><td><span class="pill">Tavuk işleme</span><span class="pill">Robotik</span></td><td class="sc"><b>90</b></td></tr>
+      <tr><td class="co">Carmistin<span>Entegre gıda grubu</span></td><td>Romanya</td><td>~80 M EUR yeni kanatlı tesisi açıldı (May 2025)</td><td><span class="pill">Tavuk işleme</span><span class="pill">İleri işlem</span></td><td class="sc"><b>90</b></td></tr>
+      <tr><td class="co">Cris-Tim<span>Şarküteri ve hazır yemek</span></td><td>Romanya</td><td>2026'da şirket tarihinin en büyük yatırım bütçesi (~226,8 M lei)</td><td><span class="pill">Ön hazırlama</span><span class="pill">Dilimleme</span><span class="pill">Paketleme</span></td><td class="sc"><b>89</b></td></tr>
+      <tr><td class="co">Avara Foods<span>Kanatlı işleyici</span></td><td>Birleşik Krallık</td><td>3 yılda 100 M GBP+; yeni nesil kesim ve otomasyon (Eyl 2026)</td><td><span class="pill">Porsiyonlama</span><span class="pill">Robotik</span></td><td class="sc"><b>88</b></td></tr>
+      <tr><td class="co">Al Ghurair Foods<span>Gıda grubu</span></td><td>BAE</td><td>Abu Dabi KEZAD'da kuluçkahane + kanatlı işleme tesisi (Kas 2024)</td><td><span class="pill">Tavuk işleme</span><span class="pill">Helal kesim</span></td><td class="sc"><b>87</b></td></tr>
+      <tr><td class="co">Cranswick – Eye<span>Taze kanatlı tesisi</span></td><td>Birleşik Krallık</td><td>56 M GBP genişleme + 220 M GBP yeni tesis planı (Kas 2026)</td><td><span class="pill">Tavuk işleme</span><span class="pill">Paketleme</span></td><td class="sc"><b>87</b></td></tr>
+    </tbody>
+  </table>
+  <div class="grid3 mt">
+    <div class="card soft"><h3>47 üretici</h3><p class="small">Kesimhaneler, kanatlı grupları, şarküteri ve balık işleyiciler</p></div>
+    <div class="card soft"><h3>16 distribütör</h3><p class="small">Kurulum ve servis veren yerel makine bayileri (ör. Romanya, Polonya, İspanya)</p></div>
+    <div class="card soft"><h3>4 proje partneri</h3><p class="small">Körfez ve Doğu Avrupa'da tesis kuran entegratörler</p></div>
+  </div>
+  <p class="small mt2">Tam liste (67 şirket, kaynak bağlantılarıyla): efessa-callypso.vercel.app · Yatırım yapan firmalarda ana ekipman tedarikçisi seçilmiş olabilir; tamamlayıcı ekipman da değerlendirilir.</p>
+  <div class="foot"><span>EFESSA × Callypso · Kaynak: şirket siteleri ve sektör basını</span><span>5 / 6</span></div>
+</section>
+
+<!-- 6 · PİLOT -->
+<section class="page">
+  <p class="kicker">05 · Başlangıç</p>
+  <h2>30 günlük pilot: tek ülke, tek ürün grubu</h2>
+  <p class="lead" style="margin-bottom:4mm">Önerimiz Suudi Arabistan × tavuk işleme. Araştırma, doğru kişiyi bulma ve ilk teması biz yürütürüz; teknik görüşme ve teklif sizde kalır.</p>
+  <div class="tl">
+    <div class="card"><b>1. hafta</b><h4>Strateji ve araştırma</h4><p>Ürün önceliği, kısıtlar, en az 300 aday. Gönderim alan adları kurulur, ısıtma başlar.</p></div>
+    <div class="card"><b>2. hafta</b><h4>Doğrulama ve onay</h4><p>Karar vericiler, puanlama ve firmaya özel mesajlar onayınıza gelir.</p></div>
+    <div class="card"><b>3. hafta</b><h4>Kontrollü başlangıç</h4><p>Düşük hacimle gönderim; teslimat ve yanıtlar izlenir.</p></div>
+    <div class="card"><b>4. hafta</b><h4>Fırsat aktarımı</h4><p>İlgilenen firmalar size aktarılır; rapor ve 2. ay planı.</p></div>
+  </div>
+  <p class="small mt2">Alan adı ısıtması 2–3 hafta sürer; anlamlı yanıt verisi genellikle 2. ayda oluşur. Satış veya toplantı garantisi verilmez.</p>
+
+  <div class="grid3 pk mt">
+    <div class="card"><span class="tag">Growth</span><div class="price">€379 <small>/ay + KDV</small></div><ul class="l"><li>Aylık 750 firmaya kadar erişim</li><li>1 pazar, öncelikli ürün</li><li>Firma ve karar verici araştırması</li><li>E-posta doğrulama</li><li>Firmaya özel mesaj + 2 takip</li><li>Olumlu yanıtların aktarımı</li><li>Aylık rapor</li></ul></div>
+    <div class="card feat"><span class="tag">Scale</span><div class="price">€629 <small>/ay + KDV</small></div><ul class="l"><li>Aylık 1.500 firmaya kadar erişim</li><li>3 pazara kadar, çoklu ürün</li><li>Yatırım sinyali araştırması</li><li>Gelişmiş puanlama</li><li>Yanıt sınıflandırma ve ilk dönüş</li><li>Fırsat paneli</li><li>Haftalık değerlendirme</li></ul></div>
+    <div class="card"><span class="tag">Custom</span><div class="price">Teklife göre</div><ul class="l"><li>Yüksek hacim</li><li>Çoklu dil</li><li>Fuar katılımcısı ve ihale araştırması</li><li>CRM entegrasyonu</li></ul></div>
+  </div>
+  <p class="small mt2">Tüm paketlerde kurulum ücretsiz, gönderim alan adları ve posta kutuları dahil, aylık çalışma. Pilot, Growth paketinin ilk ayı olarak yürütülür.</p>
+
+  <div class="card blue mt next">
+    <div style="flex:1">
+      <h3 style="color:#fff">Sonraki adım</h3>
+      <ol>
+        <li>Kısa görüşme: ürün önceliği, pilot ülke, bayi ve temsilcilik kısıtları</li>
+        <li>Pilot kararı → aynı hafta alan adı kurulumu ve ilk araştırma turu</li>
+        <li>2. hafta: hedef firma listesi ve mesajlar onayınıza gelir</li>
+      </ol>
+    </div>
+    <div style="text-align:right;font-size:9pt;color:#dbe7f5;line-height:1.5">CallypsoTech<br><b style="color:#fff">efessa-callypso.vercel.app</b></div>
+  </div>
+  <div class="foot"><span>EFESSA × Callypso · Hazırlayan: CallypsoTech</span><span>6 / 6</span></div>
+</section>
+
+</body>
+</html>
