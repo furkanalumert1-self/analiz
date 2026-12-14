@@ -48,7 +48,7 @@ SRC = {
     "eu_voc": ("https://eur-lex.europa.eu/EN/legal-content/summary/emissions-of-volatile-organic-compounds-in-paints-varnishes-and-vehicle-refinishing-products.html", "EUR-Lex özet – 2004/42/AT boya, vernik ve oto tamir ürünlerinde VOC sınırları (Sırbistan iç mevzuatı ayrıca kontrol edilmeli)", "—"),
     "azstand": ("https://azstand.gov.az/en/about-certification", "AZSTAND – Azerbaycan ürün belgelendirmesi (resmî)", "—"),
     "az_prod": ("https://metbuat.az/news/1565915/lak-boya-memulatlari-istehsali-artib.html", "Metbuat.az – Azerbaycan'da 2025'te 43.479 ton boya-vernik üretimi (arama özetinden)", "31.10.2026"),
-    "demo": ("https://callypsoagent-callypso-export-agent.vercel.app/", "Callypso Export Agent demo (DEMO MODU, kurgusal 'Atlas Office Furniture' verisi)", "14.12.2026 incelendi"),
+    "demo": ("https://callypsoagent-callypso-export-agent.vercel.app/", "CallypsoTech Export Agent demo (DEMO MODU, kurgusal 'Atlas Office Furniture' verisi)", "14.12.2026 incelendi"),
     # --- Gürcistan adayları
     "reffix": ("https://reffix.ge/ka", "REFFIX resmî site (bot koruması nedeniyle açılamadı; arama sonucu özeti: Tiflis ve Batum'da boya ve inşaat malzemeleri dağıtım şirketi)", "—"),
     "reffix_new": ("https://reffix.ge/ka/cat/akhali", "REFFIX – 'Son gelen ürünler' (arama özeti: SMIRDEX, Chamaleon refinish sarf ürünleri)", "Kasım 2026 (özet)"),
@@ -492,7 +492,7 @@ QUESTIONS = [
     ("Öncelikli satış modeli nedir: distribütörlük, doğrudan uygulayıcı/yükleniciye satış, proje/ihale, private label?", "Hedef segment ve karar verici seçimini değiştirir."),
     ("Ürün bazında numune politikası, MOQ, ambalaj/palet, termin ve Incoterms nedir?", "Olumlu yanıt sonrası ilk 48 saatte verilecek cevabı mümkün kılar."),
     ("Hariç tutulması gereken ülke, şirket veya marka çakışmaları var mı?", "Yanlış firmaya temas riskini önler."),
-    ("Bugün gelen talepler, numuneler, teklifler ve takipler nasıl yönetiliyor; pilotun başarılı sayılması için hangi çıktı beklenir?", "Callypso akışının hangi adımlarının önce kurulacağını ve ölçütleri belirler."),
+    ("Bugün gelen talepler, numuneler, teklifler ve takipler nasıl yönetiliyor; pilotun başarılı sayılması için hangi çıktı beklenir?", "CallypsoTech akışının hangi adımlarının önce kurulacağını ve ölçütleri belirler."),
 ]
 EXTRA_Q = [
     "Yol çizgi boyaları için EN 1871/EN 1436 veya benzeri test raporları var mı?",
@@ -511,4 +511,78 @@ PILOT_METRICS = [
     "Katalog, TDS/SDS, numune, teknik deneme veya teklif talebi sayısı",
     "Numune/teklif sonrası takiplerin zamanında yapılma oranı",
     "Görüşme ve satış fırsatına dönüşüm",
+]
+
+# ---------------------------------------------------------------- sinyal değerlendirme ve iletim (PDF + web)
+SIG_TYPES = [
+    ("Pazar sinyali", "Ülkenin boya ithalatı ve Türkiye'nin payı (UN Comtrade)", "Pazar seçimi; tek bir firmanın alım niyeti değildir", "Gürcistan 3209 ithalatı Türkiye'den %15 arttı (2025)"),
+    ("Proje / ihale sinyali", "Kamu ihalesi, yol yenileme, tesis/otopark/depo projesi", "Belirli ürün grubu için zamanlı ihtiyaç", "AYNA Bakü yol çizgisi yenileme (31.10.2026); ASCO boya ihalesi (14.11.2025)"),
+    ("Firma büyüme sinyali", "Yeni şube, yeni tesis/santral, yeni hizmet, kariyer ilanı", "Tedarik hacmi artabilir", "Besti Group yeni beton santrali (tarihsiz)"),
+    ("Portföy sinyali", "Distribütörün yeni marka/ürün eklemesi", "Yeni tedarikçiye açıklık", "REFFIX güncel blog (07.11.2026) ve 'son gelen ürünler'; Eurokolor marka eklemeleri"),
+    ("Etkinlik sinyali", "Fuar, sektör buluşması", "Tanışma ve numune için takvim noktası", "Road & Traffic, Bakü, 12–14 Ekim 2027"),
+    ("Karşı sinyal", "Rakip marka distribütörlüğü, yerel üretim artışı, münhasırlık", "Önceliği düşürür veya adayı listeden çıkarır", "PROHEMA SRB (PPG/Sigma); Azerbaycan yerel üretimi 43.479 ton"),
+]
+
+SIG_CRITERIA = [
+    ("Kaynak türü", "Bilgi nereden geliyor?", "A: şirketin veya kurumun kendi duyurusu, resmî ihale/istatistik · B: sektör yayını, haber · C: arama özeti, sosyal medya, rehber kaydı"),
+    ("Tazelik", "Ne zaman yayımlandı?", "≤ 6 ay: güncel · 6–18 ay: destekleyici · > 18 ay: arka plan bilgisi · tarih yok: düşük güven"),
+    ("Firmaya özgülük", "Sinyal bu firmayı adıyla anıyor mu?", "Firma + proje/ürün adı: tam · yalnızca ülke/sektör: pazar sinyali · genel haber: sinyal sayılmaz"),
+    ("Yalaz ürün uyumu", "Sinyaldeki ihtiyaç Yalaz'ın ürün grubuyla örtüşüyor mu?", "Doğrudan (ör. epoksi zemin projesi) · kısmi (ör. termoplastik yol çizgisi ↔ Yalaz soğuk uygulama) · yok"),
+    ("Teknik dosya hazırlığı", "Bu ürün için alıcının isteyeceği belge Yalaz'da hazır mı?", "İngilizce TDS, güncel SDS, test raporu (ör. EN 1871) hazır · kısmen · teyit edilmedi"),
+    ("Kanal çakışması", "Firma rakip bir markayı veya Yalaz'ın mevcut distribütörünü temsil ediyor mu?", "Yok · olası (marka listesi doğrulanamadı) · var → kontrol listesine alınır"),
+    ("Erişim", "Karar verici ve satın alma yolu belli mi?", "Rol + kurumsal kanal net · yalnızca kurum · belirsiz (tahmin yapılmaz)"),
+]
+
+CONF_LEVELS = [
+    ("Yüksek", "A veya B kaynak + ≤ 6 ay + firmaya özgü + Yalaz ürünüyle doğrudan uyum", "Bu çalışmada firma düzeyinde bulunamadı; pazar verisi (Comtrade) yüksek güvenli"),
+    ("Orta", "B kaynak veya 6–18 ay veya kısmi ürün uyumu", "AYNA yol çizgisi yenileme, ASCO ihalesi"),
+    ("Düşük", "C kaynak, tarih yok veya yalnızca aktiflik göstergesi", "Besti yeni santral, REFFIX yeni ürünler"),
+]
+
+SIG_CARD = [
+    ("Sinyal sahibi", "AYNA – Azerbaycan Kara Yolu Ulaştırma Ajansı (kamu)"),
+    ("Sinyal", "Bakü cadde ve bulvarlarında yol çizgisi yenileme; termoplastik malzeme ve cam kürecik kullanılıyor"),
+    ("Tarih · kaynak", "31.10.2026 · haber fotoğraf ajansı (B) · kontrol 14.12.2026"),
+    ("Sinyal türü", "Proje / kamu yol yenileme"),
+    ("Yalaz ürün eşleşmesi (hipotez)", "Yol çizgi grubu (alkid, klor kauçuk, MMA, reflektörlü) — soğuk uygulamalı; sıcak termoplastik yok → kısmi uyum"),
+    ("Kime yönelik", "AYNA değil; ihaleye giren yol/otopark işaretleme yüklenicileri (ör. otopark işi yapan Öztürkler)"),
+    ("Güven", "Sinyal: orta · ürün uyumu: düşük-orta"),
+    ("Engeller / teyit", "EN 1871/EN 1436 test raporu Yalaz'da var mı? MMA ürününde TR–EN teknik bilgi çelişkisi düzeltilmeli"),
+    ("Önerilen adım", "Belgeler teyit edilene kadar temas yok; Road & Traffic 2027 fuarı için hazırlık notu"),
+]
+
+SIG_DELIVERY = [
+    "Her sinyal yukarıdaki kart formatında, kaynak bağlantısı ve kontrol tarihiyle Yalaz'a iletilir.",
+    "Kartta iki ayrı güven verilir: sinyalin güvenilirliği ve Yalaz ürününe uyumu. Güçlü bir sinyal, uyum zayıfsa öne çıkarılmaz (ör. ASCO marin ihalesi).",
+    "Yüksek güvenli sinyaller ayrıca bildirilir; diğerleri haftalık özet listede toplanır. İletim sıklığı ve kanalı Yalaz ile belirlenir.",
+    "Her kartta 'satın alma niyeti kanıtı değildir' notu yer alır: sinyal bir proje veya hareketi, eşleşme ise CallypsoTech'in hipotezini gösterir.",
+    "Karşı sinyaller (rakip marka, yerel üretim, münhasırlık) aynı listede gösterilir; olumsuz bilgi gizlenmez.",
+    "Yalaz'ın geri dönüşü (uygun / uygun değil / mevcut müşteri / belge eksik) kayda alınır ve sonraki taramalar buna göre daraltılır.",
+]
+
+# ---------------------------------------------------------------- lead bulunduktan sonraki adımlar
+LEAD_STEPS = [
+    ("1", "Firma doğrulama", "Resmî site, faaliyet alanı, şehir, firma türü (distribütör / uygulayıcı / yüklenici / boyahane); kayıt, LinkedIn ve rehber bilgisi", "Doğrulanmış firma kaydı + kaynak bağlantıları", "CallypsoTech"),
+    ("2", "Ürün grubu uyumu", "Yalaz'ın 11 ürün grubundan hangisi, neden uygun; firmanın sattığı/uyguladığı sistemler", "Ürün grubu etiketi + kısa gerekçe (hipotez)", "CallypsoTech"),
+    ("3", "Kanal çakışma kontrolü", "Taşıdığı markalar (Hempel, Jotun, PPG, Polisan vb.), münhasırlık, Yalaz'ın mevcut distribütörüyle çakışma", "'Alıcı adayı' veya 'kontrol listesi' sınıfı", "CallypsoTech → Yalaz teyidi"),
+    ("4", "Sinyal taraması", "İhale, yeni proje, şube/tesis, yeni ürün, kariyer ilanı, fuar katılımı; tarih ve kaynak", "Sinyal kartı (sayfa 5)", "CallypsoTech"),
+    ("5", "Karar verici fonksiyonu", "Firma türüne göre rol: sahip/GM, satın alma, teknik müdür, ihale sorumlusu; LinkedIn ve Apollo ile doğrulama", "Rol + doğrulanmışsa unvan; bulunamazsa tahmin yazılmaz", "CallypsoTech"),
+    ("6", "Teknik dosya hazırlığı", "Bu ürün için İngilizce TDS, güncel SDS, ürün belgesi, test raporu, dil/etiket hazır mı", "'Hazır / eksik' listesi", "Yalaz teknik + kalite"),
+    ("7", "İletişim ve izin kontrolü", "Ülke veri kuralları, kurumsal kanal kullanımı, iletişim reddi kaydı, mevcut müşteri/hesap sahipliği", "'Temas uygun / beklet / temas etme' kararı", "Yalaz onayı"),
+    ("8", "Puanlama ve önceliklendirme", "Uygunluk 1–5, güven düzeyi, sinyal zamanlaması, belge hazırlığı", "Haftalık öncelik listesi", "CallypsoTech"),
+    ("9", "İlk temas ve takip planı", "Tek ürün grubu, tek fayda; kaynaksız fiyat, kapasite, sertifika iddiası yok; takip tarihleri", "Onaya sunulan taslak + takip görevi", "Yalaz onayı (gönderim öncesi)"),
+]
+
+RESPONSES = [
+    ("Katalog / ürün listesi talebi", "Hangi ürün grubu soruluyor; dil ihtiyacı", "İlgili gruba ait İngilizce katalog/ürün listesi gönderilir; sonraki adım için kısa soru (hacim, kullanım alanı)", "Yalaz ihracat"),
+    ("TDS / SDS / belge talebi", "Ürün ve ülke bazında hangi belge isteniyor; belge güncel ve dili uygun mu", "Hazır belge paylaşılır; eksikse 'hazırlanıyor' tarihiyle yanıt — eksik belge tahmini bilgiyle doldurulmaz", "Yalaz kalite / teknik"),
+    ("Numune talebi", "Ürün, miktar, renk/RAL, uygulama yüzeyi, teslim adresi; ADR/kargo uygunluğu", "Numune formu doldurulur, kargo takibi ve deneme sonucu için takip tarihi açılır", "Yalaz ihracat + lojistik"),
+    ("Teknik soru", "Yüzey, ortam, kat kalınlığı, kuruma, sistem uyumu; eksik bilgiler listelenir", "Cevap taslağı Yalaz teknik servis onayına gider; onaysız teknik cevap verilmez", "Yalaz teknik servis"),
+    ("Fiyat / MOQ / teslim sorusu", "Ürün, ambalaj, miktar, Incoterms, hedef ülke", "Yalnızca Yalaz'ın onayladığı fiyat listesi ve koşullarla teklif taslağı; eksik bilgi talebi", "Yalaz ihracat müdürü"),
+    ("Proje / ihale talebi", "Şartname, metraj, test raporu ve belge şartı, teslim tarihi", "Kapsam kontrol listesi + belge uygunluğu; katılım kararı için Yalaz'a özet", "Yalaz yönetimi"),
+    ("Distribütörlük ilgisi", "Bölge, mevcut markalar, münhasırlık beklentisi, hacim", "Distribütör değerlendirme formu; mevcut bayilerle çakışma kontrolü", "Yalaz yönetimi"),
+    ("Yönlendirme / yanlış kişi", "'Doğru kişi X' veya 'satın almaya yazın'", "Yeni kişi kaydı, ilk mesajın bağlamı korunarak kısa taslak (onaylı)", "Yalaz onayı"),
+    ("Şimdi değil / mevcut tedarikçi var", "Belirtilen tarih, koşul, mevcut marka", "Tarih kaydedilir, sinyal izlemeye alınır; o tarihte takip taslağı hazırlanır", "CallypsoTech → Yalaz onayı"),
+    ("İlgilenmiyor / listeden çıkarın", "Açık ret veya iletişim reddi", "Kayıt kapatılır; tekrar temas edilmez", "—"),
+    ("Yanıt yok", "—", "Takip sayısı ve aralığı Yalaz ile belirlenir; sonra beklemeye alınır", "Yalaz onayı"),
 ]

@@ -40,11 +40,12 @@ add(f"""
 <p class="lead">Bu doküman Yalaz Boya'nın resmî web sitesi, ürün sayfaları, teknik dokümanları ve kamuya açık kaynaklarla hazırlanmış bir <b>ön çalışmadır</b>.
 Mevcut ihracat pazarları, distribütörler, kapasite ve ticari koşullar henüz Yalaz Boya'dan alınmadığı için pazar ve aday önerileri <b>doğrulanacak hipotez</b> olarak sunulmuştur.
 Konşimento, gümrük veya sevkiyat verisi kullanılmamıştır.</p>
+<p><a class="pdfbtn" href="Yalaz_Boya_CallypsoTech_Ihracat_Analizi.pdf" download>⬇ 6 sayfalık PDF özetini indir</a></p>
 <div class="legend">{tag('D')} {tag('B')} {tag('H')} {tag('T')}</div>
 </div></header>
 <nav class="toc wrap">
 <a href="#s1">1 Özet</a><a href="#s2">2 Profil</a><a href="#s3">3 Ayrım</a><a href="#s4">4 Ürün→Alıcı</a><a href="#s5">5 Pazarlar</a><a href="#s6">6 Yöntem</a>
-<a href="#s7">7 Adaylar</a><a href="#s8">8 Sinyaller</a><a href="#s9">9 İlk temas</a><a href="#s10">10 Callypso akışı</a><a href="#s11">11 Sorular</a><a href="#s12">12 Pilot</a><a href="#s13">13 Kaynakça</a>
+<a href="#s7">7 Adaylar</a><a href="#s8">8 Sinyaller</a><a href="#s9">9 Lead sonrası</a><a href="#s10">10 CallypsoTech akışı</a><a href="#s11">11 Sorular</a><a href="#s12">12 Pilot</a><a href="#s13">13 Kaynakça</a>
 </nav><main class="wrap">
 """)
 
@@ -166,7 +167,7 @@ add(f"""
 <li><b>Yalaz Boya kaynakları:</b> Resmî sitenin 11 ürün grubu ve 124 ürün sayfası tarandı. Örnek TDS, MSDS ve TSE PDF'leri açılıp okundu. Kurumsal sayfalar ve LinkedIn şirket sayfası incelendi.</li>
 <li><b>Şirket keşfi:</b> Ülke ve segment bazlı web aramaları yapıldı (Apify Google Search Scraper ile, 3 ülkede 32 sorgu). Bulunan şirketlerin resmî siteleri tek tek açılarak ürün uyumu ve marka çakışması kontrol edildi.</li>
 <li><b>Pazar verisi:</b> UN Comtrade'den HS 3208/3209/3210/3214/3814 ithalat verisi alındı (2024–2025, ülke beyanı).</li>
-<li><b>Demo:</b> Callypso Export Agent demosu canlı olarak gezildi (bölüm 10).</li></ul></div>
+<li><b>Demo:</b> CallypsoTech Export Agent demosu canlı olarak gezildi (bölüm 10).</li></ul></div>
 <div class="card"><h4>Ne yapılmadı / sınırlar</h4><ul>
 <li><b>Konşimento (Bill of Lading), gümrük veya sevkiyat kaydı kullanılmadı.</b> Bu analizde hiçbir şirketin ithalat geçmişi iddia edilmiyor. Yalaz böyle bir analiz isterse veri sağlayıcı, erişim ve hukuki kullanım ayrıca tanımlanmalı.</li>
 <li><b>Apollo bu ön çalışmada sorgulanmadı.</b> Karar verici alanları rol bazlı yazıldı; yalnızca kamuya açık LinkedIn'de görünen yönetici unvanları not edildi. Pilotta Apollo, şirket ve profesyonel karar verici keşfi için kullanılacak bir üçüncü taraf B2B kaynağıdır. Apollo kaydı izin veya pazarlama rızası anlamına gelmez; verinin doğruluğu ayrıca kontrol edilmelidir.</li>
@@ -209,34 +210,42 @@ add(f"""
 
 # ---------------------------------------------------------------- 8
 srows = "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td>{d}</td><td>{conf}</td><td>{note}{cite(s)}</td></tr>" for a, b, d, s, conf, note in SIGNALS)
+ty = "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td><td>{d}</td></tr>" for a, b, c, d in SIG_TYPES)
+crit = "".join(f"<tr><td><b>{x}</b></td><td>{y}</td><td>{z}</td></tr>" for x, y, z in SIG_CRITERIA)
+lvl = "".join(f"<tr><td><b>{x}</b></td><td>{y}</td><td>{z}</td></tr>" for x, y, z in CONF_LEVELS)
+card = "".join(f"<tr><td><b>{x}</b></td><td>{y}</td></tr>" for x, y in SIG_CARD)
+dlv = "".join(f"<li>{x}</li>" for x in SIG_DELIVERY)
 add(f"""
-<section id="s8"><h2><span>8</span> Kaynaklı satın alma sinyalleri ve güven düzeyi</h2>
-<p class="small">Kamuya açık paylaşım veya haber, satın alma niyetinin kesin kanıtı sayılmaz; yalnızca kaynaklı bir sinyaldir. Adayların çoğunda tarihli bir sinyal bulunamadı ve kartlarda bu açıkça belirtildi.</p>
+<section id="s8"><h2><span>8</span> Sinyaller: nasıl değerlendiriyor ve Yalaz'a iletiyoruz</h2>
+<p class="small"><b>Sinyal</b>, bir firmanın veya pazarın boya ihtiyacı olabileceğini gösteren tarihli ve kaynaklı bilgidir. Bir proje veya hareketin varlığını gösterir; satın alma niyetinin kanıtı sayılmaz. Adayların çoğunda tarihli bir sinyal bulunamadı ve kartlarda bu açıkça belirtildi.</p>
+<h3>Hangi sinyalleri arıyoruz</h3>
+<div class="tw"><table><thead><tr><th>Tür</th><th>Örnek bilgi</th><th>Ne anlama gelir</th><th>Bu çalışmadan örnek</th></tr></thead><tbody>{ty}</tbody></table></div>
+<h3 style="margin-top:18px">Her sinyali 7 soruyla değerlendiriyoruz</h3>
+<div class="tw"><table><thead><tr><th>Kriter</th><th>Sorulan soru</th><th>Nasıl derecelendirilir</th></tr></thead><tbody>{crit}</tbody></table></div>
+<div class="grid2" style="margin-top:18px"><div><h3>Güven düzeyi</h3><div class="tw"><table><thead><tr><th>Düzey</th><th>Koşul</th><th>Örnek</th></tr></thead><tbody>{lvl}</tbody></table></div>
+<h3 style="margin-top:14px">Yalaz'a nasıl iletiyoruz</h3><ul>{dlv}</ul></div>
+<div><h3>Örnek sinyal kartı</h3><div class="tw"><table>{card}</table></div></div></div>
+<h3 style="margin-top:18px">Bu çalışmada bulunan sinyaller</h3>
 <div class="tw"><table><thead><tr><th>Kim / nerede</th><th>Sinyal</th><th>Tarih</th><th>Güven</th><th>Yorum ve kaynak</th></tr></thead><tbody>{srows}</tbody></table></div>
 </section>
 """)
 
 # ---------------------------------------------------------------- 9
-mails = ""
-for m in MAILS:
-    body = "".join(f"<p>{p}</p>" for p in m["body"])
-    mails += f"""<div class="mail"><p class="small"><b>Alıcı:</b> {m['to']} · <b>Dil:</b> {m['lang']}</p>
-<p><b>Konu:</b> {m['subj']}</p>{body}<p class="note small">{m['note']}</p></div>"""
-forder = "".join(f"<li><b>{a}</b> — {b}</li>" for a, b in FOLLOW_ORDER)
+st = "".join(f"<tr><td>{x}</td><td><b>{y}</b></td><td>{z}</td><td>{w}</td><td>{v}</td></tr>" for x, y, z, w, v in LEAD_STEPS)
+rs = "".join(f"<tr><td><b>{x}</b></td><td>{y}</td><td>{z}</td><td>{v}</td></tr>" for x, y, z, v in RESPONSES)
 add(f"""
-<section id="s9"><h2><span>9</span> Kişiselleştirilmiş ilk temas örnekleri</h2>
-<p class="small">Taslaklar müşteriye gönderilmek üzere değil, yaklaşımı göstermek için yazıldı. Her biri tek bir ürün grubuna odaklanıyor ve performans, kapasite, fiyat veya sertifika iddiası içermiyor. Gönderim öncesinde ürün, fiyat, stok, MOQ, teslimat, sertifika ve iletişim için Yalaz onayı gerekir.</p>
-<div class="grid3">{mails}</div>
-<h3 style="margin-top:18px">Olumlu yanıt sonrası bilgi talep sırası</h3>
-<ol>{forder}</ol>
-<p class="small">Bu bilgiler Yalaz'dan alınmadan teklif oluşturulmaz.</p>
+<section id="s9"><h2><span>9</span> Lead bulunduktan sonra: incelenen adımlar ve yanıt yönetimi</h2>
+<div class="tw"><table><thead><tr><th>#</th><th>Adım</th><th>Ne inceleniyor</th><th>Çıktı</th><th>Sorumlu / onay</th></tr></thead><tbody>{st}</tbody></table></div>
+<h3 style="margin-top:18px">Gelen yanıtlar nasıl ele alınıyor</h3>
+<div class="tw"><table><thead><tr><th>Yanıt türü</th><th>Neye bakılıyor</th><th>Sonraki adım</th><th>Karar / onay</th></tr></thead><tbody>{rs}</tbody></table></div>
+<p class="small"><b>Onay ilkesi:</b> Müşteriye giden her mesaj, teknik cevap, fiyat, MOQ, termin, belge ve sertifika bilgisi Yalaz onayından geçer. CallypsoTech tahmini bilgi üretmez; eksik bilgi "Yalaz'a sorulacak" olarak işaretlenir.</p>
 </section>
 """)
 
 # ---------------------------------------------------------------- 10
 drows = "".join(f"<tr><td>{a}</td><td><b>{b}</b></td><td>{c}</td><td>{d}</td></tr>" for a, b, c, d in DEMO_STEPS)
 add(f"""
-<section id="s10"><h2><span>10</span> Callypso Export Agent demo akışının Yalaz Boya'ya uyumu</h2>
+<section id="s10"><h2><span>10</span> CallypsoTech Export Agent demo akışının Yalaz Boya'ya uyumu</h2>
 <p>Demo {CHECK} tarihinde canlı olarak incelendi.{cite(['demo'])} Ekranda "DEMO MODU" etiketi var. Veriler kurgusal bir ofis mobilyası üreticisine ait (Atlas Office Furniture; Nordhaus, Van Dijk, Gulf Interiors gibi müşteriler; .example e-posta adresleri). Ajan ekranında "Gerçek yapay zekâ bağlı değildir; yanıtlar demo senaryosuna göre önceden tanımlıdır" yazıyor. Müşteri bulma ekranı "gerçek araştırma yapılmaz" uyarısı veriyor, onay ekranında "gerçek e-posta gönderilmez" notu var. <b>Bu kayıtların hiçbiri Yalaz Boya verisi değildir.</b></p>
 <div class="tw"><table><thead><tr><th>#</th><th>Akış adımı</th><th>Demoda görülen</th><th>Yalaz için uyarlama / geliştirme ihtiyacı</th></tr></thead><tbody>{drows}</tbody></table></div>
 <div class="grid2" style="margin-top:14px">
@@ -304,7 +313,7 @@ CSS = """
 *{box-sizing:border-box}body{margin:0;font:15.5px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .hero{background:linear-gradient(135deg,#2a1414,#b4321f 70%,#d9822b);color:#fff;padding:56px 0 40px}
-.hero h1{font-size:33px;line-height:1.2;margin:8px 0 14px;max-width:900px}.lead{max-width:880px;opacity:.94}
+.pdfbtn{display:inline-block;background:#fff;color:#b4321f;font-weight:700;padding:8px 14px;border-radius:8px;text-decoration:none;margin:6px 0 4px}.hero h1{font-size:33px;line-height:1.2;margin:8px 0 14px;max-width:900px}.lead{max-width:880px;opacity:.94}
 .eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:12px;opacity:.85;margin:0}
 .legend{margin-top:16px}.legend .tag{margin-right:6px}
 .toc{display:flex;flex-wrap:wrap;gap:6px;padding:14px 22px;position:sticky;top:0;background:rgba(246,245,242,.96);backdrop-filter:blur(6px);z-index:5;border-bottom:1px solid var(--line)}
